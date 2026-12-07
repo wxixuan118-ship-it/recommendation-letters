@@ -2107,3 +2107,41 @@ dd {
   padding-left: 1.2rem;
   line-height: 1.7;
 }
+
+/* Copy-ready sample sentence inside a guide */
+.example-line {
+  margin: 12px 0 20px;
+  border: 1px dashed var(--line);
+  border-left: 3px solid var(--gold);
+  background: var(--surface);
+  padding: 12px 16px;
+  font-style: italic;
+}
+
+.example-line span {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--accent-dark);
+  font-size: 0.7rem;
+  font-style: normal;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.keyword-summary strong a {
+  color: inherit;
+}
+
+.keyword-article p a,
+.keyword-article li a,
+.keyword-faq p a {
+  color: var(--accent-dark);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.keyword-article h2[id] {
+  scroll-margin-top: 90px;
+}
