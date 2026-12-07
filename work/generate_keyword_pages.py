@@ -659,6 +659,7 @@ def generate_page_html(data):
           <summary>Blog</summary>
           <div class="nav-menu">
             <a href="../medical-schools/">School Requirements</a>
+            <a href="../schools/">College Requirements</a>
             <a href="../blog.html">All Articles</a>
           </div>
         </details>

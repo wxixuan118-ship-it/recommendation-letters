@@ -43,6 +43,7 @@ function nav(prefix) {
           <summary>Blog</summary>
           <div class="nav-menu">
             <a href="${prefix}medical-schools/">School Requirements</a>
+            <a href="${prefix}schools/">College Requirements</a>
             <a href="${prefix}blog.html">All Articles</a>
           </div>
         </details>

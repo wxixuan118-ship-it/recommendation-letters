@@ -64,6 +64,21 @@ function walkDir(dir, relBase) {
 
 walkDir(publicDir, "");
 
+// 5. Drop URLs that are 301/410'd at the edge (seo-fix/redirect-map.tsv is the
+//    single source of truth). A redirected URL in the sitemap wastes crawl budget
+//    and sends Google conflicting signals.
+const redirectMapPath = path.join(__dirname, "..", "seo-fix", "redirect-map.tsv");
+const redirected = new Set(
+  fs.existsSync(redirectMapPath)
+    ? fs.readFileSync(redirectMapPath, "utf8").split("\n").slice(1)
+        .map((line) => line.split("\t")[0].trim()).filter(Boolean)
+    : []
+);
+const dropped = [];
+for (let i = urls.length - 1; i >= 0; i--) {
+  if (redirected.has(urls[i].loc)) dropped.push(urls.splice(i, 1)[0].loc);
+}
+
 // Build XML
 const urlEntries = urls.map(
   ({ loc, priority, changefreq }) =>
@@ -78,6 +93,7 @@ ${urlEntries}
 
 fs.writeFileSync(outputPath, xml);
 console.log(`Sitemap generated: ${urls.length} URLs → ${outputPath}`);
+console.log(`  skipped ${dropped.length} redirected URLs (seo-fix/redirect-map.tsv)`);
 
 // Summary by section
 const sections = {};

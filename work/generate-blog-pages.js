@@ -180,6 +180,7 @@ function nav(prefix) {
           <summary>Blog</summary>
           <div class="nav-menu">
             <a href="${prefix}medical-schools/">School Requirements</a>
+            <a href="${prefix}schools/">College Requirements</a>
             <a href="${prefix}blog.html">All Articles</a>
           </div>
         </details>
@@ -214,7 +215,7 @@ function relatedLinks(currentSlug, prefix) {
 <a href="${prefix}index.html#templates">Browse recommendation letter templates</a>`;
 }
 
-function postHtml(post) {
+function postHtml(post, p = "../") {
   const articleText = post.paragraphs.join("\n\n");
   if (words(articleText) < 600) {
     throw new Error(`${post.slug} is under 600 words`);
@@ -244,17 +245,17 @@ function postHtml(post) {
     <meta property="og:url" content="${BASE_URL}/blog/${post.slug}/" />
     <title>${escapeHtml(post.title)}</title>
     <link rel="canonical" href="${BASE_URL}/blog/${post.slug}/" />
-    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="${p}styles.css" />
     <script type="application/ld+json">${JSON.stringify(articleSchema)}</script>
 ${GA_SNIPPET}
   </head>
   <body>
     <header class="topbar">
-      <a class="brand" href="../index.html" aria-label="Recommendation Templates home">
+      <a class="brand" href="${p}index.html" aria-label="Recommendation Templates home">
         <span class="brand-mark" aria-hidden="true">LR</span>
         <span>Recommendation Templates</span>
       </a>
-      ${nav("../")}
+      ${nav(p)}
     </header>
     <main>
       <article class="blog-article">
@@ -269,25 +270,25 @@ ${GA_SNIPPET}
         <p class="eyebrow">Related resources</p>
         <h2>Keep reading</h2>
         <div class="related-link-grid">
-          ${relatedLinks(post.slug, "../")}
+          ${relatedLinks(post.slug, p)}
         </div>
       </section>
     </main>
     <footer class="site-footer">
       <div>
-        <a class="brand footer-brand" href="../index.html" aria-label="Recommendation Templates home">
+        <a class="brand footer-brand" href="${p}index.html" aria-label="Recommendation Templates home">
           <span class="brand-mark" aria-hidden="true">LR</span>
           <span>Recommendation Templates</span>
         </a>
         <p>Editable recommendation letter templates for school, scholarship, work, and personal references.</p>
       </div>
-      ${footerArticles("../")}
+      ${footerArticles(p)}
       <nav class="footer-links" aria-label="Footer navigation">
-        <a href="../about.html">About Us</a>
-        <a href="../recommendation-letter-faq/">FAQ</a>
-        <a href="../privacy.html">Privacy</a>
-        <a href="../partners.html">Partners</a>
-        <a href="../blog.html">Blog</a>
+        <a href="${p}about.html">About Us</a>
+        <a href="${p}recommendation-letter-faq/">FAQ</a>
+        <a href="${p}privacy.html">Privacy</a>
+        <a href="${p}partners.html">Partners</a>
+        <a href="${p}blog.html">Blog</a>
       </nav>
     </footer>
   </body>
@@ -397,7 +398,7 @@ posts.forEach((post) => {
   // Write directory-based pretty URL: /blog/slug/index.html → served at /blog/slug/
   const postDir = path.join(blogDir, post.slug);
   fs.mkdirSync(postDir, { recursive: true });
-  fs.writeFileSync(path.join(postDir, "index.html"), postHtml(post));
+  fs.writeFileSync(path.join(postDir, "index.html"), postHtml(post, "../../"));
   // Keep .html file for backwards compatibility (redirects handled in _redirects)
   fs.writeFileSync(path.join(blogDir, `${post.slug}.html`), postHtml(post));
 });

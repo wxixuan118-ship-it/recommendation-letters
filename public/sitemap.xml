@@ -36,59 +36,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://recommendation-letters.com/pages/letter-of-recommendation-example-for-coworker.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
+    <loc>https://recommendation-letters.com/army-letter-of-recommendation-template/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://recommendation-letters.com/pages/letter-of-recommendation-example-for-employee.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/pages/letter-of-recommendation-request-letter.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/pages/letter-of-recommendation-template-for-coworker.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/pages/letter-of-recommendation-template-for-graduate-school.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/pages/letter-of-recommendation-template-for-scholarship.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/pages/letter-of-recommendation-template-google-docs.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/pages/letter-of-recommendation-template-word.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/pages/personal-letter-of-recommendation-template.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/pages/sample-recommendation-letter-for-employee.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/pages/sample-recommendation-letter-for-student.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
+    <loc>https://recommendation-letters.com/ask-for-a-letter-of-recommendation-template/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://recommendation-letters.com/blog/albany-medical-college-letters-of-recommendation/</loc>
@@ -119,11 +74,6 @@
     <loc>https://recommendation-letters.com/blog/what-is-a-notarized-letter/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/can-i-write-my-own-recommendation-letter/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://recommendation-letters.com/character-reference-letter-template/</loc>
@@ -161,6 +111,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://recommendation-letters.com/immigration-recommendation-letter-template/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://recommendation-letters.com/internship-recommendation-letter-template/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -171,7 +126,27 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://recommendation-letters.com/landlord-letter-of-recommendation-template/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://recommendation-letters.com/landlord-recommendation-letter-template/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://recommendation-letters.com/law-school-recommendation-letter-template/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://recommendation-letters.com/letter-of-recommendation-for-immigration-template/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://recommendation-letters.com/letter-of-recommendation-residency-template/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -202,6 +177,11 @@
   </url>
   <url>
     <loc>https://recommendation-letters.com/mba-recommendation-letter-sample/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://recommendation-letters.com/medical-residency-letter-of-recommendation-template/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -366,6 +346,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://recommendation-letters.com/residency-letter-of-recommendation-template/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://recommendation-letters.com/schools/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -412,121 +397,6 @@
   </url>
   <url>
     <loc>https://recommendation-letters.com/schools/georgia-tech-letters-of-recommendation/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/schools/med/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/schools/med/albany-medical-college/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/schools/med/baylor-college-of-medicine/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/schools/med/boston-university-school-of-medicine/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/schools/med/case-western-reserve-school-of-medicine/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/schools/med/dartmouth-geisel-school-of-medicine/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/schools/med/duke-university-school-of-medicine/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/schools/med/emory-university-school-of-medicine/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/schools/med/georgetown-university-school-of-medicine/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/schools/med/harvard-medical-school/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/schools/med/icahn-school-of-medicine-mount-sinai/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/schools/med/indiana-university-school-of-medicine/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/schools/med/johns-hopkins-school-of-medicine/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/schools/med/northwestern-feinberg-school-of-medicine/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/schools/med/nyu-grossman-school-of-medicine/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/schools/med/ohio-state-university-college-of-medicine/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/schools/med/stanford-school-of-medicine/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/schools/med/ucsf-school-of-medicine/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/schools/med/university-of-michigan-medical-school/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/schools/med/university-of-north-carolina-school-of-medicine/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/schools/med/university-of-pittsburgh-school-of-medicine/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/schools/med/vanderbilt-university-school-of-medicine/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/schools/med/yale-school-of-medicine/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -681,17 +551,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://recommendation-letters.com/what-makes-a-strong-recommendation-letter/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://recommendation-letters.com/what-to-include-in-a-recommendation-letter/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/who-should-write-a-recommendation-letter/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
