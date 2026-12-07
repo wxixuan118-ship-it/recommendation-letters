@@ -42,7 +42,9 @@ function walkDir(dir, relBase) {
     const fullPath = path.join(dir, entry.name);
     const relPath = relBase ? `${relBase}/${entry.name}` : entry.name;
     const indexPath = path.join(fullPath, "index.html");
-    if (fs.existsSync(indexPath)) {
+    const isRedirectStub = fs.existsSync(indexPath) &&
+      fs.readFileSync(indexPath, "utf8").includes('http-equiv="refresh"');
+    if (fs.existsSync(indexPath) && !isRedirectStub) {
       // Assign priority by section
       let priority = "0.6";
       let changefreq = "monthly";

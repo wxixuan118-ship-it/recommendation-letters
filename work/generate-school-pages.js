@@ -239,7 +239,7 @@ ${GA_SNIPPET}
         <p>Use these resources to prepare your recommendation letters for ${escapeHtml(school.name)} and other medical school applications.</p>
         <div class="related-link-grid">
           <a href="${prefix}medical-school-recommendation-letter-sample/">Medical school recommendation letter sample</a>
-          <a href="${prefix}letter-of-recommendation-template/">Free letter of recommendation template</a>
+          <a href="${prefix}">Free letter of recommendation template</a>
           <a href="${prefix}how-to-ask-for-a-recommendation-letter/">How to ask for a letter of recommendation</a>
           <a href="${prefix}blog/how-to-write-an-email-asking-for-a-letter-of-recommendation.html">How to write a recommendation request email</a>
           <a href="${prefix}blog/albany-medical-college-letters-of-recommendation.html">Albany Medical College letters of recommendation guide</a>
@@ -371,7 +371,7 @@ ${GA_SNIPPET}
         <h1>Does ${escapeHtml(school.name)} Require Letters of Recommendation?</h1>
         <p>${escapeHtml(requiresText)} ${school.requiresLOR ? `Here is what the ${school.platform} requires and who should write the letters.` : `Here is what the ${school.platform} does require and how the application works.`}</p>
         <div class="hero-actions">
-          ${school.requiresLOR ? `<a class="button primary" href="${prefix}letter-of-recommendation-template/">Get a Free Template</a>` : `<a class="button primary" href="${prefix}index.html#templates">Browse Templates</a>`}
+          ${school.requiresLOR ? `<a class="button primary" href="${prefix}">Get a Free Template</a>` : `<a class="button primary" href="${prefix}index.html#templates">Browse Templates</a>`}
           <a class="button secondary" href="#requirements">View Requirements</a>
           <a class="button secondary" href="#faq">FAQ</a>
         </div>
@@ -446,7 +446,7 @@ ${GA_SNIPPET}
         <p class="eyebrow">Related resources</p>
         <h2>Recommendation Letter Templates and Guides</h2>
         <div class="related-link-grid">
-          <a href="${prefix}letter-of-recommendation-template/">Free letter of recommendation template</a>
+          <a href="${prefix}">Free letter of recommendation template</a>
           <a href="${prefix}letter-of-recommendation-template-for-college-application/">College application recommendation letter</a>
           <a href="${prefix}how-to-ask-for-a-recommendation-letter/">How to ask for a letter of recommendation</a>
           <a href="${prefix}blog/how-to-write-an-email-asking-for-a-letter-of-recommendation.html">How to write a recommendation request email</a>

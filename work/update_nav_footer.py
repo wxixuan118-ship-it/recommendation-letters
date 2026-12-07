@@ -25,11 +25,9 @@ NEW_NAV = '''      <nav class="topnav" aria-label="Primary navigation">
           <div class="nav-mega">
             <div class="nav-mega-col">
               <div class="nav-mega-title">Popular</div>
-              <a href="../letter-of-recommendation-template/">Letter of Rec Template</a>
-              <a href="../recommendation-letter-template/">Recommendation Template</a>
+              <a href="/">Letter of Rec Template</a>
               <a href="../reference-letter-template/">Reference Letter Template</a>
               <a href="../letter-of-recommendation-sample/">Letter of Rec Sample</a>
-              <a href="../free-recommendation-letter-template/">Free Template</a>
             </div>
             <div class="nav-mega-col">
               <div class="nav-mega-title">For Students</div>
@@ -80,8 +78,7 @@ OLD_NAV_END = '      </nav>'
 NEW_FOOTER_ARTICLES = '''      <nav class="footer-articles" aria-label="Templates and articles">
         <strong class="footer-heading">Templates</strong>
         <div class="footer-template-grid">
-          <a href="../letter-of-recommendation-template/">Letter of Rec Template</a>
-          <a href="../recommendation-letter-template/">Recommendation Template</a>
+          <a href="/">Letter of Rec Template</a>
           <a href="../reference-letter-template/">Reference Letter</a>
           <a href="../letter-of-recommendation-sample/">Sample Letters</a>
           <a href="../letter-of-recommendation-template-for-student/">Student</a>
@@ -91,7 +88,6 @@ NEW_FOOTER_ARTICLES = '''      <nav class="footer-articles" aria-label="Template
           <a href="../immigration-recommendation-letter-template/">Immigration</a>
           <a href="../medical-residency-letter-of-recommendation-template/">Medical Residency</a>
           <a href="../law-school-recommendation-letter-template/">Law School</a>
-          <a href="../free-recommendation-letter-template/">Free Templates</a>
         </div>
         <a class="footer-all-articles" href="../index.html#templates">Browse all templates</a>
 

@@ -568,4 +568,6 @@ const pages = [
   }
 ];
 
-module.exports = { clusters, pages };
+// Pages merged into stronger pages (see retired-pages.js) are not generated or linked.
+const { isRetired } = require("./retired-pages");
+module.exports = { clusters, pages: pages.filter((page) => !isRetired(page.slug)) };

@@ -461,7 +461,7 @@ ${GA_SNIPPET}
         <h2>Medical School Recommendation Letter Templates and Guides</h2>
         <div class="related-link-grid">
           <a href="${prefix}medical-school-recommendation-letter-sample/">Medical school recommendation letter sample</a>
-          <a href="${prefix}letter-of-recommendation-template/">Free letter of recommendation template</a>
+          <a href="${prefix}">Free letter of recommendation template</a>
           <a href="${prefix}how-to-ask-for-a-recommendation-letter/">How to ask for a letter of recommendation</a>
           <a href="${prefix}blog/how-to-write-an-email-asking-for-a-letter-of-recommendation/">How to write a recommendation request email</a>
           <a href="${prefix}blog/albany-medical-college-letters-of-recommendation/">Albany Medical College letters of recommendation guide</a>
