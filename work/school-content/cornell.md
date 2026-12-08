@@ -9,7 +9,7 @@ h1: Cornell Letters of Recommendation: Counselor, Teachers and College Rules
 eyebrow: Ithaca, New York · Common App
 summary: Counselor recommendation=Required | Teacher evaluations=Two | Subject rule=At least one math, science or CS teacher | Second teacher=Any subject | Platform=Common App
 card: One counselor recommendation | Two teacher evaluations | At least one teacher from math, science or computer science | Check your Cornell college's own instructions
-related: ../northeastern-letters-of-recommendation/=Northeastern's letter requirements | ../carnegie-mellon-letters-of-recommendation/=Carnegie Mellon's recommendation rules | ../../academic-letter-of-recommendation-template/=Academic recommendation letter template | ../../blog/how-to-ask-for-a-letter-of-recommendation-via-email/=Asking for a letter by email
+related: ../northeastern-letters-of-recommendation/=Northeastern's letter requirements | ../carnegie-mellon-letters-of-recommendation/=Carnegie Mellon's recommendation rules | ../../letter-of-recommendation-template-for-student/=Student recommendation letter template | ../../blog/how-to-ask-for-a-letter-of-recommendation-via-email/=Asking for a letter by email
 group: required
 verdict: Counselor plus two teachers, one from math, science or CS
 ---

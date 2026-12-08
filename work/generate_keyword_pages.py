@@ -825,11 +825,22 @@ def generate_svg(data):
     return svg
 
 
+RETIRED = {
+    'letter-of-recommendation-residency-template', 'medical-residency-letter-of-recommendation-template',
+    'letter-of-recommendation-for-immigration-template', 'landlord-letter-of-recommendation-template',
+    'recommendation-letter-template-for-scholarship',
+}  # keep in sync with work/retired-pages.js
+
+
 def main():
     os.makedirs(IMG_DIR, exist_ok=True)
 
+    hand_written = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'template-content')
     for data in PAGES:
         slug = data['slug']
+        # Rewritten pages are built by build-template-pages.py; retired ones are redirect stubs.
+        if os.path.exists(os.path.join(hand_written, slug + '.md')) or slug in RETIRED:
+            continue
         page_dir = os.path.join(PUBLIC_DIR, slug)
         os.makedirs(page_dir, exist_ok=True)
 
