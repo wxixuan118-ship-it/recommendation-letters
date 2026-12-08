@@ -5,7 +5,7 @@
 
 | 文件 | 用途 |
 |---|---|
-| `rl_410.caddy` | Caddy 规则：129 个旧网址返回 410，外加 www → 非 www |
+| `rl_410.caddy` | Caddy 规则：129 个旧网址返回 410，外加 www → 非 www、`/index.html` → `/` |
 | `gone-urls.txt` | 这 129 个网址的完整列表 |
 
 ## 包含哪些网址（129 个）
@@ -37,6 +37,8 @@ for u in https://recommendation-letters.com/partners.html https://recommendation
 ```
 
 规则生效后，期望四个都是 `410`；生效之前是 `404`。
+
+首页规范化：`curl -s -o /dev/null -w "%{http_code} %{redirect_url}\n" https://recommendation-letters.com/index.html` 期望 `301 https://recommendation-letters.com/`；`https://recommendation-letters.com/` 本身仍是 `200`。
 
 ## Search Console
 

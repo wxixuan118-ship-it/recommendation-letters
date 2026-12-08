@@ -285,7 +285,7 @@ def build(slug):
 {at(bsp.TOPBAR, root)}
     <main>
       <nav class="breadcrumbs" aria-label="Breadcrumb">
-        <a href="{root}index.html">Home</a>
+        <a href="{root}">Home</a>
         <span aria-hidden="true">/</span>{crumb_html}
         <span>{esc(meta['h1'])}</span>
       </nav>

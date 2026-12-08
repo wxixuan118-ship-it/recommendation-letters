@@ -85,7 +85,7 @@ def build(slug):
 {depth(bsp.TOPBAR, R)}
     <main>
       <nav class="breadcrumbs" aria-label="Breadcrumb">
-        <a href="{R}index.html">Home</a>
+        <a href="{R}">Home</a>
         <span aria-hidden="true">/</span>
         <a href="../../">Medical Schools</a>
         <span aria-hidden="true">/</span>
@@ -220,7 +220,7 @@ def build_index():
 {depth(bsp.TOPBAR, R)}
     <main>
       <nav class="breadcrumbs" aria-label="Breadcrumb">
-        <a href="{R}index.html">Home</a>
+        <a href="{R}">Home</a>
         <span aria-hidden="true">/</span>
         <span>Medical Schools</span>
       </nav>

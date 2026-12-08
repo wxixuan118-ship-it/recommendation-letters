@@ -1136,11 +1136,18 @@ document.querySelector("#resetFilters").addEventListener("click", () => {
   syncFilters();
 });
 
-const requestedEditorTemplate = new URLSearchParams(window.location.search).get("edit");
-const requestedSearch = new URLSearchParams(window.location.search).get("search");
+// Other pages link here as /#search=<term>: a fragment, so crawlers do not see a separate
+// homepage URL. The old ?search=<term> form is still read for existing links and bookmarks.
+const queryParams = new URLSearchParams(window.location.search);
+const hashParams = new URLSearchParams(window.location.hash.slice(1));
+const requestedEditorTemplate = queryParams.get("edit");
+const requestedSearch = hashParams.get("search") || queryParams.get("search");
 if (requestedSearch) {
   state.search = requestedSearch;
   syncFilters();
+  if (hashParams.has("search")) {
+    document.querySelector("#templates").scrollIntoView();
+  }
 }
 if (requestedEditorTemplate) {
   const template = templates.find((item) => item.id === requestedEditorTemplate);

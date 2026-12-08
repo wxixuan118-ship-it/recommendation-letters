@@ -51,12 +51,12 @@ HEAD_TAIL = """    <!-- Google tag (gtag.js) -->
   </head>"""
 
 TOPBAR = """    <header class="topbar">
-      <a class="brand" href="../../index.html" aria-label="Recommendation Templates home">
+      <a class="brand" href="../../" aria-label="Recommendation Templates home">
         <span class="brand-mark" aria-hidden="true">LR</span>
         <span>Recommendation Templates</span>
       </a>
       <nav class="topnav" aria-label="Primary navigation">
-        <a href="../../index.html#templates">Letters of Recommendation</a>
+        <a href="../../#templates">Letters of Recommendation</a>
         <details class="nav-dropdown">
           <summary>Blog</summary>
           <div class="nav-menu">
@@ -73,7 +73,7 @@ TOPBAR = """    <header class="topbar">
 
 FOOTER = """    <footer class="site-footer">
       <div>
-        <a class="brand footer-brand" href="../../index.html" aria-label="Recommendation Templates home">
+        <a class="brand footer-brand" href="../../" aria-label="Recommendation Templates home">
           <span class="brand-mark" aria-hidden="true">LR</span>
           <span>Recommendation Templates</span>
         </a>
@@ -281,7 +281,7 @@ def build(slug):
 {TOPBAR}
     <main>
       <nav class="breadcrumbs" aria-label="Breadcrumb">
-        <a href="../../index.html">Home</a>
+        <a href="../../">Home</a>
         <span aria-hidden="true">/</span>
         <a href="../../schools/">Schools</a>
         <span aria-hidden="true">/</span>
@@ -478,7 +478,7 @@ def build_index():
 {up(TOPBAR)}
     <main>
       <nav class="breadcrumbs" aria-label="Breadcrumb">
-        <a href="../index.html">Home</a>
+        <a href="../">Home</a>
         <span aria-hidden="true">/</span>
         <span>Schools</span>
       </nav>

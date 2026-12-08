@@ -2,7 +2,7 @@
  "structure-of-a-recommendation-letter": {
   "crumb": "Writing guides",
   "crumb_href": "../blog.html",
-  "edit": "../index.html?search=structure%20of%20a%20recommendation%20letter#templates",
+  "edit": "../#templates",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -33,7 +33,7 @@
  "what-to-include-in-a-recommendation-letter": {
   "crumb": "Writing guides",
   "crumb_href": "../blog.html",
-  "edit": "../index.html?search=what%20to%20include%20in%20a%20recommendation%20letter#templates",
+  "edit": "../#templates",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -63,8 +63,8 @@
  },
  "letter-of-recommendation-template-for-college-application": {
   "crumb": "By use case",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=college#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#search=college",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -98,8 +98,8 @@
  },
  "letter-of-recommendation-template-for-scholarship": {
   "crumb": "By use case",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=scholarship#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#search=scholarship",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -134,7 +134,7 @@
  "tips-for-writing-a-recommendation-letter": {
   "crumb": "Writing guides",
   "crumb_href": "../blog.html",
-  "edit": "../index.html?search=tips%20for%20writing%20a%20recommendation%20letter#templates",
+  "edit": "../#templates",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -164,8 +164,8 @@
  },
  "letter-of-recommendation-template-for-student": {
   "crumb": "By use case",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=student#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#search=student",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -204,7 +204,7 @@
  "how-to-ask-for-a-recommendation-letter": {
   "crumb": "Writing guides",
   "crumb_href": "../blog.html",
-  "edit": "../index.html?search=how%20to%20ask%20for%20a%20recommendation%20letter#templates",
+  "edit": "../#search=request",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -234,8 +234,8 @@
  },
  "mba-recommendation-letter-sample": {
   "crumb": "By application",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=mba#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#search=mba",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -273,8 +273,8 @@
  },
  "job-application-recommendation-letter-sample": {
   "crumb": "By application",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=job#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#search=job",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -312,8 +312,8 @@
  },
  "internship-recommendation-letter-template": {
   "crumb": "By recommender",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=internship#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#search=internship",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -351,8 +351,8 @@
  },
  "teacher-recommendation-letter-template": {
   "crumb": "By recommender",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=teacher#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#search=teacher",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -390,8 +390,8 @@
  },
  "manager-recommendation-letter-template": {
   "crumb": "By recommender",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=manager#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#search=manager",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -430,7 +430,7 @@
  "recommendation-letter-writing-guide": {
   "crumb": "Writing guides",
   "crumb_href": "../blog.html",
-  "edit": "../index.html?search=recommendation%20letter%20writing%20guide#templates",
+  "edit": "../#templates",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -460,8 +460,8 @@
  },
  "professional-recommendation-letter-sample": {
   "crumb": "By use case",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=professional#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#search=professional",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -495,8 +495,8 @@
  },
  "graduate-school-recommendation-letter-sample": {
   "crumb": "By use case",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=graduate#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#search=graduate",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -530,8 +530,8 @@
  },
  "law-school-recommendation-letter-template": {
   "crumb": "By application",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=law%20school#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#search=law%20school",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -569,8 +569,8 @@
  },
  "visa-recommendation-letter-template": {
   "crumb": "By application",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=professional#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#search=professional",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -608,8 +608,8 @@
  },
  "recommendation-letter-example": {
   "crumb": "Core templates",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=recommendation%20letter%20example#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#templates",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -643,8 +643,8 @@
  },
  "letter-of-recommendation-sample": {
   "crumb": "Core templates",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=letter%20of%20recommendation%20sample#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#templates",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -678,8 +678,8 @@
  },
  "character-reference-letter-template": {
   "crumb": "By use case",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=character#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#search=character",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -713,8 +713,8 @@
  },
  "personal-recommendation-letter-template": {
   "crumb": "By use case",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=personal#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#search=personal",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -748,8 +748,8 @@
  },
  "professor-recommendation-letter-sample": {
   "crumb": "By recommender",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=professor#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#search=professor",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -787,8 +787,8 @@
  },
  "recommendation-letter-from-employer-sample": {
   "crumb": "By use case",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=employee#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#search=employee",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -822,8 +822,8 @@
  },
  "recommendation-letter-for-employee-template": {
   "crumb": "By use case",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=employee#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#search=employee",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -857,8 +857,8 @@
  },
  "reference-letter-template": {
   "crumb": "Core templates",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=reference%20letter%20template#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#search=reference",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -892,8 +892,8 @@
  },
  "university-application-recommendation-letter": {
   "crumb": "By recommender",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=college#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#search=college",
   "related": [
    [
     "../teacher-recommendation-letter-template/",
@@ -927,8 +927,8 @@
  },
  "difference-between-reference-letter-and-recommendation-letter": {
   "crumb": "Common questions",
-  "crumb_href": "../index.html#seo-resources",
-  "edit": "../index.html#templates",
+  "crumb_href": "../recommendation-letter-faq/",
+  "edit": "../#templates",
   "related": [
    [
     "../recommendation-letter-faq/",
@@ -962,8 +962,8 @@
  },
  "coworker-recommendation-letter-example": {
   "crumb": "By recommender",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=coworker#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#search=coworker",
   "related": [
    [
     "../how-to-write-a-letter-of-recommendation/",
@@ -1001,8 +1001,8 @@
  },
  "residency-letter-of-recommendation-template": {
   "crumb": "Medical",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=residency%20letter%20of%20recommendation%20template#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#search=residency",
   "related": [
    [
     "../medical-school-recommendation-letter-sample/",
@@ -1032,8 +1032,8 @@
  },
  "immigration-recommendation-letter-template": {
   "crumb": "Immigration",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=immigration%20recommendation%20letter%20template#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#search=immigration",
   "related": [
    [
     "../visa-recommendation-letter-template/",
@@ -1063,8 +1063,8 @@
  },
  "landlord-recommendation-letter-template": {
   "crumb": "Rental",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=landlord%20recommendation%20letter%20template#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#search=landlord",
   "related": [
    [
     "../reference-letter-template/",
@@ -1094,8 +1094,8 @@
  },
  "army-letter-of-recommendation-template": {
   "crumb": "Military",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=army%20letter%20of%20recommendation%20template#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#templates",
   "related": [
    [
     "../manager-recommendation-letter-template/",
@@ -1125,8 +1125,8 @@
  },
  "ask-for-a-letter-of-recommendation-template": {
   "crumb": "Request",
-  "crumb_href": "../index.html#templates",
-  "edit": "../index.html?search=ask%20for%20a%20letter%20of%20recommendation%20template#templates",
+  "crumb_href": "../#templates",
+  "edit": "../#search=request",
   "related": [
    [
     "../how-to-ask-for-a-recommendation-letter/",
@@ -1157,7 +1157,7 @@
  "how-long-should-a-recommendation-letter-be": {
   "crumb": "Writing guides",
   "crumb_href": "../blog.html",
-  "edit": "../index.html#templates",
+  "edit": "../#templates",
   "related": [
    [
     "../structure-of-a-recommendation-letter/",
@@ -1188,7 +1188,7 @@
  "how-to-write-a-letter-of-recommendation": {
   "crumb": "Writing guides",
   "crumb_href": "../blog.html",
-  "edit": "../index.html#templates",
+  "edit": "../#templates",
   "related": [
    [
     "../tips-for-writing-a-recommendation-letter/",
@@ -1219,7 +1219,7 @@
  "medical-school-recommendation-letter-sample": {
   "crumb": "Medical school letters",
   "crumb_href": "../medical-schools/",
-  "edit": "../index.html?search=medical%20school#templates",
+  "edit": "../#search=medical%20school",
   "related": [
    [
     "../medical-schools/",
@@ -1250,7 +1250,7 @@
  "recommendation-letter-faq": {
   "crumb": "",
   "crumb_href": "",
-  "edit": "../index.html#templates",
+  "edit": "../#templates",
   "button": "Browse Templates",
   "related": [
    [
@@ -1316,7 +1316,7 @@
   "crumb": "Blog",
   "crumb_href": "../../blog.html",
   "edit": "",
-  "button_href": "../../index.html#templates",
+  "button_href": "../../#templates",
   "button": "Browse Letter Templates",
   "related": [
    [
@@ -1350,12 +1350,12 @@
   "type": "AboutPage",
   "crumb": "",
   "crumb_href": "",
-  "edit": "./index.html#templates",
+  "edit": "./#templates",
   "button": "Browse Templates",
   "related_heading": "Where to go next",
   "related": [
    [
-    "./index.html#templates",
+    "./#templates",
     "Letter of Recommendation Templates"
    ],
    [
@@ -1397,7 +1397,7 @@
     "Recommendation Letter FAQ"
    ],
    [
-    "./index.html#templates",
+    "./#templates",
     "Letter of Recommendation Templates"
    ]
   ]

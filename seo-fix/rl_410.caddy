@@ -139,6 +139,10 @@
 	}
 	@rl_gone expression `{rl_gone} != ""`
 	respond @rl_gone 410
+
+	# 首页规范化：/index.html → /（站点规范化，不属于旧网址跳转；站内已不再链接 /index.html）
+	@rl_index_html path /index.html
+	redir @rl_index_html / permanent
 }
 
 # www → 非 www（站点规范化，不属于旧网址跳转；如果 www 流量已由 Cloudflare 处理，删掉这一段）
