@@ -368,6 +368,8 @@ ${GA_SNIPPET}
 }
 
 for (const page of pages.filter((item) => generatedClusters.has(item.cluster))) {
+  // Pages with hand-written content are built by build-template-pages.py; never overwrite them.
+  if (fs.existsSync(path.join(__dirname, "template-content", `${page.slug}.md`))) continue;
   const dir = path.join(outputRoot, page.slug);
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, "index.html"), pageHtml(page));
