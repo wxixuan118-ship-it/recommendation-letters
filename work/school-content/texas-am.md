@@ -9,7 +9,7 @@ h1: Texas A&M Letters of Recommendation: Optional Pieces of an Aggie Application
 eyebrow: College Station, Texas · ApplyTexas or Common App
 summary: Required=No | Maximum=Two letters | Upload=Applicant Information System or mail | Other optional items=Résumé, test scores | Galveston campus=First two letters considered
 card: Letters are optional for first-year applicants | You may submit up to two | Upload through the Applicant Information System | Send them only when they strengthen your file
-related: ../ut-austin-letters-of-recommendation/=UT Austin's optional letters | ../purdue-letters-of-recommendation/=Purdue's recommendation policy | ../../professional-recommendation-letter-sample/=Professional recommendation letter sample | ../../can-i-write-my-own-recommendation-letter/=Can you write your own recommendation?
+related: ../ut-austin-letters-of-recommendation/=UT Austin's optional letters | ../purdue-letters-of-recommendation/=Purdue's recommendation policy | ../../professional-recommendation-letter-sample/=Professional recommendation letter sample | ../../recommendation-letter-faq/=Recommendation letter FAQ
 group: optional
 verdict: Optional, up to two letters through the AIS portal
 ---

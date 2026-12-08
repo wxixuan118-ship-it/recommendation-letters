@@ -9,7 +9,7 @@ h1: Vanderbilt Letters of Recommendation: Counselor and Two Core Teachers
 eyebrow: Nashville, Tennessee · Common App, Coalition or QuestBridge
 summary: Counselor letter=Required | Teacher letters=Two, from core subjects | Typical grade level=Junior or senior year | Extra letters=Allowed but won't improve chances | Platform=Common App, Coalition or QuestBridge
 card: One recommendation from your counselor or principal | Two letters from core-subject teachers | Junior or senior year teachers are typical | More letters do not mean better chances
-related: ../duke-letters-of-recommendation/=Duke's recommendation requirements | ../georgia-tech-letters-of-recommendation/=Georgia Tech's optional letters | ../../letter-of-recommendation-template-for-scholarship/=Scholarship recommendation template | ../../who-should-write-a-recommendation-letter/=Who should write a recommendation
+related: ../duke-letters-of-recommendation/=Duke's recommendation requirements | ../georgia-tech-letters-of-recommendation/=Georgia Tech's optional letters | ../../letter-of-recommendation-template-for-scholarship/=Scholarship recommendation template | ../../recommendation-letter-faq/=Recommendation letter FAQ
 group: required
 verdict: Counselor plus two core-subject teachers
 ---

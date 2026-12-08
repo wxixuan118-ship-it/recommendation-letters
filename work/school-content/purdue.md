@@ -9,7 +9,7 @@ h1: Purdue Letters of Recommendation: When "Optional" Still Matters
 eyebrow: West Lafayette, Indiana · Common App
 summary: Required=No | Encouraged for=Scholarships, Honors College, competitive majors | Typical number=One | Best writer=Someone who knows you well | Platform=Common App
 card: Letters are not required for most applicants | Purdue strongly encourages one for scholarships and honors | Competitive majors also benefit from a letter | Pick a writer who knows your capabilities
-related: ../georgia-tech-letters-of-recommendation/=Georgia Tech's optional letters | ../ohio-state-letters-of-recommendation/=Ohio State's recommendation policy | ../../letter-of-recommendation-template-for-scholarship/=Scholarship recommendation template | ../../what-makes-a-strong-recommendation-letter/=What makes a strong recommendation
+related: ../georgia-tech-letters-of-recommendation/=Georgia Tech's optional letters | ../ohio-state-letters-of-recommendation/=Ohio State's recommendation policy | ../../letter-of-recommendation-template-for-scholarship/=Scholarship recommendation template | ../../recommendation-letter-faq/=Recommendation letter FAQ
 group: optional
 verdict: Optional, encouraged for scholarships, honors and competitive majors
 ---

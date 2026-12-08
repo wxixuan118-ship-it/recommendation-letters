@@ -332,7 +332,6 @@ ${GA_SNIPPET}
         <a href="./about.html">About Us</a>
         <a href="./recommendation-letter-faq/">FAQ</a>
         <a href="./privacy.html">Privacy</a>
-        <a href="./partners.html">Partners</a>
         <a href="./blog.html">Blog</a>
       </nav>
     </footer>

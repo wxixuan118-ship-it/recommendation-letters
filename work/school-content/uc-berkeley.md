@@ -9,7 +9,7 @@ h1: UC Berkeley Letters of Recommendation: How the Invitation Works
 eyebrow: Berkeley, California · UC Application
 summary: Required for everyone=No | Who submits=Only invited applicants | Number allowed=Up to two | Teacher letter=At least one of the two | Unsolicited letters=Not accepted
 card: No letters at the time you apply | Select applicants are invited after a first read | Invited students may send up to two letters | One letter should come from a teacher
-related: ../ucla-letters-of-recommendation/=Why UCLA does not read letters | ../../teacher-recommendation-letter-template/=Teacher recommendation letter template | ../../blog/how-to-write-an-email-asking-for-a-letter-of-recommendation/=Email script for asking a recommender | ../stanford-letters-of-recommendation/=Stanford's recommendation requirements
+related: ../ucla-letters-of-recommendation/=Why UCLA does not read letters | ../../teacher-recommendation-letter-template/=Teacher recommendation letter template | ../../blog/how-to-ask-for-a-letter-of-recommendation-via-email/=How to ask for a letter of recommendation via email | ../stanford-letters-of-recommendation/=Stanford's recommendation requirements
 group: program
 verdict: By invitation only: up to two letters if Berkeley asks
 ---

@@ -603,7 +603,6 @@ ${GA_SNIPPET}
         <a href="../about.html">About Us</a>
         <a href="../recommendation-letter-faq/">FAQ</a>
         <a href="../privacy.html">Privacy</a>
-        <a href="../partners.html">Partners</a>
         <a href="../blog.html">Blog</a>
       </nav>
     </footer>
@@ -622,7 +621,6 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
   <url><loc>${BASE_URL}/resignation.html</loc></url>
 ${pages.map((page) => `  <url><loc>${BASE_URL}/pages/${page.slug}.html</loc></url>`).join("\n")}
   <url><loc>${BASE_URL}/privacy.html</loc></url>
-  <url><loc>${BASE_URL}/partners.html</loc></url>
   <url><loc>${BASE_URL}/blog.html</loc></url>
 </urlset>
 `;

@@ -9,7 +9,7 @@ h1: BU Medical School Letters of Recommendation: Committee Letter or Three Indiv
 eyebrow: Boston, Massachusetts · AMCAS
 summary: School=Chobanian & Avedisian School of Medicine | Option A=One committee or packet letter | Option B=Three individual letters | Maximum=Five, when extra letters are needed | MD-PhD=Add a research mentor letter (four total)
 card: One committee or packet letter, or three individual letters | BU prefers three but accepts up to five | Letterhead and handwritten signatures required | MD-PhD applicants add a research mentor letter
-related: ../../harvard-medical-school/letters-of-recommendation/=Harvard Medical School letters | ../../dartmouth-geisel-school-of-medicine/letters-of-recommendation/=Geisel School of Medicine letters | ../../../medical-school-recommendation-letter-sample/=Medical school recommendation letter sample | ../../../who-should-write-a-recommendation-letter/=Who should write a recommendation letter
+related: ../../harvard-medical-school/letters-of-recommendation/=Harvard Medical School letters | ../../dartmouth-geisel-school-of-medicine/letters-of-recommendation/=Geisel School of Medicine letters | ../../../medical-school-recommendation-letter-sample/=Medical school recommendation letter sample | ../../../recommendation-letter-faq/=Recommendation letter FAQ
 service: AMCAS
 letters: 3 (up to 5)
 committee: Accepted

@@ -57,8 +57,23 @@ BASE = "https://recommendation-letters.com"
 SITE = json.loads((SRC / "_site.json").read_text(encoding="utf-8"))
 
 
-def up(s):
-    return s.replace('"../../', '"../')
+def at(s, root):
+    """Re-root shared markup written for depth-2 pages (bsp.TOPBAR / FOOTER)."""
+    return s.replace('"../../', '"' + root)
+
+
+def where(slug):
+    """Output file, canonical URL, prefix back to the site root, summary image file and src.
+
+    "x" -> public/x/index.html; "blog/x" -> public/blog/x/index.html;
+    a _site.json entry with "out": "about.html" -> public/about.html (image in public/images/).
+    """
+    site = SITE[slug]
+    if site.get("out"):
+        return (OUT / site["out"], f"{BASE}/{site['out']}", "./",
+                OUT / "images" / f"{slug}-summary.svg", f"images/{slug}-summary.svg")
+    d = OUT / slug
+    return d / "index.html", f"{BASE}/{slug}/", "../" * (slug.count("/") + 1), d / "summary.svg", "summary.svg"
 
 
 def field(s):
@@ -73,8 +88,8 @@ def letter_html(title, text, edit):
     return f"""          <article class="letter-preview" style="min-height:auto;margin:20px 0 12px">
             <h3>{esc(title)}</h3>
 {body}
-          </article>
-          <p><a class="button secondary" href="{esc(edit)}">Customize this letter online</a></p>"""
+          </article>""" + (f"""
+          <p><a class="button secondary" href="{esc(edit)}">Customize this letter online</a></p>""" if edit else "")
 
 
 def render(body, edit):
@@ -140,33 +155,47 @@ def svg_card(meta):
 def build(slug):
     meta, body = parse(SRC / f"{slug}.md")
     site = SITE[slug]
-    url = f"{BASE}/{slug}/"
-    edit = site["edit"]
+    out, url, root, svg_file, svg_src = where(slug)
+    img_url = BASE + "/" + (svg_src if site.get("out") else f"{slug}/{svg_src}")
+    edit = site.get("edit", "")
     intro, article, faq, faq_heading, letters = render(body, edit)
     summary = [x.split("=", 1) for x in meta["summary"].split("|")]
     svg_h = 110 + 44 * len(meta["card"].split("|"))
-    crumb_item = BASE + "/" + site["crumb_href"].replace("../", "")
-
-    schemas = [
-        {
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            "itemListElement": [
-                {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{BASE}/"},
-                {"@type": "ListItem", "position": 2, "name": site["crumb"], "item": crumb_item},
-                {"@type": "ListItem", "position": 3, "name": meta["h1"], "item": url},
-            ],
-        },
-        {
+    crumbs = [("Home", f"{BASE}/")]
+    if site.get("crumb"):
+        crumbs.append((site["crumb"], BASE + "/" + site["crumb_href"].replace("../", "").lstrip("./")))
+    crumbs.append((meta["h1"], url))
+    page_type = site.get("type", "Article")
+    if page_type == "Article":
+        main_ld = {
             "@context": "https://schema.org",
             "@type": "Article",
             "headline": meta["h1"],
             "description": meta["description"],
             "mainEntityOfPage": url,
             "dateModified": meta["updated"],
-            "image": url + "summary.svg",
+            "image": img_url,
             "author": {"@type": "Organization", "name": "Recommendation Templates"},
+        }
+    else:
+        main_ld = {
+            "@context": "https://schema.org",
+            "@type": page_type,
+            "name": meta["h1"],
+            "description": meta["description"],
+            "url": url,
+            "dateModified": meta["updated"],
+            "image": img_url,
+        }
+    schemas = [
+        {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(crumbs)
+            ],
         },
+        main_ld,
     ]
     if faq:
         schemas.append(
@@ -192,7 +221,35 @@ def build(slug):
     summary_html = "\n        ".join(
         f"<div><span>{esc(k.strip())}</span><strong>{esc(v.strip())}</strong></div>" for k, v in summary
     )
-    related_html = "\n          ".join(f'<a href="{esc(h)}">{esc(t)}</a>' for h, t in site["related"])
+    related_html = "\n          ".join(f'<a href="{esc(h)}">{esc(t)}</a>' for h, t in site.get("related", []))
+    related_section = (
+        f"""
+      <section class="related-resources">
+        <p class="eyebrow">Related resources</p>
+        <h2>{esc(site.get('related_heading', 'Continue with the right recommendation letter page'))}</h2>
+        <div class="related-link-grid">
+          {related_html}
+        </div>
+      </section>"""
+        if site.get("related")
+        else ""
+    )
+    crumb_html = (
+        f"""
+        <a href="{esc(site['crumb_href'])}">{esc(site['crumb'])}</a>
+        <span aria-hidden="true">/</span>"""
+        if site.get("crumb")
+        else ""
+    )
+    button_href = site.get("button_href", edit)
+    button_html = (
+        f"""
+        <div class="hero-actions">
+          <a class="button primary" href="{esc(button_href)}">{esc(site.get('button', 'Edit a Template'))}</a>
+        </div>"""
+        if button_href
+        else ""
+    )
     alt = meta["h1"] + ": " + "; ".join(x.strip() for x in meta["card"].split("|"))
     faq_section = (
         f"""
@@ -216,32 +273,27 @@ def build(slug):
     <meta name="description" content="{esc(meta['description'])}" />
     <meta property="og:title" content="{esc(meta['title'])}" />
     <meta property="og:description" content="{esc(meta['description'])}" />
-    <meta property="og:type" content="article" />
+    <meta property="og:type" content="{'article' if page_type == 'Article' else 'website'}" />
     <meta property="og:url" content="{url}" />
-    <meta property="og:image" content="{url}summary.svg" />
+    <meta property="og:image" content="{img_url}" />
     <title>{esc(meta['title'])}</title>
     <link rel="canonical" href="{url}" />
-    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="{root}styles.css" />
 {ld}
 {bsp.HEAD_TAIL}
   <body>
-{up(bsp.TOPBAR)}
+{at(bsp.TOPBAR, root)}
     <main>
       <nav class="breadcrumbs" aria-label="Breadcrumb">
-        <a href="../index.html">Home</a>
-        <span aria-hidden="true">/</span>
-        <a href="{esc(site['crumb_href'])}">{esc(site['crumb'])}</a>
-        <span aria-hidden="true">/</span>
+        <a href="{root}index.html">Home</a>
+        <span aria-hidden="true">/</span>{crumb_html}
         <span>{esc(meta['h1'])}</span>
       </nav>
 
       <section class="template-page-hero keyword-page-hero">
         <p class="eyebrow">{esc(meta['eyebrow'])}</p>
         <h1>{esc(meta['h1'])}</h1>
-        {intro}
-        <div class="hero-actions">
-          <a class="button primary" href="{esc(edit)}">Edit a Template</a>
-        </div>
+        {intro}{button_html}
       </section>
 
       <section class="keyword-summary" aria-label="Page summary">
@@ -250,30 +302,23 @@ def build(slug):
 
       <article class="seo-copy keyword-article" id="guide">
         <figure>
-          <img src="summary.svg" width="760" height="{svg_h}" loading="lazy" alt="{esc(alt)}" style="max-width:100%;height:auto" />
+          <img src="{svg_src}" width="760" height="{svg_h}" loading="lazy" alt="{esc(alt)}" style="max-width:100%;height:auto" />
         </figure>
 {article}
       </article>
-{faq_section}
-      <section class="related-resources">
-        <p class="eyebrow">Related resources</p>
-        <h2>Continue with the right recommendation letter page</h2>
-        <div class="related-link-grid">
-          {related_html}
-        </div>
-      </section>
+{faq_section}{related_section}
     </main>
-{up(bsp.FOOTER)}
+{at(bsp.FOOTER, root)}
   </body>
 </html>
 """
-    d = OUT / slug
-    (d / "index.html").write_text(page, encoding="utf-8")
-    (d / "summary.svg").write_text(svg_card(meta), encoding="utf-8")
-    return d
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(page, encoding="utf-8")
+    svg_file.write_text(svg_card(meta), encoding="utf-8")
+    return out
 
 
 if __name__ == "__main__":
-    slugs = sys.argv[1:] or sorted(p.stem for p in SRC.glob("*.md"))
+    slugs = sys.argv[1:] or sorted(p.relative_to(SRC).with_suffix("").as_posix() for p in SRC.rglob("*.md"))
     for s in slugs:
         print("built", build(s).relative_to(ROOT))

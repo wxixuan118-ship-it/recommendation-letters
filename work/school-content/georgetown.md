@@ -9,7 +9,7 @@ h1: Georgetown Letters of Recommendation: Counselor, Teacher and School Fit
 eyebrow: Washington, D.C. · Georgetown application
 summary: Counselor letter=Required | Teacher letter=One required | Second teacher=Optional | Subject guidance=Depends on your Georgetown school | Other requirement=Alumni interview offered
 card: One counselor letter is required | One teacher letter is required | A second teacher letter is optional | Match your teacher's subject to your Georgetown school
-related: ../uva-letters-of-recommendation/=UVA's letter requirements | ../boston-university-letters-of-recommendation/=Boston University's requirements | ../../letter-of-recommendation-template-for-college-application/=College application recommendation template | ../../blog/how-to-ask-someone-to-write-a-letter-of-recommendation/=How to ask someone to recommend you
+related: ../uva-letters-of-recommendation/=UVA's letter requirements | ../boston-university-letters-of-recommendation/=Boston University's requirements | ../../letter-of-recommendation-template-for-college-application/=College application recommendation template | ../../how-to-ask-for-a-recommendation-letter/=How to ask for a recommendation letter
 group: required
 verdict: Counselor plus one teacher; a second teacher is optional
 ---

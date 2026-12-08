@@ -79,10 +79,6 @@
     "Recommendation Letter for Employee Template"
    ],
    [
-    "/letter-of-recommendation-template-for-student/",
-    "Academic Letter of Recommendation Template"
-   ],
-   [
     "../professional-recommendation-letter-sample/",
     "Professional Recommendation Letter Sample"
    ],
@@ -116,10 +112,6 @@
    [
     "../recommendation-letter-for-employee-template/",
     "Recommendation Letter for Employee Template"
-   ],
-   [
-    "/letter-of-recommendation-template-for-student/",
-    "Academic Letter of Recommendation Template"
    ],
    [
     "../professional-recommendation-letter-sample/",
@@ -484,10 +476,6 @@
     "Recommendation Letter for Employee Template"
    ],
    [
-    "/letter-of-recommendation-template-for-student/",
-    "Academic Letter of Recommendation Template"
-   ],
-   [
     "../personal-recommendation-letter-template/",
     "Personal Recommendation Letter Template"
    ],
@@ -521,10 +509,6 @@
    [
     "../recommendation-letter-for-employee-template/",
     "Recommendation Letter for Employee Template"
-   ],
-   [
-    "/letter-of-recommendation-template-for-student/",
-    "Academic Letter of Recommendation Template"
    ],
    [
     "../professional-recommendation-letter-sample/",
@@ -652,10 +636,6 @@
     "Recommendation Letter for Employee Template"
    ],
    [
-    "/letter-of-recommendation-template-for-student/",
-    "Academic Letter of Recommendation Template"
-   ],
-   [
     "../professional-recommendation-letter-sample/",
     "Professional Recommendation Letter Sample"
    ]
@@ -691,10 +671,6 @@
     "Recommendation Letter for Employee Template"
    ],
    [
-    "/letter-of-recommendation-template-for-student/",
-    "Academic Letter of Recommendation Template"
-   ],
-   [
     "../professional-recommendation-letter-sample/",
     "Professional Recommendation Letter Sample"
    ]
@@ -716,10 +692,6 @@
    [
     "../recommendation-letter-for-employee-template/",
     "Recommendation Letter for Employee Template"
-   ],
-   [
-    "/letter-of-recommendation-template-for-student/",
-    "Academic Letter of Recommendation Template"
    ],
    [
     "../professional-recommendation-letter-sample/",
@@ -755,10 +727,6 @@
    [
     "../recommendation-letter-for-employee-template/",
     "Recommendation Letter for Employee Template"
-   ],
-   [
-    "/letter-of-recommendation-template-for-student/",
-    "Academic Letter of Recommendation Template"
    ],
    [
     "../professional-recommendation-letter-sample/",
@@ -835,10 +803,6 @@
     "Recommendation Letter for Employee Template"
    ],
    [
-    "/letter-of-recommendation-template-for-student/",
-    "Academic Letter of Recommendation Template"
-   ],
-   [
     "../professional-recommendation-letter-sample/",
     "Professional Recommendation Letter Sample"
    ],
@@ -868,10 +832,6 @@
    [
     "../letter-of-recommendation-template-for-student/",
     "Letter of Recommendation Template for Student"
-   ],
-   [
-    "/letter-of-recommendation-template-for-student/",
-    "Academic Letter of Recommendation Template"
    ],
    [
     "../professional-recommendation-letter-sample/",
@@ -925,10 +885,6 @@
     "Recommendation Letter for Employee Template"
    ],
    [
-    "/letter-of-recommendation-template-for-student/",
-    "Academic Letter of Recommendation Template"
-   ],
-   [
     "../professional-recommendation-letter-sample/",
     "Professional Recommendation Letter Sample"
    ]
@@ -975,20 +931,20 @@
   "edit": "../index.html#templates",
   "related": [
    [
-    "../who-should-write-a-recommendation-letter/",
-    "Who Should Write a Recommendation Letter"
+    "../recommendation-letter-faq/",
+    "Recommendation Letter FAQ"
    ],
    [
     "../how-long-should-a-recommendation-letter-be/",
     "How Long Should a Recommendation Letter Be"
    ],
    [
-    "../can-i-write-my-own-recommendation-letter/",
-    "Can I Write My Own Recommendation Letter"
+    "../tips-for-writing-a-recommendation-letter/",
+    "Tips for Writing a Recommendation Letter"
    ],
    [
-    "../what-makes-a-strong-recommendation-letter/",
-    "What Makes a Strong Recommendation Letter"
+    "../what-to-include-in-a-recommendation-letter/",
+    "What to Include in a Recommendation Letter"
    ],
    [
     "/",
@@ -1197,5 +1153,261 @@
     "Letter of Recommendation Template"
    ]
   ]
+ },
+ "how-long-should-a-recommendation-letter-be": {
+  "crumb": "Writing guides",
+  "crumb_href": "../blog.html",
+  "edit": "../index.html#templates",
+  "related": [
+   [
+    "../structure-of-a-recommendation-letter/",
+    "Structure of a Recommendation Letter"
+   ],
+   [
+    "../what-to-include-in-a-recommendation-letter/",
+    "What to Include in a Recommendation Letter"
+   ],
+   [
+    "../how-to-write-a-letter-of-recommendation/",
+    "How to Write a Letter of Recommendation"
+   ],
+   [
+    "../letter-of-recommendation-sample/",
+    "Letter of Recommendation Sample"
+   ],
+   [
+    "../recommendation-letter-faq/",
+    "Recommendation Letter FAQ"
+   ],
+   [
+    "../reference-letter-template/",
+    "Reference Letter Template"
+   ]
+  ]
+ },
+ "how-to-write-a-letter-of-recommendation": {
+  "crumb": "Writing guides",
+  "crumb_href": "../blog.html",
+  "edit": "../index.html#templates",
+  "related": [
+   [
+    "../tips-for-writing-a-recommendation-letter/",
+    "Tips for Writing a Recommendation Letter"
+   ],
+   [
+    "../structure-of-a-recommendation-letter/",
+    "Structure of a Recommendation Letter"
+   ],
+   [
+    "../what-to-include-in-a-recommendation-letter/",
+    "What to Include in a Recommendation Letter"
+   ],
+   [
+    "../how-long-should-a-recommendation-letter-be/",
+    "How Long Should a Recommendation Letter Be"
+   ],
+   [
+    "../recommendation-letter-writing-guide/",
+    "Recommendation Letter Writing Guide"
+   ],
+   [
+    "../letter-of-recommendation-sample/",
+    "Letter of Recommendation Sample"
+   ]
+  ]
+ },
+ "medical-school-recommendation-letter-sample": {
+  "crumb": "Medical school letters",
+  "crumb_href": "../medical-schools/",
+  "edit": "../index.html?search=medical%20school#templates",
+  "related": [
+   [
+    "../medical-schools/",
+    "Medical School Letter Requirements by School"
+   ],
+   [
+    "../residency-letter-of-recommendation-template/",
+    "Residency Letter of Recommendation Template"
+   ],
+   [
+    "../professor-recommendation-letter-sample/",
+    "Professor Recommendation Letter Sample"
+   ],
+   [
+    "../graduate-school-recommendation-letter-sample/",
+    "Graduate School Recommendation Letter Sample"
+   ],
+   [
+    "../how-to-write-a-letter-of-recommendation/",
+    "How to Write a Letter of Recommendation"
+   ],
+   [
+    "../how-to-ask-for-a-recommendation-letter/",
+    "How to Ask for a Recommendation Letter"
+   ]
+  ]
+ },
+ "recommendation-letter-faq": {
+  "crumb": "",
+  "crumb_href": "",
+  "edit": "../index.html#templates",
+  "button": "Browse Templates",
+  "related": [
+   [
+    "../how-to-write-a-letter-of-recommendation/",
+    "How to Write a Letter of Recommendation"
+   ],
+   [
+    "../how-to-ask-for-a-recommendation-letter/",
+    "How to Ask for a Recommendation Letter"
+   ],
+   [
+    "../how-long-should-a-recommendation-letter-be/",
+    "How Long Should a Recommendation Letter Be"
+   ],
+   [
+    "../difference-between-reference-letter-and-recommendation-letter/",
+    "Reference Letter vs. Recommendation Letter"
+   ],
+   [
+    "../tips-for-writing-a-recommendation-letter/",
+    "Tips for Writing a Recommendation Letter"
+   ],
+   [
+    "../character-reference-letter-template/",
+    "Character Reference Letter Template"
+   ]
+  ]
+ },
+ "blog/how-to-ask-for-a-letter-of-recommendation-via-email": {
+  "crumb": "Blog",
+  "crumb_href": "../../blog.html",
+  "edit": "",
+  "button_href": "../../ask-for-a-letter-of-recommendation-template/",
+  "button": "See More Request Templates",
+  "related": [
+   [
+    "../../how-to-ask-for-a-recommendation-letter/",
+    "How to Ask for a Recommendation Letter"
+   ],
+   [
+    "../../ask-for-a-letter-of-recommendation-template/",
+    "Ask for a Letter of Recommendation Templates"
+   ],
+   [
+    "../../letter-of-recommendation-template-for-college-application/",
+    "College Application Letter Template"
+   ],
+   [
+    "../../graduate-school-recommendation-letter-sample/",
+    "Graduate School Recommendation Letter Sample"
+   ],
+   [
+    "../../schools/",
+    "College Letter Requirements by School"
+   ],
+   [
+    "../../medical-schools/",
+    "Medical School Letter Requirements"
+   ]
+  ]
+ },
+ "blog/what-is-a-notarized-letter": {
+  "crumb": "Blog",
+  "crumb_href": "../../blog.html",
+  "edit": "",
+  "button_href": "../../index.html#templates",
+  "button": "Browse Letter Templates",
+  "related": [
+   [
+    "../../character-reference-letter-template/",
+    "Character Reference Letter Template"
+   ],
+   [
+    "../../immigration-recommendation-letter-template/",
+    "Immigration Recommendation Letter Template"
+   ],
+   [
+    "../../landlord-recommendation-letter-template/",
+    "Landlord Recommendation Letter Template"
+   ],
+   [
+    "../../visa-recommendation-letter-template/",
+    "Visa Recommendation Letter Template"
+   ],
+   [
+    "../../personal-recommendation-letter-template/",
+    "Personal Recommendation Letter Template"
+   ],
+   [
+    "../../reference-letter-template/",
+    "Reference Letter Template"
+   ]
+  ]
+ },
+ "about": {
+  "out": "about.html",
+  "type": "AboutPage",
+  "crumb": "",
+  "crumb_href": "",
+  "edit": "./index.html#templates",
+  "button": "Browse Templates",
+  "related_heading": "Where to go next",
+  "related": [
+   [
+    "./index.html#templates",
+    "Letter of Recommendation Templates"
+   ],
+   [
+    "./blog.html",
+    "All Recommendation Letter Guides"
+   ],
+   [
+    "./schools/",
+    "College Letter Requirements"
+   ],
+   [
+    "./medical-schools/",
+    "Medical School Letter Requirements"
+   ],
+   [
+    "./recommendation-letter-faq/",
+    "Recommendation Letter FAQ"
+   ],
+   [
+    "./privacy.html",
+    "Privacy Policy"
+   ]
+  ]
+ },
+ "privacy": {
+  "out": "privacy.html",
+  "type": "WebPage",
+  "crumb": "",
+  "crumb_href": "",
+  "edit": "",
+  "related_heading": "Related pages",
+  "related": [
+   [
+    "./about.html",
+    "About Recommendation Templates"
+   ],
+   [
+    "./recommendation-letter-faq/",
+    "Recommendation Letter FAQ"
+   ],
+   [
+    "./index.html#templates",
+    "Letter of Recommendation Templates"
+   ]
+  ]
+ },
+ "blog": {
+  "out": "blog.html",
+  "type": "CollectionPage",
+  "crumb": "",
+  "crumb_href": "",
+  "edit": "",
+  "related": []
  }
 }

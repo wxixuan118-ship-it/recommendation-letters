@@ -9,7 +9,7 @@ h1: UCLA Letters of Recommendation: Accepted, Required, or Neither?
 eyebrow: Los Angeles, California · UC Application
 summary: Standard first-year applicants=Not accepted | Supplemental majors=May require letters | Waitlist=Not accepted | What replaces them=4 Personal Insight Questions | Application=UC Application
 card: Most first-year applicants: letters are not accepted | Arts & Architecture, Music, Nursing, TFT: check supplemental rules | Waitlisted students: no extra letters | Your voice comes through the Personal Insight Questions
-related: ../../letter-of-recommendation-template-for-college-application/=College application letter template | ../uc-berkeley-letters-of-recommendation/=How UC Berkeley handles invited letters | ../../blog/how-to-ask-someone-to-write-a-letter-of-recommendation/=Asking a teacher for a letter | ../../schools/=Compare college letter policies
+related: ../../letter-of-recommendation-template-for-college-application/=College application letter template | ../uc-berkeley-letters-of-recommendation/=How UC Berkeley handles invited letters | ../../how-to-ask-for-a-recommendation-letter/=How to ask for a recommendation letter | ../../schools/=Compare college letter policies
 group: program
 verdict: Not accepted, except for majors with a supplemental review
 ---

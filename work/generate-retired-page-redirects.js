@@ -10,38 +10,56 @@ const isStub = (html) => html.includes('http-equiv="refresh"');
 
 // 1. Stubs
 for (const [slug, target] of Object.entries(retiredPages)) {
+  const label0 = target === "/" ? "Letter of Recommendation Template" : "Recommendation letter template";
+  // A key ending in .html names a legacy flat file (e.g. pages/x.html): stub that file only
+  if (slug.endsWith(".html")) {
+    fs.mkdirSync(path.dirname(path.join(publicDir, slug)), { recursive: true });
+    fs.writeFileSync(path.join(publicDir, slug), redirectStub(target, label0));
+    continue;
+  }
   const dir = path.join(publicDir, slug);
   fs.mkdirSync(dir, { recursive: true });
-  const label = target === "/" ? "Letter of Recommendation Template" : "Recommendation letter template";
-  fs.writeFileSync(path.join(dir, "index.html"), redirectStub(target, label));
+  fs.writeFileSync(path.join(dir, "index.html"), redirectStub(target, label0));
   // Legacy flat copy (e.g. blog/<slug>.html) gets the same stub
   if (fs.existsSync(path.join(publicDir, `${slug}.html`))) {
-    fs.writeFileSync(path.join(publicDir, `${slug}.html`), redirectStub(target, label));
+    fs.writeFileSync(path.join(publicDir, `${slug}.html`), redirectStub(target, label0));
   }
 }
 
 // 2. Internal links
-const slugAlt = Object.keys(retiredPages).sort((a, b) => b.length - a.length).join("|");
+const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const byLength = (a, b) => b.length - a.length;
+const dirKeys = Object.keys(retiredPages).filter((k) => !k.endsWith(".html"));
+const htmlKeys = Object.keys(retiredPages).filter((k) => k.endsWith(".html"));
 const PREFIX = `(?:(?:\\.\\./)+|\\./|/|https://recommendation-letters\\.com/)`;
-const hrefRe = new RegExp(`href="${PREFIX}(${slugAlt})(?:/|\\.html)"`, "g");
+// dir keys match "<slug>/" and "<slug>.html"; .html keys match only themselves
+const alts = [
+  ...dirKeys.sort(byLength).map((k) => `${reEsc(k)}(?:/|\\.html)`),
+  ...htmlKeys.sort(byLength).map(reEsc),
+].join("|");
+const hrefRe = new RegExp(`href="${PREFIX}(${alts})"`, "g");
+const targetFor = (matched) => retiredPages[matched] ?? retiredPages[matched.replace(/(?:\/|\.html)$/, "")];
 const anchorLineRe = /^[ \t]*<a href="([^"]*)"[^>]*>[^<]*<\/a>[ \t]*$/;
-const homeHref = new RegExp(`^(?:/|\\./|(?:\\.\\./)+|https://recommendation-letters\\.com/)$`);
 
 let files = 0, dropped = 0;
-function rewriteLinks(html) {
-  // Within a run of one-anchor lines (a menu or related-links list), keep only the first
-  // link to the homepage, so several merged pages don't leave identical links to "/".
+function rewriteLinks(html, pageUrl) {
+  // Within a run of one-anchor lines (a menu, footer or related-links list), keep only the
+  // first link to each URL, so merged pages don't leave two links to the same target.
+  const resolve = (href) => {
+    try { return new URL(href, pageUrl).pathname.replace(/index\.html$/, ""); } catch { return href; }
+  };
   const lines = html.split("\n");
   const out = [];
-  let homeSeenInRun = false;
+  let seen = new Set();
   for (const line of lines) {
     const m = line.match(anchorLineRe);
-    if (!m) { homeSeenInRun = false; out.push(line.replace(hrefRe, (_, slug) => `href="${retiredPages[slug]}"`)); continue; }
-    const fixed = line.replace(hrefRe, (_, slug) => `href="${retiredPages[slug]}"`);
+    if (!m) { seen = new Set(); out.push(line.replace(hrefRe, (_, x) => `href="${targetFor(x)}"`)); continue; }
+    const fixed = line.replace(hrefRe, (_, x) => `href="${targetFor(x)}"`);
     const href = fixed.match(anchorLineRe)[1];
-    if (homeHref.test(href)) {
-      if (homeSeenInRun) { dropped++; continue; }
-      homeSeenInRun = true;
+    if (!href.startsWith("#") && !href.includes("?")) {
+      const key = resolve(href);
+      if (seen.has(key)) { dropped++; continue; }
+      seen.add(key);
     }
     out.push(fixed);
   }
@@ -55,10 +73,11 @@ function walk(dir) {
     else if (e.name.endsWith(".html")) {
       const html = fs.readFileSync(p, "utf8");
       if (isStub(html)) continue;
-      const out = rewriteLinks(html);
+      const rel = path.relative(publicDir, p).split(path.sep).join("/");
+      const out = rewriteLinks(html, "https://recommendation-letters.com/" + rel);
       if (out !== html) { fs.writeFileSync(p, out); files++; }
     }
   }
 }
 walk(publicDir);
-console.log(`${Object.keys(retiredPages).length} stubs; ${files} files updated, ${dropped} duplicate home links dropped`);
+console.log(`${Object.keys(retiredPages).length} stubs; ${files} files updated, ${dropped} duplicate links dropped`);

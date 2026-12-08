@@ -9,7 +9,7 @@ h1: Baylor College of Medicine Letters of Recommendation Through TMDSAS
 eyebrow: Houston, Texas · TMDSAS
 summary: Application service=TMDSAS, not AMCAS | Option A=One Health Professions Committee packet | Option B=Three individual letters (maximum four) | Optional extra=One letter outside the packet | Letter deadline=October 15 (current cycle)
 card: Letters go through TMDSAS, not AMCAS | One committee packet or three individual letters | Up to four individual letters, plus one optional extra | Letterhead, signature, date and contact details required
-related: ../../ohio-state-university-college-of-medicine/letters-of-recommendation/=Ohio State College of Medicine letters | ../../vanderbilt-university-school-of-medicine/letters-of-recommendation/=Vanderbilt School of Medicine letters | ../../../medical-school-recommendation-letter-sample/=Medical school recommendation letter sample | ../../../what-makes-a-strong-recommendation-letter/=What makes a strong recommendation letter
+related: ../../ohio-state-university-college-of-medicine/letters-of-recommendation/=Ohio State College of Medicine letters | ../../vanderbilt-university-school-of-medicine/letters-of-recommendation/=Vanderbilt School of Medicine letters | ../../../medical-school-recommendation-letter-sample/=Medical school recommendation letter sample | ../../../recommendation-letter-faq/=Recommendation letter FAQ
 service: TMDSAS
 letters: 3 (max 4)
 committee: Accepted (HPC packet)

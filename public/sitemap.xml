@@ -21,11 +21,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://recommendation-letters.com/partners.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://recommendation-letters.com/privacy.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -47,21 +42,6 @@
   </url>
   <url>
     <loc>https://recommendation-letters.com/blog/how-to-ask-for-a-letter-of-recommendation-via-email/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/blog/how-to-ask-someone-to-write-a-letter-of-recommendation/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/blog/how-to-write-an-email-asking-for-a-letter-of-recommendation/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://recommendation-letters.com/blog/law-school-letter-of-recommendation-sample/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

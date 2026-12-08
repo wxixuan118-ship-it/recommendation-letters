@@ -9,7 +9,7 @@ h1: Stanford Letters of Recommendation: Teachers, Counselor and Timing
 eyebrow: Stanford, California · Common App
 summary: Teacher letters=Two academic teachers | Preferred grades=11th or 12th | Counselor=Recommendation and school report | Homeschool=Two teachers plus counselor or parent | Application=Common App
 card: Two letters from academic teachers | Choose teachers from 11th or 12th grade core courses | Counselor sends a recommendation and school report | Extra letters: only if they truly add something new
-related: ../yale-letters-of-recommendation/=Yale's recommendation rules | ../usc-letters-of-recommendation/=USC's one-letter requirement | ../../letter-of-recommendation-template-for-student/=Student recommendation letter template | ../../blog/how-to-ask-someone-to-write-a-letter-of-recommendation/=How to ask someone for a letter
+related: ../yale-letters-of-recommendation/=Yale's recommendation rules | ../usc-letters-of-recommendation/=USC's one-letter requirement | ../../letter-of-recommendation-template-for-student/=Student recommendation letter template | ../../how-to-ask-for-a-recommendation-letter/=How to ask for a recommendation letter
 group: required
 verdict: Two academic teachers from grade 11 or 12 plus a counselor letter
 ---

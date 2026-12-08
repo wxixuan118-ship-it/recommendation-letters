@@ -287,7 +287,6 @@ ${GA_SNIPPET}
         <a href="${p}about.html">About Us</a>
         <a href="${p}recommendation-letter-faq/">FAQ</a>
         <a href="${p}privacy.html">Privacy</a>
-        <a href="${p}partners.html">Partners</a>
         <a href="${p}blog.html">Blog</a>
       </nav>
     </footer>
@@ -386,13 +385,16 @@ ${GA_SNIPPET}
         <a href="./about.html">About Us</a>
         <a href="./recommendation-letter-faq/">FAQ</a>
         <a href="./privacy.html">Privacy</a>
-        <a href="./partners.html">Partners</a>
         <a href="./blog.html">Blog</a>
       </nav>
     </footer>
   </body>
 </html>`;
 }
+
+// Retired 2026-12-08: these pages are now hand-written.
+console.log('generate-blog-pages.js is retired: blog posts and blog.html are built by build-template-pages.py.');
+process.exit(0);
 
 const { isRetired } = require("./retired-pages");
 posts.forEach((post) => {
@@ -424,7 +426,6 @@ const sitemapUrls = [
   `${BASE_URL}/about.html`,
   `${BASE_URL}/recommendation-letter-faq/`,
   `${BASE_URL}/privacy.html`,
-  `${BASE_URL}/partners.html`,
   `${BASE_URL}/blog.html`,
   ...posts.map((post) => `${BASE_URL}/blog/${post.slug}/`),
   ...schoolUrls

@@ -4,7 +4,7 @@
 
 做完以后：
 - `www` 开头的网址 301 跳到不带 www 的网址；
-- 88 个老网址或重复网址 301 跳到新网址（`/schools/med/…`、`/schools/undergrad/…`、`/pages/*.html`、退役模板页、博文 `.html`、3 个问答页）。
+- 96 个老网址或重复网址 301 跳到新网址（`/schools/med/…`、`/schools/undergrad/…`、`/pages/*.html`、退役模板页、博文 `.html`、3 个问答页）。
 
 > Cloudflare 后台的菜单名称偶尔会调整。如果和本文对不上，按意思找最接近的入口即可。
 
@@ -13,7 +13,7 @@
 ## 第 0 步：准备
 
 - [ ] 用能管理这个站点的账号登录 https://dash.cloudflare.com
-- [ ] 准备好文件 `seo-fix/cloudflare-bulk-redirects.csv`（88 行，没有表头）
+- [ ] 准备好文件 `seo-fix/cloudflare-bulk-redirects.csv`（96 行，没有表头）
 - [ ] 先记一下现状，方便做完后对比。在终端运行：
 
 ```bash
@@ -56,7 +56,7 @@ for u in https://www.recommendation-letters.com/ https://recommendation-letters.
 
 ---
 
-## 第 3 步：88 条老网址跳转（Bulk Redirects）
+## 第 3 步：96 条老网址跳转（Bulk Redirects）
 
 Bulk Redirects 是**账户级别**的功能，不在站点菜单里，要先退回账户首页。
 
@@ -126,7 +126,7 @@ for u in https://recommendation-letters.com/how-long-should-a-recommendation-let
 
 ## 第 6 步：后续（不在 Cloudflare 里做）
 
-- [ ] **sitemap**：让 `work/generate-sitemap.js` 跳过 `seo-fix/sitemap-urls-remove.txt` 里的 37 个网址，重新生成 sitemap 并部署。
+- [ ] **sitemap**：让 `work/generate-sitemap.js` 跳过 `seo-fix/sitemap-urls-remove.txt` 里的 46 个网址，重新生成 sitemap 并部署。
 - [ ] **删两个文件**：从仓库里删除 `public/_redirects`（线上不读它，留着还能被人直接打开），以及 `public/schools/med/university-of-north-carolina-school-of-medicine/`（新结构里没有这所学校的页面，删除后返回 404）。
 - [ ] **GSC**：重新提交 sitemap。**不要**点「验证修复」。2–4 周后看「已发现 - 尚未编入索引」的数量是否下降。
 

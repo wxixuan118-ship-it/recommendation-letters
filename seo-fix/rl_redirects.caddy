@@ -33,10 +33,13 @@
 		/blog/albany-medical-college-letters-of-recommendation.html             /medical-schools/albany-medical-college/letters-of-recommendation/
 		/blog/albany-medical-college-letters-of-recommendation/                 /medical-schools/albany-medical-college/letters-of-recommendation/
 		/blog/what-is-a-notarized-letter.html                                   /blog/what-is-a-notarized-letter/
-		/blog/how-to-write-an-email-asking-for-a-letter-of-recommendation.html  /blog/how-to-write-an-email-asking-for-a-letter-of-recommendation/
-		/blog/how-to-ask-someone-to-write-a-letter-of-recommendation.html       /blog/how-to-ask-someone-to-write-a-letter-of-recommendation/
+		/blog/how-to-write-an-email-asking-for-a-letter-of-recommendation.html  /blog/how-to-ask-for-a-letter-of-recommendation-via-email/
+		/blog/how-to-write-an-email-asking-for-a-letter-of-recommendation/      /blog/how-to-ask-for-a-letter-of-recommendation-via-email/
+		/blog/how-to-ask-someone-to-write-a-letter-of-recommendation.html       /how-to-ask-for-a-recommendation-letter/
+		/blog/how-to-ask-someone-to-write-a-letter-of-recommendation/           /how-to-ask-for-a-recommendation-letter/
 		/blog/how-to-ask-for-a-letter-of-recommendation-via-email.html          /blog/how-to-ask-for-a-letter-of-recommendation-via-email/
-		/blog/law-school-letter-of-recommendation-sample.html                   /blog/law-school-letter-of-recommendation-sample/
+		/blog/law-school-letter-of-recommendation-sample.html                   /law-school-recommendation-letter-template/
+		/blog/law-school-letter-of-recommendation-sample/                       /law-school-recommendation-letter-template/
 		/schools/med/                                                           /medical-schools/
 		/schools/med/albany-medical-college/                                    /medical-schools/albany-medical-college/letters-of-recommendation/
 		/schools/med/baylor-college-of-medicine/                                /medical-schools/baylor-college-of-medicine/letters-of-recommendation/
@@ -104,7 +107,7 @@
 	redir @rl_moved {rl_target} permanent
 
 	# 已下线、没有对应新页的网址：410 告诉谷歌永久删除
-	@rl_gone path /schools/med/university-of-north-carolina-school-of-medicine/ /_redirects
+	@rl_gone path /schools/med/university-of-north-carolina-school-of-medicine/ /_redirects /partners.html
 	respond @rl_gone 410
 }
 

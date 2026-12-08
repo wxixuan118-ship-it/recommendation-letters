@@ -359,7 +359,6 @@ ${GA_SNIPPET}
       ${footerArticles()}
       <nav class="footer-links" aria-label="Footer navigation">
         <a href="../privacy.html">Privacy</a>
-        <a href="../partners.html">Partners</a>
         <a href="../blog.html">Blog</a>
       </nav>
     </footer>

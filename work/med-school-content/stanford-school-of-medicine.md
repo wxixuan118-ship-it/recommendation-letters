@@ -9,7 +9,7 @@ h1: Stanford School of Medicine Letters of Recommendation: Three to Six Individu
 eyebrow: Stanford, California · AMCAS
 summary: Required=Three to six individual letters | Reviewed=The first six letters received | Committee letters=Not required; only individual letters inside count | Format=Official letterhead and signature | Deadline=October 9, 2026, 11:59 p.m. Pacific
 card: Three to six individual letters | Committee packets count only their individual letters | Letterhead and signatures on every letter | All letters in by October 9, 2026
-related: ../../ucsf-school-of-medicine/letters-of-recommendation/=UCSF School of Medicine letters | ../../harvard-medical-school/letters-of-recommendation/=Harvard Medical School letters | ../../../medical-school-recommendation-letter-sample/=Medical school recommendation letter sample | ../../../what-makes-a-strong-recommendation-letter/=What makes a strong recommendation letter
+related: ../../ucsf-school-of-medicine/letters-of-recommendation/=UCSF School of Medicine letters | ../../harvard-medical-school/letters-of-recommendation/=Harvard Medical School letters | ../../../medical-school-recommendation-letter-sample/=Medical school recommendation letter sample | ../../../recommendation-letter-faq/=Recommendation letter FAQ
 service: AMCAS
 letters: 3 to 6
 committee: Not required

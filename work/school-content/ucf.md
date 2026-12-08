@@ -9,7 +9,7 @@ h1: UCF Letters of Recommendation: Not Part of General Admission
 eyebrow: Orlando, Florida · Common App or UCF application
 summary: General admission=Not required, not considered | Policy since=Fall 2019 | Limited/restricted majors=May include a recommendation | Appeals=Letters may be submitted | Essay=Optional but strongly recommended
 card: Letters are not required or considered for general admission | Limited and restricted access majors may ask for one | Denied students who appeal may submit letters | UCF strongly recommends the optional essay
-related: ../uf-letters-of-recommendation/=UF's no-letter policy | ../usf-letters-of-recommendation/=USF's letter policy | ../../job-application-recommendation-letter-sample/=Recommendation letter sample | ../../blog/how-to-ask-someone-to-write-a-letter-of-recommendation/=How to ask for a letter
+related: ../uf-letters-of-recommendation/=UF's no-letter policy | ../usf-letters-of-recommendation/=USF's letter policy | ../../job-application-recommendation-letter-sample/=Recommendation letter sample | ../../how-to-ask-for-a-recommendation-letter/=How to ask for a recommendation letter
 group: none
 verdict: Not required and not considered since 2019
 ---

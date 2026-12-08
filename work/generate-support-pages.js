@@ -73,7 +73,6 @@ function footer(prefix) {
         <a href="${prefix}about.html">About Us</a>
         <a href="${prefix}recommendation-letter-faq/">FAQ</a>
         <a href="${prefix}privacy.html">Privacy</a>
-        <a href="${prefix}partners.html">Partners</a>
         <a href="${prefix}blog.html">Blog</a>
       </nav>
     </footer>`;
@@ -208,6 +207,10 @@ ${GA_SNIPPET}
   </body>
 </html>`;
 }
+
+// Retired 2026-12-08: these pages are now hand-written.
+console.log('generate-support-pages.js is retired: about.html and recommendation-letter-faq/ are built by build-template-pages.py.');
+process.exit(0);
 
 fs.writeFileSync(path.join(outputRoot, "about.html"), aboutHtml());
 const faqDir = path.join(outputRoot, "recommendation-letter-faq");

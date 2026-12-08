@@ -9,7 +9,7 @@ h1: Yale School of Medicine Letters of Recommendation: Committee Letter or Three
 eyebrow: New Haven, Connecticut · AMCAS
 summary: Recommended=Premedical committee letter, for MD and MD/PhD | Without a committee=At least three individual letters | Science letter=Helpful but not mandatory | MD/PhD=Letter from your most recent research mentor | Letter deadline=November 15
 card: Committee letter recommended for all applicants | Otherwise three or more individual letters | One science letter helps but is not required | All letters through AMCAS by November 15
-related: ../../harvard-medical-school/letters-of-recommendation/=Harvard Medical School letters | ../../icahn-school-of-medicine-mount-sinai/letters-of-recommendation/=Icahn School of Medicine letters | ../../../medical-school-recommendation-letter-sample/=Medical school recommendation letter sample | ../../../what-makes-a-strong-recommendation-letter/=What makes a strong recommendation letter
+related: ../../harvard-medical-school/letters-of-recommendation/=Harvard Medical School letters | ../../icahn-school-of-medicine-mount-sinai/letters-of-recommendation/=Icahn School of Medicine letters | ../../../medical-school-recommendation-letter-sample/=Medical school recommendation letter sample | ../../../recommendation-letter-faq/=Recommendation letter FAQ
 service: AMCAS
 letters: 3+
 committee: Recommended

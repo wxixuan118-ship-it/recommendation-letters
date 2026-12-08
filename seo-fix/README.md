@@ -5,12 +5,12 @@
 
 | 文件 | 用途 |
 |---|---|
-| `rl_redirects.caddy` | Caddy 规则：88 条 301 + 2 条 410 + www→非 www |
+| `rl_redirects.caddy` | Caddy 规则：96 条 301 + 3 条 410 + www→非 www |
 | `redirect-map.tsv` | 同一份规则的表格版（可导入 Cloudflare Bulk Redirects） |
-| `sitemap-urls-remove.txt` | 当前 `public/sitemap.xml` 里还应删掉的 37 个网址（23 个 `/schools/med/`、11 个 `/pages/*.html`、3 个并入 FAQ 的问答页） |
+| `sitemap-urls-remove.txt` | 应从 Search Console 旧 sitemap 记录里删掉的 46 个网址（`/schools/med/`、`/pages/*.html`、并入其他页的问答页和博文、已删除的 partners 页等） |
 
 覆盖范围：`/schools/med/*` → `/medical-schools/*/letters-of-recommendation/`；`/schools/undergrad/*` → 新本科页；
-`/pages/*.html`；博文 `.html`；`retired-pages.js` 里的 11 个退役页；3 个问答页 → FAQ。
+`/pages/*.html`；博文 `.html`；`retired-pages.js` 里的退役页；3 个问答页 → FAQ；3 篇重复博文 → 对应主页面（2026-12-08）。
 **不**跳转 `how-long-should-a-recommendation-letter-be` 和 `difference-between-reference-letter-and-recommendation-letter`（已重写为正式页面）。
 
 ## 部署
@@ -32,3 +32,4 @@ for u in https://www.recommendation-letters.com/ https://recommendation-letters.
 ## 判断说明
 - 原 `_redirects` 把两个 `/pages/*word|google-docs.html` 跳到 `/about.html`（内容不相关，易被当软 404），这里改为跳首页。
 - UNC 医学院在新结构里没有对应页面，老网址返回 410。
+- `/partners.html`（与本站主题无关的合作伙伴页）已删除，返回 410（2026-12-08）。

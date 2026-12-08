@@ -9,7 +9,7 @@ h1: Michigan Medical School Letters of Recommendation: Three to Four, or a Commi
 eyebrow: Ann Arbor, Michigan · AMCAS
 summary: Individual letters=Three to four | Committee packet=Accepted in place of individual letters | Delivery=AMCAS Letter Service only | MSTP (MD-PhD)=Up to six letters | Writer guidance=AAMC letters of evaluation guidelines
 card: Three to four individual letters | Or a committee packet with several letters | Never send letters directly to Michigan | MD-PhD applicants may send up to six
-related: ../../ohio-state-university-college-of-medicine/letters-of-recommendation/=Ohio State College of Medicine letters | ../../northwestern-feinberg-school-of-medicine/letters-of-recommendation/=Feinberg School of Medicine letters | ../../../medical-school-recommendation-letter-sample/=Medical school recommendation letter sample | ../../../who-should-write-a-recommendation-letter/=Who should write a recommendation letter
+related: ../../ohio-state-university-college-of-medicine/letters-of-recommendation/=Ohio State College of Medicine letters | ../../northwestern-feinberg-school-of-medicine/letters-of-recommendation/=Feinberg School of Medicine letters | ../../../medical-school-recommendation-letter-sample/=Medical school recommendation letter sample | ../../../recommendation-letter-faq/=Recommendation letter FAQ
 service: AMCAS
 letters: 3 to 4
 committee: Accepted

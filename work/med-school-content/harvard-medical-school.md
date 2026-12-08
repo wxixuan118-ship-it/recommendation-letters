@@ -9,7 +9,7 @@ h1: Harvard Medical School Letters of Recommendation: Up to Six, Chosen With Car
 eyebrow: Boston, Massachusetts · AMCAS
 summary: How letters arrive=AMCAS Letter Service | Usual maximum=Six letters | Above six=Only additional research supervisor letters | Working since college=Include a letter from your employer | HMS criteria=Strongly recommended, not strict rules
 card: All letters go through AMCAS | Up to six letters in most cases | Extra letters only from research supervisors | Working applicants: include an employer letter
-related: ../../johns-hopkins-school-of-medicine/letters-of-recommendation/=Johns Hopkins medical school letters | ../../yale-school-of-medicine/letters-of-recommendation/=Yale School of Medicine letters | ../../../medical-school-recommendation-letter-sample/=Medical school recommendation letter sample | ../../../what-makes-a-strong-recommendation-letter/=What makes a strong recommendation letter
+related: ../../johns-hopkins-school-of-medicine/letters-of-recommendation/=Johns Hopkins medical school letters | ../../yale-school-of-medicine/letters-of-recommendation/=Yale School of Medicine letters | ../../../medical-school-recommendation-letter-sample/=Medical school recommendation letter sample | ../../../recommendation-letter-faq/=Recommendation letter FAQ
 service: AMCAS
 letters: Up to 6
 committee: Accepted

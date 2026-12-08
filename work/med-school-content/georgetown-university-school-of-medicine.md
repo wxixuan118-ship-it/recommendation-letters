@@ -9,7 +9,7 @@ h1: Georgetown School of Medicine Letters of Recommendation: Two Minimum, Five M
 eyebrow: Washington, DC · AMCAS
 summary: Preferred=Pre-medical committee packet | Without a committee=At least two individual letters | Maximum=Five letters | Recommended mix=Academic, clinical and service | Non-academic letters only=After more than three years out of school
 card: Committee packet preferred when available | Otherwise at least two letters, five maximum | Balance academic, clinical and service writers | Paper letters are discarded: use AMCAS
-related: ../../johns-hopkins-school-of-medicine/letters-of-recommendation/=Johns Hopkins medical school letters | ../../university-of-pittsburgh-school-of-medicine/letters-of-recommendation/=Pitt School of Medicine letters | ../../../medical-school-recommendation-letter-sample/=Medical school recommendation letter sample | ../../../who-should-write-a-recommendation-letter/=Who should write a recommendation letter
+related: ../../johns-hopkins-school-of-medicine/letters-of-recommendation/=Johns Hopkins medical school letters | ../../university-of-pittsburgh-school-of-medicine/letters-of-recommendation/=Pitt School of Medicine letters | ../../../medical-school-recommendation-letter-sample/=Medical school recommendation letter sample | ../../../recommendation-letter-faq/=Recommendation letter FAQ
 service: AMCAS
 letters: 2 to 5
 committee: Preferred
