@@ -1,0 +1,129 @@
+---
+name: Georgetown University
+short: Georgetown
+state: Washington, D.C.
+updated: 2026-12-08
+title: Georgetown Letters of Recommendation: Requirements
+description: Georgetown letters of recommendation: one counselor letter, one teacher letter and an optional second teacher. Subject rules by school and deadlines.
+h1: Georgetown Letters of Recommendation: Counselor, Teacher and School Fit
+eyebrow: Washington, D.C. · Georgetown application
+summary: Counselor letter=Required | Teacher letter=One required | Second teacher=Optional | Subject guidance=Depends on your Georgetown school | Other requirement=Alumni interview offered
+card: One counselor letter is required | One teacher letter is required | A second teacher letter is optional | Match your teacher's subject to your Georgetown school
+related: ../uva-letters-of-recommendation/=UVA's letter requirements | ../boston-university-letters-of-recommendation/=Boston University's requirements | ../../letter-of-recommendation-template-for-college-application/=College application recommendation template | ../../blog/how-to-ask-someone-to-write-a-letter-of-recommendation/=How to ask someone to recommend you
+---
+Georgetown letters of recommendation are simpler than many applicants expect. Georgetown requires one counselor letter and one teacher letter, and it welcomes an optional second teacher letter. The detail that sets Georgetown apart is its subject guidance: depending on which of its undergraduate schools you apply to, Georgetown asks that at least one teacher letter come from a particular kind of teacher.
+
+## Georgetown's requirement
+
+Georgetown's first-year application requirements list:
+
+- **A counselor letter of recommendation**, submitted with your high school transcript and school profile as part of the secondary school materials.
+- **One teacher letter of recommendation.**
+- **An optional second teacher letter**, if you would like another perspective included.
+
+Applicants enter recommender names and email addresses on Georgetown's recommendation request form, and the system emails each person. Students who apply through the Common Application can request school materials, including teacher recommendations, through that platform.
+
+## Subject guidance by Georgetown school
+
+Georgetown admits students to its individual schools, and each has a preference for the teacher who writes:
+
+- **McDonough School of Business:** at least one recommendation from a math or social studies teacher.
+- **Science, health or mathematics programs:** at least one recommendation from a science or math teacher. This includes many applicants to Georgetown College's science majors and to the School of Health.
+- **Language programs:** at least one recommendation from a world language teacher.
+
+Applicants to the Walsh School of Foreign Service and to most humanities and social science majors in Georgetown College have more freedom. A history, government, English or language teacher who can speak to analytical writing and global curiosity is a natural fit for the School of Foreign Service.
+
+## Choosing your required teacher
+
+Because Georgetown requires only one teacher letter, choose the strongest writer first and worry about a second letter later. Signs of a strong choice include a teacher from junior or senior year who saw you in a demanding course, who knows your work beyond test scores and who can describe how you participate in discussion. If you are applying to a school with subject guidance, make sure the required letter meets it. You can use the optional second letter to show another side of you.
+
+## When the optional second teacher helps
+
+A second Georgetown teacher letter is worth adding when it covers different ground. Examples:
+
+- An SFS applicant whose required letter comes from a government teacher adds a world language teacher who watched them become fluent.
+- A McDonough applicant with a math teacher letter adds an English teacher who can speak to communication and writing.
+- A pre-med applicant whose required letter is from a biology teacher adds a history teacher who knows their ethical reasoning and service.
+
+If your second teacher would describe the same strengths as your first, one letter is enough.
+
+## The alumni interview
+
+Georgetown is one of the few highly selective universities that offers an alumni interview to most applicants, conducted by members of its Alumni Admissions Program. The interview report is not a recommendation letter, but it plays a similar role by adding an outside adult's impression. Prepare for it as seriously as you prepare your recommenders, and be ready to talk about why you chose your specific Georgetown school.
+
+## Timeline for Georgetown letters of recommendation
+
+Georgetown offers non-binding Early Action with a November 1 deadline and Regular Decision with a January deadline. Teacher reports and counselor materials are due on the same schedule; sources list the Regular Decision teacher deadline as early to mid-January depending on the year, so check the current dates. A midyear school report with first-semester senior grades is due in February.
+
+Ask your teacher in late spring or at the start of senior year. Georgetown's application has its own parts and schedule, so remind recommenders that Georgetown is on your list and that the request may arrive from Georgetown's system rather than only through Naviance or the Common App.
+
+## Briefing your recommenders
+
+Georgetown values intellectual seriousness, service and an interest in the world beyond campus, themes rooted in its Jesuit tradition. You can help your teachers by sharing:
+
+- Which Georgetown school you are applying to and why.
+- A few memorable moments from their class.
+- Any service, faith or community work you want them to be aware of, even if it happened outside class.
+- Your Early Action or Regular Decision deadline.
+
+Teachers should write honestly about you rather than trying to match Georgetown's values. Sharing context simply helps them remember relevant examples.
+
+## When your counselor barely knows you
+
+At large public high schools, a counselor may be responsible for hundreds of seniors and may know you mainly through your transcript. Georgetown still requires the counselor letter, so make it as informative as possible. Book a meeting in September, bring a one-page summary of your activities and responsibilities, and mention anything in your record that needs explaining, such as a semester affected by illness or a move between schools. If your counselor cannot write a detailed letter, a thoughtful optional second teacher letter becomes more valuable, because it gives Georgetown another adult who knows your work closely.
+
+## Mistakes to avoid
+
+- Assuming Georgetown requires two teacher letters and stressing over the second.
+- Ignoring the subject guidance for business, science or language programs.
+- Forgetting the midyear report, which your counselor sends in February.
+- Treating the alumni interview as optional when it is offered to you.
+
+## A sample request to a Georgetown teacher
+
+After you ask in person, follow up in writing. For example:
+
+"Thank you for agreeing to write my teacher recommendation. I am applying Early Action to Georgetown's Walsh School of Foreign Service, and recommendations are due November 1. You should receive a request from Georgetown's application system. I have attached my research paper on water rights along the Mekong from your AP World History class, notes on the Model UN conference where I represented Vietnam and a short paragraph on why SFS appeals to me."
+
+Because Georgetown's system sends its own requests, mention that the email may come from Georgetown directly so your teacher does not mistake it for spam.
+
+## Deferral and Regular Decision
+
+Georgetown's Early Action round is non-binding, and some applicants are deferred to Regular Decision. Deferred files are reviewed again with your midyear grades. A new recommendation is usually unnecessary. If you have a meaningful update, such as a significant award or a change in your senior schedule, contact Georgetown admissions about the appropriate way to share it.
+
+## International and transfer applicants
+
+International first-year applicants follow the same counselor-plus-teacher structure. Letters written in another language should include an English translation. Transfer applicants submit a dean's or college official's report and a college instructor's recommendation rather than high school letters, so check the transfer instructions separately.
+
+## Georgetown letters of recommendation and the school-specific essay
+
+Every Georgetown applicant writes an essay tied to the school they are applying to. Your teacher letter is read alongside it. When your essay explains why you want to study business, foreign service, health or the liberal arts at Georgetown, and your teacher independently describes the curiosity behind that interest, the two pieces strengthen each other. That is the real reason to share your school choice with your recommender.
+
+## Tracking your Georgetown file
+
+Georgetown gives each applicant access to an online status page. Check it a week or two after you submit to confirm that your counselor letter, teacher letter, transcript and school profile have arrived. Because Georgetown uses its own request system in addition to the Common App, a letter occasionally lands in a different queue than you expect. If something is listed as missing, confirm with your recommender before contacting admissions, and include your full name and date of birth in any message.
+
+## Thinking ahead to college references
+
+Georgetown students apply for internships on Capitol Hill, fellowships, study abroad programs and research opportunities, many of which require faculty references within the first two years. The habits that make high school letters strong apply in college too: participate actively, visit office hours and let faculty see your work in progress. Starting those relationships early will make your next round of references much easier.
+
+## Check Georgetown's official page
+
+Read Georgetown's [letters of recommendation FAQ](https://uadmissions.georgetown.edu/faq/faq-letters-of-recommendation/) and its application requirements page before inviting recommenders, since details can change between cycles.
+
+## FAQ: Georgetown recommendation questions
+
+### How many letters of recommendation does Georgetown require?
+Two: one counselor letter and one teacher letter. A second teacher letter is optional.
+
+### Which teacher should write for the McDonough School of Business?
+Georgetown asks business applicants for at least one recommendation from a math or social studies teacher.
+
+### Do science and health applicants need a specific teacher?
+Yes. Applicants to science, health or mathematics programs should have at least one recommendation from a science or math teacher.
+
+### Can I submit Georgetown recommendations through the Common App?
+Applicants who use the Common Application can request school materials, including teacher recommendations, through that platform. Others use Georgetown's recommendation request form.
+
+### Does the Georgetown alumni interview replace a recommendation?
+No. The interview is a separate part of the process, though it adds an outside perspective in a similar way.
