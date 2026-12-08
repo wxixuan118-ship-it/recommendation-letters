@@ -10,6 +10,8 @@ eyebrow: New Haven, Connecticut · Common App, Coalition or QuestBridge
 summary: Teacher letters=Two, from core academic subjects | Counselor letter=Required | No counselor?=A school administrator | Extra letters=Not encouraged | Applications=Common App, Coalition, QuestBridge
 card: Two letters from teachers of core academic subjects | One counselor letter, or an administrator if there is no counselor | Extra recommendations are not encouraged | Letters are read closely in Yale's holistic review
 related: ../duke-letters-of-recommendation/=Duke's recommendation requirements | ../stanford-letters-of-recommendation/=Stanford's teacher and counselor letters | ../../letter-of-recommendation-template-for-college-application/=College application recommendation template | ../../what-makes-a-strong-recommendation-letter/=What makes a recommendation strong
+group: required
+verdict: Two core-subject teachers plus a counselor letter
 ---
 Yale letters of recommendation come from two teachers of core academic subjects and one school counselor. Those three letters carry real weight: Yale's admissions office has said repeatedly that recommendations are among the most useful parts of the file because they come from people who have watched an applicant learn, struggle and contribute over time. What Yale does not want is a stack of additional letters, and its instructions say so directly.
 

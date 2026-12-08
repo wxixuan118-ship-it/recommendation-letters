@@ -10,6 +10,8 @@ eyebrow: Pittsburgh, Pennsylvania · Common App
 summary: Counselor letter=Required | Teacher letter=One required | Third letter=Allowed, but only two are considered | Teacher subject=Whoever knows you best | Platform=Common App
 card: One counselor recommendation is required | One teacher recommendation is required | Committees consider only two recommendations | The teacher need not teach your intended major
 related: ../mit-letters-of-recommendation/=MIT's teacher evaluations | ../georgia-tech-letters-of-recommendation/=Georgia Tech's optional letters | ../../academic-letter-of-recommendation-template/=Academic recommendation template | ../../tips-for-writing-a-recommendation-letter/=Tips for strong recommendation letters
+group: required
+verdict: Counselor plus one teacher; only two letters are read
 ---
 Carnegie Mellon letters of recommendation are simpler than many applicants expect: CMU requires two letters, one from your high school counselor and one from a teacher. You may submit a third recommendation, but CMU's admission page states plainly that committees consider only two recommendations in the decision-making process. The rest of this guide covers who should write those two letters, how CMU's colleges differ, and the exceptions for the School of Music and the Qatar campus.
 

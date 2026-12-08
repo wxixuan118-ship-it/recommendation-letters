@@ -10,6 +10,8 @@ eyebrow: Minneapolis–Saint Paul, Minnesota · Common App or U of M application
 summary: Required=No | Application needs=Application, fee, self-reported academic record | Voluntary letter=Only if it gives specific academic insight | Test-optional=No substitute materials needed | Some programs=Separate rules
 card: Letters are not required for freshman admission | The application needs only three items | A voluntary letter should give specific academic insight | Test-optional applicants don't need substitutes
 related: ../uw-madison-letters-of-recommendation/=UW-Madison's one-letter requirement | ../asu-letters-of-recommendation/=ASU and Barrett rules | ../../academic-letter-of-recommendation-template/=Academic recommendation template | ../../what-to-include-in-a-recommendation-letter/=What to include in a recommendation
+group: optional
+verdict: Not required; a voluntary letter only if it adds academic insight
 ---
 University of Minnesota letters of recommendation are not required for freshman admission to the Twin Cities campus. The university's admissions site says the freshman application needs three items: the application, the application fee and a self-reported academic record. No letters or essays are required. Counselor guidance adds that a recommendation can be submitted voluntarily, but only if it provides specific insight about academic abilities. Here is how to decide whether a voluntary letter makes sense.
 

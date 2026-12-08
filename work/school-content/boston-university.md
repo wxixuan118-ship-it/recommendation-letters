@@ -10,6 +10,8 @@ eyebrow: Boston, Massachusetts · Common App
 summary: Counselor=Recommendation with school report | Teacher=Teacher evaluation via Common App | Best teacher=Core academic subject | Special programs=May add requirements | Platform=Common App
 card: Your counselor submits a recommendation and school report | A teacher submits a Common App teacher evaluation | Accelerated and arts programs may ask for more | Choose a core teacher who knows your work well
 related: ../northeastern-letters-of-recommendation/=Northeastern's requirements | ../nyu-letters-of-recommendation/=NYU's one-letter requirement | ../../letter-of-recommendation-template-for-student/=Student recommendation template | ../../how-to-ask-for-a-recommendation-letter/=How to ask for a recommendation
+group: required
+verdict: Counselor recommendation plus a teacher evaluation
 ---
 BU letters of recommendation are part of the set of credentials Boston University asks every first-year applicant to submit. Your teachers and guidance counselor provide these materials through the Common App: a counselor recommendation with your school report, and a teacher evaluation. BU's own credentials page describes the teacher evaluation form as something submitted by teachers and counselors, and third-party guides commonly describe the requirement as one counselor and one teacher recommendation. Several BU programs, especially accelerated and arts programs, add requirements of their own.
 

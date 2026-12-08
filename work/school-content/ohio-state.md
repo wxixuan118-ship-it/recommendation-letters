@@ -10,6 +10,8 @@ eyebrow: Columbus, Ohio · Common App
 summary: Required=No | Maximum=Two letters | Who sends=Your counselor, electronically via Common App | Writers=Teacher or counselor | Eminence Fellows=Separate requirements
 card: Letters are optional for first-year applicants | Up to two letters may be sent | Your counselor sends them through the Common App | Special programs like Eminence have their own rules
 related: ../university-of-michigan-letters-of-recommendation/=University of Michigan's requirements | ../purdue-letters-of-recommendation/=Purdue's optional letters | ../../letter-of-recommendation-template-for-scholarship/=Scholarship recommendation template | ../../how-to-ask-for-a-recommendation-letter/=How to ask for a recommendation
+group: optional
+verdict: Optional, up to two, sent by your counselor
 ---
 Ohio State letters of recommendation are optional for first-year applicants to the Columbus campus. Ohio State's application steps list a teacher or counselor recommendation as optional and explain that, while not required, your counselor may send a maximum of two letters electronically through the Common Application. This guide explains when optional letters help, how they are sent and which special programs have different rules.
 

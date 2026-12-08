@@ -10,6 +10,8 @@ eyebrow: New York City · Common App
 summary: Required letters=One | Who can write it=Teacher, counselor, coach or supervisor | Best choice=Recent academic teacher | Optional letters=Accepted when they add context | Platform=Common App
 card: NYU requires one letter of recommendation | It can come from a teacher, counselor or other adult in authority | A recent academic teacher is usually the strongest choice | Optional letters help only when they add new context
 related: ../georgetown-letters-of-recommendation/=Georgetown recommendation rules | ../boston-university-letters-of-recommendation/=Boston University's requirements | ../../job-application-recommendation-letter-sample/=Recommendation letter from a supervisor | ../../how-to-ask-for-a-recommendation-letter/=How to ask for a recommendation letter
+group: required
+verdict: One letter required; extra letters optional
 ---
 NYU letters of recommendation are more flexible than at most selective universities. NYU's official first-year application page says it requires one letter of recommendation, and that letter can come from a teacher, counselor, coach, supervisor or anyone else in a position of authority who knows you. Many applicants still send more than one, and NYU's own admissions blog explains when that makes sense. Here is how to decide what to submit.
 

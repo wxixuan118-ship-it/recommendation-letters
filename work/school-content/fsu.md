@@ -10,6 +10,8 @@ eyebrow: Tallahassee, Florida · Common App or FSU application
 summary: First-year decision=Letters play no role | Appeals=Letters may be submitted | What FSU reviews=Grades, rigor, tests, essay, activities | Scholarships=Check each program | Policy history=Long-standing
 card: Letters play no role in FSU admission decisions | Denied students who appeal may submit letters | FSU focuses on grades, rigor, essay and activities | Some scholarships have their own rules
 related: ../uf-letters-of-recommendation/=UF's no-letter policy | ../ucf-letters-of-recommendation/=UCF's letter policy | ../../personal-recommendation-letter-template/=Personal recommendation letter template | ../../recommendation-letter-writing-guide/=Recommendation letter writing guide
+group: none
+verdict: No role in decisions; letters only on appeal
 ---
 FSU letters of recommendation do not factor into first-year admission decisions. Florida State University's admissions materials state that letters play no role in deciding admission, a position FSU has held for years. The one exception is an appeal: students who are denied and choose to appeal can submit letters along with other supporting documents. This guide explains what FSU reviews instead, how the appeal works and why community advice about sending letters is outdated.
 

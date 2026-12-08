@@ -10,6 +10,8 @@ eyebrow: Durham, North Carolina · Common App or QuestBridge
 summary: Counselor letter=Required | Teacher letters=Two | Best teachers=Core classes, last two years | Formats=Common App, email, fax or mail | Optional letter=Allowed if it adds new information
 card: One counselor recommendation | Two teacher recommendations from core academic classes | Choose teachers from your last two years of school | Extra letters only when they add something new
 related: ../vanderbilt-letters-of-recommendation/=Vanderbilt's letter requirements | ../unc-chapel-hill-letters-of-recommendation/=UNC Chapel Hill's letter policy | ../../teacher-recommendation-letter-template/=Teacher recommendation template | ../../tips-for-writing-a-recommendation-letter/=Tips for writing a recommendation letter
+group: required
+verdict: Counselor plus two teachers from core classes
 ---
 Duke letters of recommendation follow the classic selective-college pattern: one letter from your school counselor and two from teachers. Duke's admissions office adds a useful detail: the teachers should ideally teach core academic classes and should have taught you in your last two years of high school. Duke is also flexible about format, which helps applicants from schools that do not use the Common App's recommendation tools.
 

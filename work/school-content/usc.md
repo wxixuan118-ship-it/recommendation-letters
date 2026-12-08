@@ -10,6 +10,8 @@ eyebrow: Los Angeles, California · Common App
 summary: Required letters=One | Writer=School counselor or a teacher | Some majors=Require additional letters | Number of letters=Does not affect decisions | Platform=Common App
 card: USC requires one letter of recommendation | It can come from your counselor or a teacher | Some programs, such as Cinematic Arts, ask for more | Sending extra letters does not improve your odds
 related: ../ucla-letters-of-recommendation/=UCLA's no-letter policy | ../stanford-letters-of-recommendation/=Stanford's recommendation requirements | ../../letter-of-recommendation-template-for-college-application/=College application recommendation template | ../../what-to-include-in-a-recommendation-letter/=What to include in a recommendation letter
+group: required
+verdict: One letter from your counselor or a teacher
 ---
 USC letters of recommendation are lighter than most applicants assume. USC requires one letter for first-year admission, and it can come from either your school counselor or a teacher from your school. Some programs, most notably in the arts, ask for more. USC also states that the number of recommendations it receives does not factor into its decision, so extra letters do not earn extra credit. The goal is one excellent letter, plus whatever your specific major requires.
 

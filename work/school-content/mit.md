@@ -10,6 +10,8 @@ eyebrow: Cambridge, Massachusetts · MIT Application
 summary: Teacher evaluations=Two required | Suggested mix=One math/science, one humanities/social science/language | Counselor=Secondary school report | Supplemental letter=Optional | Application=MIT's own portal (not Common App)
 card: Two teacher evaluations are required | One STEM teacher and one humanities teacher is the recommended mix | Your counselor submits the secondary school report | A supplemental letter is optional, not expected
 related: ../../teacher-recommendation-letter-template/=Teacher recommendation template | ../carnegie-mellon-letters-of-recommendation/=Carnegie Mellon's letter requirements | ../georgia-tech-letters-of-recommendation/=Georgia Tech's optional recommendations | ../../blog/how-to-ask-for-a-letter-of-recommendation-via-email/=How to ask for a letter by email
+group: required
+verdict: Two teachers (one STEM, one humanities) plus the counselor report
 ---
 MIT letters of recommendation come from two teachers who complete MIT's evaluation form, plus a secondary school report from your counselor. MIT runs its own application rather than the Common App, so these requests go out through the MIT applicant portal, and the wording of the forms is specific to MIT. Getting the pairing right matters more here than at many schools, because MIT readers rely on teachers to describe how an applicant actually thinks.
 

@@ -21,7 +21,11 @@ pages do not share template prose. Format:
     Answer paragraph.
 
 Inline markup: [text](href) links and **bold**.
-Output: public/schools/<slug>-letters-of-recommendation/index.html and summary.svg
+Each school file also carries `group` (required | optional | program | none) and `verdict`
+(one line), which feed the /schools/ directory page built from work/schools-index.md.
+
+Output: public/schools/<slug>-letters-of-recommendation/index.html and summary.svg,
+plus public/schools/index.html (rebuilt on every run)
 Usage: python3 work/build-school-pages.py [slug ...]
 """
 import html
@@ -328,7 +332,204 @@ def build(slug):
     return d
 
 
+GROUPS = [
+    ("required", "Schools that require letters of recommendation",
+     "Every first-year applicant to these schools submits at least one letter or teacher evaluation."),
+    ("optional", "Schools where letters are optional",
+     "Your application is complete without a letter, but these schools will read one if you send it."),
+    ("program", "Letters only for honors programs, invitations or special reviews",
+     "General admission does not use letters here, but a specific program or an invitation step does."),
+    ("none", "Schools that do not use letters of recommendation",
+     "These schools make first-year decisions without reading letters."),
+]
+GROUP_LABEL = {"required": "Required", "optional": "Optional", "program": "Program-only", "none": "Not used"}
+
+
+def index_svg(counts):
+    total = sum(n for _, n in counts)
+    colors = ["#2f6f5e", "#5f9b88", "#c58b3c", "#8a8f98"]
+    bars = []
+    for i, ((label, n), c) in enumerate(zip(counts, colors)):
+        y = 96 + i * 46
+        w = round(440 * n / total)
+        bars.append(
+            f'<text x="30" y="{y + 20}" font-size="18" fill="#1f2933">{esc(label)}</text>'
+            f'<rect x="190" y="{y}" width="{w}" height="28" rx="6" fill="{c}"/>'
+            f'<text x="{200 + w}" y="{y + 20}" font-size="18" font-weight="700" fill="#1f2933">{n} schools</text>'
+        )
+    return (
+        '<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" '
+        'role="img" aria-label="Which colleges require letters of recommendation, by group">'
+        '<rect width="760" height="300" rx="18" fill="#f6f4ee"/>'
+        '<rect x="0" y="0" width="760" height="62" rx="18" fill="#2f6f5e"/>'
+        '<rect x="0" y="40" width="760" height="22" fill="#2f6f5e"/>'
+        f'<text x="30" y="40" font-size="22" font-weight="700" fill="#ffffff" font-family="Georgia, serif">'
+        f'Letters of recommendation at {total} US universities</text>'
+        f'<g font-family="Helvetica, Arial, sans-serif">{"".join(bars)}</g></svg>\n'
+    )
+
+
+def build_index():
+    """Build public/schools/index.html from the same per-school sources plus work/schools-index.md."""
+    meta, body = parse(ROOT / "work" / "schools-index.md")
+    url = f"{BASE}/schools/"
+    intro, article, faq, faq_heading = render_article(blocks(body))
+    schools = []
+    for p in sorted(SRC.glob("*.md")):
+        m, _ = parse(p)
+        m["slug"] = p.stem
+        schools.append(m)
+    order = [g for g, _, _ in GROUPS]
+    schools.sort(key=lambda m: (order.index(m["group"]), m["short"].lower()))
+
+    def href(m):
+        return f"./{m['slug']}-letters-of-recommendation/"
+
+    rows = "\n".join(
+        f'              <tr><td><a href="{href(m)}">{esc(m["short"])}</a></td><td>{esc(m["state"])}</td>'
+        f"<td>{GROUP_LABEL[m['group']]}</td><td>{esc(m['verdict'])}</td></tr>"
+        for m in schools
+    )
+    group_html = []
+    for g, h2, lead in GROUPS:
+        cards = "\n".join(
+            f"""          <article class="blog-card">
+            <p class="eyebrow">{esc(m['state'])}</p>
+            <h3><a href="{href(m)}">{esc(m['short'])} letters of recommendation</a></h3>
+            <p>{esc(m['verdict'])}.</p>
+          </article>"""
+            for m in schools if m["group"] == g
+        )
+        n = sum(1 for m in schools if m["group"] == g)
+        group_html.append(f"""      <section class="seo-copy" id="{g}">
+        <p class="eyebrow">{GROUP_LABEL[g]} &middot; {n} schools</p>
+        <h2>{esc(h2)}</h2>
+        <p>{esc(lead)}</p>
+        <div class="blog-grid">
+{cards}
+        </div>
+      </section>""")
+
+    schemas = [
+        {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{BASE}/"},
+                {"@type": "ListItem", "position": 2, "name": "Schools", "item": url},
+            ],
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "name": meta["h1"],
+            "description": meta["description"],
+            "url": url,
+            "dateModified": meta["updated"],
+            "mainEntity": {
+                "@type": "ItemList",
+                "numberOfItems": len(schools),
+                "itemListElement": [
+                    {"@type": "ListItem", "position": i + 1, "name": m["name"],
+                     "url": f"{BASE}/schools/{m['slug']}-letters-of-recommendation/"}
+                    for i, m in enumerate(schools)
+                ],
+            },
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {"@type": "Question", "name": qq,
+                 "acceptedAnswer": {"@type": "Answer", "text": " ".join(plain(a) for a in aa)}}
+                for qq, aa in faq
+            ],
+        },
+    ]
+    ld = "\n".join(
+        f'    <script type="application/ld+json">{json.dumps(s, ensure_ascii=False)}</script>' for s in schemas
+    )
+    faq_html = "\n".join(
+        f"          <details>\n            <summary>{inline(qq)}</summary>\n"
+        + "".join(f"            <p>{inline(a)}</p>\n" for a in aa)
+        + "          </details>"
+        for qq, aa in faq
+    )
+    counts = [(GROUP_LABEL[g], sum(1 for m in schools if m["group"] == g)) for g, _, _ in GROUPS]
+    alt = "Which colleges require letters of recommendation: " + "; ".join(f"{l}: {n} schools" for l, n in counts)
+    up = lambda s: s.replace('"../../', '"../')  # index lives one level higher than school pages
+    page = f"""<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="{esc(meta['description'])}" />
+    <meta property="og:title" content="{esc(meta['title'])}" />
+    <meta property="og:description" content="{esc(meta['description'])}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="{url}" />
+    <title>{esc(meta['title'])}</title>
+    <meta property="og:image" content="{url}summary.svg" />
+    <link rel="canonical" href="{url}" />
+    <link rel="stylesheet" href="../styles.css" />
+{ld}
+{HEAD_TAIL}
+  <body>
+{up(TOPBAR)}
+    <main>
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <span>Schools</span>
+      </nav>
+
+      <section class="template-page-hero">
+        <p class="eyebrow">{esc(meta['eyebrow'])}</p>
+        <h1>{esc(meta['h1'])}</h1>
+        {intro}
+      </section>
+
+      <section class="seo-copy" id="at-a-glance">
+        <p class="eyebrow">At a glance</p>
+        <h2>Which colleges require letters of recommendation: all 34 schools</h2>
+        <figure>
+          <img src="summary.svg" width="760" height="300" loading="lazy" alt="{esc(alt)}" style="max-width:100%;height:auto" />
+        </figure>
+        <div class="table-scroll">
+          <table class="length-table">
+            <thead><tr><th>School</th><th>State</th><th>Letters</th><th>What to send</th></tr></thead>
+            <tbody>
+{rows}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+{chr(10).join(group_html)}
+
+      <article class="blog-article">
+{article}
+      </article>
+
+      <section class="seo-copy" id="faq">
+        <p class="eyebrow">Common questions</p>
+        <h2>{inline(faq_heading)}</h2>
+        <div class="faq-list">
+{faq_html}
+        </div>
+      </section>
+    </main>
+{up(FOOTER)}
+  </body>
+</html>
+"""
+    (OUT / "index.html").write_text(page, encoding="utf-8")
+    (OUT / "summary.svg").write_text(index_svg(counts), encoding="utf-8")
+    return OUT / "index.html"
+
+
 if __name__ == "__main__":
     slugs = sys.argv[1:] or sorted(p.stem for p in SRC.glob("*.md"))
     for s in slugs:
         print("built", build(s).relative_to(ROOT))
+    print("built", build_index().relative_to(ROOT))

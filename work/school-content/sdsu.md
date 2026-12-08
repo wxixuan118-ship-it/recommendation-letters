@@ -10,6 +10,8 @@ eyebrow: San Diego, California · Cal State Apply
 summary: Regular first-year admission=No letters needed | EOP applicants=Two letters plus an essay | Application=Cal State Apply | Filing window=October 1 – November 30 | Test scores=Not used for eligibility
 card: Regular SDSU admission does not need letters | EOP applicants submit two letters and an essay | Apply through Cal State Apply, Oct 1 – Nov 30 | Coursework entered in the application drives decisions
 related: ../ucla-letters-of-recommendation/=UCLA's no-letter policy | ../uc-berkeley-letters-of-recommendation/=UC Berkeley's invited letters | ../../letter-of-recommendation-template-for-student/=Student recommendation template | ../../how-to-ask-for-a-recommendation-letter/=How to ask for a recommendation
+group: program
+verdict: Not needed for regular admission; EOP requires two
 ---
 SDSU letters of recommendation are not part of regular first-year admission. San Diego State applicants use Cal State Apply, the California State University system's application, and CSU guidance says applicants do not need to submit letters of recommendation, résumés or personal statements. Most decisions rest on the academic coursework you enter. The major exception is the Educational Opportunity Program (EOP), which asks for an essay and two letters.
 

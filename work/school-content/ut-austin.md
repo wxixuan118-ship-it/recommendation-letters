@@ -10,6 +10,8 @@ eyebrow: Austin, Texas · ApplyTexas or Common App
 summary: Required=No | Maximum=Two letters | Effect if omitted=Considered either way | Honors programs=Some require a letter | Platform=ApplyTexas or Common App
 card: Letters are optional for first-year admission | You may submit up to two | UT encourages perspectives from outside your high school | Some honors programs require a recommendation
 related: ../texas-am-letters-of-recommendation/=Texas A&M's optional letters | ../university-of-washington-letters-of-recommendation/=University of Washington's policy | ../../letter-of-recommendation-template-for-scholarship/=Scholarship recommendation template | ../../who-should-write-a-recommendation-letter/=Who should write your recommendation
+group: optional
+verdict: Optional, up to two letters
 ---
 UT Austin letters of recommendation are optional for first-year applicants. The university's admissions FAQ says you will be considered for admission whether you submit letters or not, and its application instructions allow up to two letters. Unlike many optional policies, UT also offers guidance on who should write them: it encourages letters from people outside your high school. Some freshman honors programs go further and require a recommendation. Here is how to decide what to submit.
 

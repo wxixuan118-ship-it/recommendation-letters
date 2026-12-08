@@ -10,6 +10,8 @@ eyebrow: Boston, Massachusetts · Common App
 summary: Teacher letter=One required | Counselor letter=One required | Extra letters=Optional, only if they add new information | Rounds=Early Action, Early Decision I and II, Regular | Platform=Common App
 card: One teacher recommendation is required | One school counselor recommendation is required | Experiential learning stories make strong letters | Extra letters only when they add something new
 related: ../boston-university-letters-of-recommendation/=Boston University's requirements | ../cornell-letters-of-recommendation/=Cornell's teacher evaluation rules | ../../internship-recommendation-letter-template/=Internship recommendation template | ../../reference-letter-template/=Reference letter template
+group: required
+verdict: One teacher plus one counselor
 ---
 Northeastern letters of recommendation follow a two-letter structure: one teacher recommendation and one school counselor recommendation, both submitted through the Common App. Older guides sometimes list two teacher letters, but Northeastern's own admissions pages state that it requires one teacher and one counselor recommendation. What makes Northeastern different from many peers is its emphasis on experiential learning through the co-op program, which can shape which teacher you ask and what you share with them.
 

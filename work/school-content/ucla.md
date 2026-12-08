@@ -10,6 +10,8 @@ eyebrow: Los Angeles, California · UC Application
 summary: Standard first-year applicants=Not accepted | Supplemental majors=May require letters | Waitlist=Not accepted | What replaces them=4 Personal Insight Questions | Application=UC Application
 card: Most first-year applicants: letters are not accepted | Arts & Architecture, Music, Nursing, TFT: check supplemental rules | Waitlisted students: no extra letters | Your voice comes through the Personal Insight Questions
 related: ../../letter-of-recommendation-template-for-college-application/=College application letter template | ../uc-berkeley-letters-of-recommendation/=How UC Berkeley handles invited letters | ../../blog/how-to-ask-someone-to-write-a-letter-of-recommendation/=Asking a teacher for a letter | ../../schools/=Compare college letter policies
+group: program
+verdict: Not accepted, except for majors with a supplemental review
 ---
 Short answer: UCLA letters of recommendation are not part of the regular first-year review. The UC Application has no teacher or counselor recommendation form, and the admission office states plainly in its first-year guide that it does not accept letters or offer interviews. A handful of UCLA schools with talent-based supplemental reviews are the exception, which is why the question keeps coming up every fall.
 

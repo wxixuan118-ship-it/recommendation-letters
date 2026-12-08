@@ -10,6 +10,8 @@ eyebrow: Tempe, Arizona · ASU application
 summary: General admission=No letters required | Barrett, The Honors College=Two letters required | Barrett letter type=At least one academic | Submission=Recommenders upload to Barrett | Barrett condition=ASU admission first
 card: General ASU admission does not require letters | Barrett, The Honors College requires two | At least one Barrett letter should be academic | Barrett reviews only after ASU admission is confirmed
 related: ../university-of-minnesota-letters-of-recommendation/=University of Minnesota's policy | ../clemson-letters-of-recommendation/=Clemson's honors letter rules | ../../letter-of-recommendation-template-for-student/=Student recommendation template | ../../how-to-ask-for-a-recommendation-letter/=How to ask for a recommendation
+group: program
+verdict: Not used for general admission; Barrett Honors requires two
 ---
 ASU letters of recommendation depend entirely on which application you are completing. For general admission to Arizona State University, letters are not required; ASU makes decisions based mainly on your academic record, including the core courses you completed and your grades. If you also apply to Barrett, The Honors College, the answer changes: Barrett's separate application requires two letters of recommendation, and at least one should be academic.
 

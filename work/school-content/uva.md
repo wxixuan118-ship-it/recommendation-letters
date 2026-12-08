@@ -10,6 +10,8 @@ eyebrow: Charlottesville, Virginia · Common App
 summary: Counselor=Recommendation or school form | Teacher=One, from a core academic subject | Core subjects=English, math, science, history, foreign language | Extra letters=Discouraged if repetitive | Platform=Common App
 card: One counselor recommendation | One teacher recommendation from a core subject | A school form can stand in if your counselor cannot write | Repetitive extra letters do not help
 related: ../virginia-tech-letters-of-recommendation/=Virginia Tech's no-letter policy | ../unc-chapel-hill-letters-of-recommendation/=UNC Chapel Hill's requirement | ../../teacher-recommendation-letter-template/=Teacher recommendation template | ../../structure-of-a-recommendation-letter/=Structure of a recommendation letter
+group: required
+verdict: Counselor plus one core-subject teacher
 ---
 UVA letters of recommendation consist of two pieces: one from your school counselor and one from a teacher of a core academic subject. That is fewer than many selective private universities, and the University of Virginia has long told applicants that more is not better. Its admission deans have written that a stack of repetitive recommendations does not help their review. If you choose your teacher carefully and give your counselor good information, two letters are all you need.
 

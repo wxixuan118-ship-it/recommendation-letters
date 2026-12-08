@@ -10,6 +10,8 @@ eyebrow: Madison, Wisconsin · Common App or UW System Application
 summary: Required letters=One | Writer=Academic source: teacher, professor or counselor | Engineering applicants=Math or science teacher encouraged | Submission=Common App, Naviance, email or form | Letter validity=One year
 card: One letter of recommendation is required | It should come from an academic source | Engineering applicants: a math or science teacher is encouraged | Submit through Common App, Naviance or the UW form
 related: ../university-of-michigan-letters-of-recommendation/=University of Michigan's requirements | ../university-of-minnesota-letters-of-recommendation/=University of Minnesota's policy | ../../letter-of-recommendation-template-for-student/=Student recommendation template | ../../how-long-should-a-recommendation-letter-be/=How long should a recommendation letter be
+group: required
+verdict: One letter from a teacher, professor or counselor
 ---
 UW-Madison letters of recommendation are a requirement, not an option, and that surprises many applicants. Within the Universities of Wisconsin system, Madison is the only campus that asks first-year applicants for a letter. The requirement is modest, just one letter from an academic source, but it is a required part of a complete application. Older guides that list Madison as a no-letter school are out of date, so plan for one strong recommendation from the start.
 

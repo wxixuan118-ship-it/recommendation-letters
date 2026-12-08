@@ -10,6 +10,8 @@ eyebrow: Nashville, Tennessee · Common App, Coalition or QuestBridge
 summary: Counselor letter=Required | Teacher letters=Two, from core subjects | Typical grade level=Junior or senior year | Extra letters=Allowed but won't improve chances | Platform=Common App, Coalition or QuestBridge
 card: One recommendation from your counselor or principal | Two letters from core-subject teachers | Junior or senior year teachers are typical | More letters do not mean better chances
 related: ../duke-letters-of-recommendation/=Duke's recommendation requirements | ../georgia-tech-letters-of-recommendation/=Georgia Tech's optional letters | ../../letter-of-recommendation-template-for-scholarship/=Scholarship recommendation template | ../../who-should-write-a-recommendation-letter/=Who should write a recommendation
+group: required
+verdict: Counselor plus two core-subject teachers
 ---
 Vanderbilt letters of recommendation make up one of the core elements every applicant submits: one letter from your school counselor and two from teachers in core academic subjects. Vanderbilt's admissions bloggers have written about letters for years, and their message is consistent. Choose teachers who know you, give them time and information, and do not assume that piling on extra letters will help. Here is what that means in practice.
 

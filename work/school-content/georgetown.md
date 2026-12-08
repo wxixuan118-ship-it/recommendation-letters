@@ -10,6 +10,8 @@ eyebrow: Washington, D.C. · Georgetown application
 summary: Counselor letter=Required | Teacher letter=One required | Second teacher=Optional | Subject guidance=Depends on your Georgetown school | Other requirement=Alumni interview offered
 card: One counselor letter is required | One teacher letter is required | A second teacher letter is optional | Match your teacher's subject to your Georgetown school
 related: ../uva-letters-of-recommendation/=UVA's letter requirements | ../boston-university-letters-of-recommendation/=Boston University's requirements | ../../letter-of-recommendation-template-for-college-application/=College application recommendation template | ../../blog/how-to-ask-someone-to-write-a-letter-of-recommendation/=How to ask someone to recommend you
+group: required
+verdict: Counselor plus one teacher; a second teacher is optional
 ---
 Georgetown letters of recommendation are simpler than many applicants expect. Georgetown requires one counselor letter and one teacher letter, and it welcomes an optional second teacher letter. The detail that sets Georgetown apart is its subject guidance: depending on which of its undergraduate schools you apply to, Georgetown asks that at least one teacher letter come from a particular kind of teacher.
 

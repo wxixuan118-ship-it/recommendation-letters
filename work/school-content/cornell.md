@@ -10,6 +10,8 @@ eyebrow: Ithaca, New York · Common App
 summary: Counselor recommendation=Required | Teacher evaluations=Two | Subject rule=At least one math, science or CS teacher | Second teacher=Any subject | Platform=Common App
 card: One counselor recommendation | Two teacher evaluations | At least one teacher from math, science or computer science | Check your Cornell college's own instructions
 related: ../northeastern-letters-of-recommendation/=Northeastern's letter requirements | ../carnegie-mellon-letters-of-recommendation/=Carnegie Mellon's recommendation rules | ../../academic-letter-of-recommendation-template/=Academic recommendation letter template | ../../blog/how-to-ask-for-a-letter-of-recommendation-via-email/=Asking for a letter by email
+group: required
+verdict: Counselor plus two teachers, one from math, science or CS
 ---
 Cornell letters of recommendation follow a structure that looks simple from the outside: one counselor recommendation and two teacher evaluations submitted through the Common App. The detail most applicants miss is the subject requirement. Cornell's first-year instructions ask that at least one of the two teacher letters come from a math, science or computer science teacher. Because Cornell admits students directly into one of its undergraduate colleges, the right pair of teachers also depends on where you are applying.
 

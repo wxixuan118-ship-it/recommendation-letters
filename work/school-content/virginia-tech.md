@@ -10,6 +10,8 @@ eyebrow: Blacksburg, Virginia · Common App or Coalition
 summary: Required=No | Requested=No | Read if sent=No | Counselor letter of circumstance=Accepted via email | VT reviews=Academics, essays, activities
 card: Virginia Tech does not require or request letters | Letters will not be read even if submitted | Counselors may send a letter of circumstance | Older advice saying VT reads letters is outdated
 related: ../uva-letters-of-recommendation/=UVA's counselor and teacher letters | ../university-of-washington-letters-of-recommendation/=University of Washington's policy | ../../difference-between-reference-letter-and-recommendation-letter/=Reference vs. recommendation letters | ../../recommendation-letter-faq/=Recommendation letter FAQ
+group: none
+verdict: Not read; a counselor letter of circumstance is accepted
 ---
 Virginia Tech letters of recommendation are not part of first-year admission. Virginia Tech's admissions requirements page says letters are not required or requested, and that even if submitted, they will not be considered. Its counselor resources say the university does not request, require or read letters of recommendation. The academic catalog repeats that recommendation letters are not considered in admissions review. Older catalogs and FAQs once said letters would be read; that policy has changed.
 

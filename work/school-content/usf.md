@@ -10,6 +10,8 @@ eyebrow: Tampa, Florida · Common App or USF application
 summary: Required=No | Recommended=No | Considered in general admission=No | Judy Genshaft Honors College=Personal essay required | Don't confuse with=University of San Francisco
 card: USF does not require letters | USF does not recommend sending them | Letters are not considered for general admission | The Honors College asks for a personal essay instead
 related: ../ucf-letters-of-recommendation/=UCF's letter policy | ../fsu-letters-of-recommendation/=FSU's letter policy | ../../editable-recommendation-letter-template/=Editable recommendation letter template | ../../recommendation-letter-faq/=Recommendation letter FAQ
+group: none
+verdict: Not required, recommended or considered
 ---
 USF letters of recommendation have no role in general admission to the University of South Florida. USF's admissions blog says letters are neither required nor recommended, and that the university will not view or consider them for general admission. If you are applying to USF's Judy Genshaft Honors College, the key extra component is a personal essay, not letters. Here is what to focus on instead.
 

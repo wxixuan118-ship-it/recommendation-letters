@@ -10,6 +10,8 @@ eyebrow: Ann Arbor, Michigan · Common App
 summary: Teacher evaluation=One required | Counselor=School Report (Common App) | Best writer=Core academic teacher from the past year | Writer restriction=No relatives | Some schools=Ask for more
 card: One teacher evaluation is required | Your counselor submits the Common App School Report | Choose a core academic teacher who taught you recently | Some U-M schools, like SMTD, have their own rules
 related: ../uw-madison-letters-of-recommendation/=UW-Madison's one-letter requirement | ../ohio-state-letters-of-recommendation/=Ohio State's optional letters | ../../teacher-recommendation-letter-template/=Teacher recommendation template | ../../how-to-write-a-letter-of-recommendation/=How to write a letter of recommendation
+group: required
+verdict: One teacher evaluation plus the counselor School Report
 ---
 University of Michigan letters of recommendation come down to two pieces for most first-year applicants: one teacher evaluation and the School Report that your counselor submits through the Common App. That is a lighter load than many highly selective private universities, but it means the single teacher evaluation carries real weight. Michigan admits students into specific schools and colleges, and a few of them, especially the School of Music, Theatre & Dance, add their own requirements. This guide walks through the general rule, the exceptions, and how to choose the one teacher who will speak for you.
 

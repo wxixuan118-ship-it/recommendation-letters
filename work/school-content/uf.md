@@ -10,6 +10,8 @@ eyebrow: Gainesville, Florida · Common App
 summary: First-year letters=Not accepted | Counselor invite in Common App=Only for other colleges | What UF reviews=Grades, rigor, essays, activities | Exceptions=Some programs and scholarships | Transfers=Different rules
 card: UF does not accept letters from first-year applicants | Inviting a counselor in the Common App is for other colleges | UF focuses on grades, rigor, essays and activities | Some scholarships or programs may ask separately
 related: ../fsu-letters-of-recommendation/=FSU's letter policy | ../usf-letters-of-recommendation/=USF's letter policy | ../../letter-of-recommendation-template-for-scholarship/=Scholarship recommendation template | ../../recommendation-letter-faq/=Recommendation letter FAQ
+group: none
+verdict: Not accepted from first-year applicants
 ---
 UF letters of recommendation are not part of the first-year application. The University of Florida's own Common App guide for the 2025–26 cycle states that UF does not accept any letters of recommendation from freshman applicants. That is a firmer position than "not required": even if you send a letter, UF will not use it. Here is what that means for your application and where letters might still come up at Florida.
 

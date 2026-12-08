@@ -10,6 +10,8 @@ eyebrow: University Park, Pennsylvania · Common App or MyPennState
 summary: University admission=Not required and not used | Schreyer Honors College=Letters required | Schreyer letters=Teacher, counselor, coach or club advisor | Where to send=Schreyer, not Undergraduate Admissions | Some programs=May have their own requirements
 card: Penn State does not use letters for admission review | Schreyer Honors College requires letters | Send Schreyer letters to Schreyer, not Admissions | Some specific programs may ask for letters
 related: ../clemson-letters-of-recommendation/=Clemson's honors letter rules | ../ohio-state-letters-of-recommendation/=Ohio State's recommendation policy | ../../letter-of-recommendation-template-for-scholarship/=Scholarship recommendation template | ../../how-to-ask-for-a-recommendation-letter/=How to ask for a recommendation
+group: program
+verdict: Not used in admission; Schreyer Honors requires letters
 ---
 Penn State letters of recommendation are not part of university admission. Penn State states that it does not require letters of recommendation for admission to the university, and that they are not used in the application review process. Some older guides suggest that Penn State accepts one optional letter; the official position is clearer: letters do not factor into the admission decision. The major exception is the Schreyer Honors College, which requires letters as part of its separate application.
 

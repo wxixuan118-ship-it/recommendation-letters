@@ -10,6 +10,8 @@ eyebrow: Clemson, South Carolina · Common App or Clemson application
 summary: General admission=Not required | Optional upload=Through the Clemson portal | Honors College=Two letters required | Honors preference=Academic references, at least one teacher | Common App users=Share letters via Common App
 card: General admission does not require letters | You can upload one through your Clemson portal | The Honors College requires two letters | Honors suggests academic references, including a teacher
 related: ../penn-state-letters-of-recommendation/=Penn State's policy and Schreyer rules | ../asu-letters-of-recommendation/=ASU and Barrett letter rules | ../../academic-letter-of-recommendation-template/=Academic recommendation template | ../../format-of-recommendation-letter/=Format of a recommendation letter
+group: optional
+verdict: Optional upload; the Honors College requires two
 ---
 Clemson letters of recommendation play two different roles. For general admission, Clemson does not require them; additional materials are not required, though you can upload a résumé, personal statement or letter through the Clemson admissions portal. For the Clemson University Honors College, letters are mandatory: two letters of recommendation are required for an Honors application to be complete. Most Clemson applicants who submit letters do so because of Honors.
 

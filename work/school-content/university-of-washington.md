@@ -10,6 +10,8 @@ eyebrow: Seattle, Washington · Common App or Coalition
 summary: First-year admission=Letters not accepted | Appeals=Letters not considered | Waitlist=Letters not considered | UW relies on=Essays and short responses | Scholarships=Separate rules
 card: UW does not accept letters for first-year admission | Letters are not considered in appeals | Letters are not considered for waitlisted students | UW relies on your essays and short responses
 related: ../ucla-letters-of-recommendation/=UCLA's no-letter policy | ../university-of-minnesota-letters-of-recommendation/=University of Minnesota's policy | ../../personal-recommendation-letter-template/=Personal recommendation letter template | ../../recommendation-letter-faq/=Recommendation letter FAQ
+group: none
+verdict: Not accepted, including for appeals and the waitlist
 ---
 University of Washington letters of recommendation are not part of first-year admission. UW's how-to-apply instructions ask applicants not to send letters or other supplemental materials, and explain that the university relies on essay responses instead. The same rule applies to appeals and the waitlist. That consistency is useful: there is no situation in first-year admission where a letter will help, so you can put your energy into the parts of the application UW does read.
 
