@@ -20,6 +20,8 @@ const retiredPages = {
   "medical-residency-letter-of-recommendation-template": "/residency-letter-of-recommendation-template/",
   "letter-of-recommendation-for-immigration-template": "/immigration-recommendation-letter-template/",
   "landlord-letter-of-recommendation-template": "/landlord-recommendation-letter-template/",
+  // Blog post duplicating a school guide (merged 2026-12-08)
+  "blog/albany-medical-college-letters-of-recommendation": "/medical-schools/albany-medical-college/letters-of-recommendation/",
 };
 
 module.exports = { retiredPages, isRetired: (slug) => Object.hasOwn(retiredPages, slug) };

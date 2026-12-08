@@ -597,6 +597,12 @@ ${GA_SNIPPET}
 </html>`;
 }
 
+// Superseded: school pages are now hand-written (build-school-pages.py, build-medical-school-pages.py)
+// and the old /schools/med/ and /schools/undergrad/ URLs are stubs (generate-legacy-school-redirects.js).
+// Writing these files again would overwrite them.
+console.log("generate-school-pages.js is retired; nothing written.");
+process.exit(0);
+
 // Generate pages
 fs.mkdirSync(medDir, { recursive: true });
 medicalSchools.forEach(school => {

@@ -14,12 +14,16 @@ for (const [slug, target] of Object.entries(retiredPages)) {
   fs.mkdirSync(dir, { recursive: true });
   const label = target === "/" ? "Letter of Recommendation Template" : "Recommendation letter template";
   fs.writeFileSync(path.join(dir, "index.html"), redirectStub(target, label));
+  // Legacy flat copy (e.g. blog/<slug>.html) gets the same stub
+  if (fs.existsSync(path.join(publicDir, `${slug}.html`))) {
+    fs.writeFileSync(path.join(publicDir, `${slug}.html`), redirectStub(target, label));
+  }
 }
 
 // 2. Internal links
 const slugAlt = Object.keys(retiredPages).sort((a, b) => b.length - a.length).join("|");
 const PREFIX = `(?:(?:\\.\\./)+|\\./|/|https://recommendation-letters\\.com/)`;
-const hrefRe = new RegExp(`href="${PREFIX}(${slugAlt})/"`, "g");
+const hrefRe = new RegExp(`href="${PREFIX}(${slugAlt})(?:/|\\.html)"`, "g");
 const anchorLineRe = /^[ \t]*<a href="([^"]*)"[^>]*>[^<]*<\/a>[ \t]*$/;
 const homeHref = new RegExp(`^(?:/|\\./|(?:\\.\\./)+|https://recommendation-letters\\.com/)$`);
 

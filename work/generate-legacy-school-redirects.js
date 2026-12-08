@@ -38,3 +38,21 @@ for (const s of undergradSchools) {
 // Hub for /schools/undergrad/ itself
 fs.writeFileSync(path.join(outRoot, "index.html"), stub("/schools/", "College"));
 console.log(`Wrote ${count} school stubs + hub to ${outRoot}`);
+
+// Retired /schools/med/<slug>/ pages: point each at its /medical-schools/ guide
+// (guides are built by build-medical-school-pages.py from work/med-school-content).
+const medRoot = path.join(__dirname, "..", "public", "schools", "med");
+const medContent = path.join(__dirname, "med-school-content");
+let medCount = 0;
+if (fs.existsSync(medRoot)) {
+  for (const e of fs.readdirSync(medRoot, { withFileTypes: true })) {
+    if (!e.isDirectory()) continue;
+    const hasGuide = fs.existsSync(path.join(medContent, `${e.name}.md`));
+    const target = hasGuide ? `/medical-schools/${e.name}/letters-of-recommendation/` : "/medical-schools/";
+    const name = e.name.replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase());
+    fs.writeFileSync(path.join(medRoot, e.name, "index.html"), stub(target, name));
+    medCount++;
+  }
+  fs.writeFileSync(path.join(medRoot, "index.html"), stub("/medical-schools/", "Medical School"));
+}
+console.log(`Wrote ${medCount} medical school stubs + hub to ${medRoot}`);

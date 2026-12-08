@@ -574,6 +574,10 @@ ${GA_SNIPPET}
 </html>`;
 }
 
+// Superseded by build-medical-school-pages.py (hand-written content in work/med-school-content).
+console.log("generate-medical-school-lor-pages.js is retired; run python3 work/build-medical-school-pages.py");
+process.exit(0);
+
 // Generate all pages
 const medSchoolsDir = path.join(__dirname, "..", "public", "medical-schools");
 fs.mkdirSync(medSchoolsDir, { recursive: true });
