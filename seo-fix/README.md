@@ -1,35 +1,44 @@
-# 服务器端 301 跳转（2026-12-07）
+# 旧网址统一返回 410（2026-12-08）
 
-线上由 Cloudflare → Caddy 提供服务，`public/_redirects`（Netlify 格式）不生效；
-`work/retired-pages.js` 的静态壳页只是 meta-refresh，不是真正的 301。本目录给 Caddy 一份真正的服务器端跳转。
+不再做 301 跳转。所有已删除或已并入其他页面的旧网址，统一返回 **410 Gone**，告诉搜索引擎这些网址已永久删除。
+这些网址对应的文件已经从 `public/` 删掉，所以在下面的规则生效之前，它们返回 **404**。Google 对 404 和 410 的处理基本相同，410 只是让网址从索引里消失得更快一点。
 
 | 文件 | 用途 |
 |---|---|
-| `rl_redirects.caddy` | Caddy 规则：96 条 301 + 3 条 410 + www→非 www |
-| `redirect-map.tsv` | 同一份规则的表格版（可导入 Cloudflare Bulk Redirects） |
-| `sitemap-urls-remove.txt` | 应从 Search Console 旧 sitemap 记录里删掉的 46 个网址（`/schools/med/`、`/pages/*.html`、并入其他页的问答页和博文、已删除的 partners 页等） |
+| `rl_410.caddy` | Caddy 规则：129 个旧网址返回 410，外加 www → 非 www |
+| `gone-urls.txt` | 这 129 个网址的完整列表 |
 
-覆盖范围：`/schools/med/*` → `/medical-schools/*/letters-of-recommendation/`；`/schools/undergrad/*` → 新本科页；
-`/pages/*.html`；博文 `.html`；`retired-pages.js` 里的退役页；3 个问答页 → FAQ；3 篇重复博文 → 对应主页面（2026-12-08）。
-**不**跳转 `how-long-should-a-recommendation-letter-be` 和 `difference-between-reference-letter-and-recommendation-letter`（已重写为正式页面）。
+## 包含哪些网址（129 个）
 
-## 部署
-1. 规则文件放到服务器，如 `/etc/caddy/rl_redirects.caddy`。
-2. Caddyfile 顶部 `import /etc/caddy/rl_redirects.caddy`，站点块内 `import rl_redirects`。已有 www 站点块的话删掉本文件末尾那段。
-3. `caddy validate --config /etc/caddy/Caddyfile` 通过后 `caddy reload`。
-4. 让 `work/generate-sitemap.js` 跳过 `sitemap-urls-remove.txt` 里的网址，重新生成 sitemap。
-5. Cloudflare 清缓存。
+- 88 个旧学校页：`/schools/undergrad/…`（65 个）和 `/schools/med/…`（23 个），包括两个旧总览页
+- 11 个 `/pages/*.html`
+- 10 个博客网址：4 篇并入其他页面的博文（各有目录版和 `.html` 版），以及另外 2 篇博文的 `.html` 旧副本
+- 18 个并入其他页面的根目录页面（模板重复页、3 个问答页等）
+- `/partners.html`（已删除）和 `/_redirects`（Netlify 配置文件，这里不起作用）
 
-www 也可以改用 Cloudflare Redirect Rule：Hostname 等于 `www.recommendation-letters.com` →
-`concat("https://recommendation-letters.com", http.request.uri.path)`，301，保留查询字符串。
+现在的 sitemap 里不包含这些网址。站内也已经没有链接指向它们。
+
+## 在 Caddy 上部署（推荐，任何 Cloudflare 套餐都可以）
+
+1. 把 `rl_410.caddy` 放到服务器上，例如 `/etc/caddy/rl_410.caddy`。
+2. 在 Caddyfile 最顶部（所有站点块之外）加一行 `import /etc/caddy/rl_410.caddy`，再在 `recommendation-letters.com { … }` 站点块里加一行 `import rl_410`。
+   如果 www 已经由 Cloudflare 或别的站点块处理，删掉文件末尾的 www 那一段。
+3. `caddy validate --config /etc/caddy/Caddyfile` 通过后执行 `caddy reload`。
+4. 在 Cloudflare 清一下缓存。
+
+## 只用 Cloudflare 的话
+
+WAF 自定义规则的拦截响应可以设成 410，但这需要 **Pro 及以上套餐**。免费套餐的拦截只会返回 403，不适合这个用途；免费套餐就用上面的 Caddy 方案，或者保持现在的 404。
 
 ## 验收
-```bash
-for u in https://www.recommendation-letters.com/ https://recommendation-letters.com/schools/med/harvard-medical-school/ https://recommendation-letters.com/free-recommendation-letter-template/ https://recommendation-letters.com/schools/undergrad/stanford/ https://recommendation-letters.com/_redirects; do curl -s -o /dev/null -w "%{http_code} %{redirect_url}  $u\n" "$u"; done
-```
-期望：前四个 `301` 并带新地址，最后一个 `410`。
 
-## 判断说明
-- 原 `_redirects` 把两个 `/pages/*word|google-docs.html` 跳到 `/about.html`（内容不相关，易被当软 404），这里改为跳首页。
-- UNC 医学院在新结构里没有对应页面，老网址返回 410。
-- `/partners.html`（与本站主题无关的合作伙伴页）已删除，返回 410（2026-12-08）。
+```bash
+for u in https://recommendation-letters.com/partners.html https://recommendation-letters.com/schools/med/harvard-medical-school/ https://recommendation-letters.com/letter-of-recommendation-template/ https://recommendation-letters.com/pages/letter-of-recommendation-template-word.html; do curl -s -o /dev/null -w "%{http_code}  $u\n" "$u"; done
+```
+
+规则生效后，期望四个都是 `410`；生效之前是 `404`。
+
+## Search Console
+
+- 重新提交 `https://recommendation-letters.com/sitemap.xml`（102 个网址）。
+- 旧网址不需要逐个提交删除，Google 重新抓取到 410 或 404 后会自行移出索引。

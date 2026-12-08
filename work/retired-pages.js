@@ -1,6 +1,7 @@
 // Pages merged into a stronger page so one keyword has one main URL.
-// Each retired path gets a static redirect stub (the host ignores _redirects),
-// is skipped by the generators and the sitemap, and internal links point at the target.
+// Each retired path is deleted from public/ (the server answers 410 Gone, see seo-fix/),
+// is skipped by the generators and the sitemap, and internal links point at the
+// page that replaced it.
 const retiredPages = {
   // Same "letter of recommendation template" keyword group as the homepage
   "letter-of-recommendation-template": "/",

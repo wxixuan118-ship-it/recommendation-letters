@@ -598,7 +598,7 @@ ${GA_SNIPPET}
 }
 
 // Superseded: school pages are now hand-written (build-school-pages.py, build-medical-school-pages.py)
-// and the old /schools/med/ and /schools/undergrad/ URLs are stubs (generate-legacy-school-redirects.js).
+// and the old /schools/med/ and /schools/undergrad/ URLs are removed and return 410 (generate-legacy-school-redirects.js).
 // Writing these files again would overwrite them.
 console.log("generate-school-pages.js is retired; nothing written.");
 process.exit(0);

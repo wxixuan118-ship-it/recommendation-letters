@@ -398,7 +398,7 @@ process.exit(0);
 
 const { isRetired } = require("./retired-pages");
 posts.forEach((post) => {
-  if (isRetired(`blog/${post.slug}`)) return; // merged into another page; stub written by generate-retired-page-redirects.js
+  if (isRetired(`blog/${post.slug}`)) return; // merged into another page; removed by generate-retired-page-redirects.js
   // Write directory-based pretty URL: /blog/slug/index.html → served at /blog/slug/
   const postDir = path.join(blogDir, post.slug);
   fs.mkdirSync(postDir, { recursive: true });

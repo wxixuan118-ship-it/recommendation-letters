@@ -1,58 +1,24 @@
-// Writes static redirect stubs for retired /schools/undergrad/<name>/ URLs.
-// The live host (Caddy behind Cloudflare) ignores _redirects, so each old URL
-// gets an instant meta refresh + canonical pointing at the current school page.
+// Removes the retired /schools/undergrad/ and /schools/med/ folders. Their URLs now
+// return 410 Gone (seo-fix/rl_410.caddy); the current pages live at
+// /schools/<slug>-letters-of-recommendation/ and /medical-schools/<slug>/letters-of-recommendation/.
+// Only redirect stubs are deleted; any real page found there is left alone and reported.
 const fs = require("fs");
 const path = require("path");
-const { undergradSchools } = require("./school-data");
 
-const BASE_URL = "https://recommendation-letters.com";
-const outRoot = path.join(__dirname, "..", "public", "schools", "undergrad");
-const slugify = s => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-
-const stub = (target, name) => `<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<title>${name} Letters of Recommendation</title>
-<link rel="canonical" href="${BASE_URL}${target}">
-<meta http-equiv="refresh" content="0; url=${target}">
-<script>location.replace(${JSON.stringify(target)});</script>
-</head>
-<body>
-<p>This page has moved to <a href="${target}">${name} Letters of Recommendation</a>.</p>
-</body>
-</html>
-`;
-
-let count = 0;
-for (const s of undergradSchools) {
-  const target = `/schools/${s.slug}-letters-of-recommendation/`;
-  for (const old of new Set([slugify(s.name), s.slug])) {
-    const dir = path.join(outRoot, old);
-    fs.mkdirSync(dir, { recursive: true });
-    fs.writeFileSync(path.join(dir, "index.html"), stub(target, s.name));
-    count++;
-  }
+const isStub = (html) => html.includes('http-equiv="refresh"');
+for (const sub of ["undergrad", "med"]) {
+  const root = path.join(__dirname, "..", "public", "schools", sub);
+  if (!fs.existsSync(root)) continue;
+  let removed = 0;
+  const walk = (dir) => {
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      const p = path.join(dir, e.name);
+      if (e.isDirectory()) { walk(p); if (fs.readdirSync(p).length === 0) fs.rmdirSync(p); continue; }
+      if (e.name.endsWith(".html") && isStub(fs.readFileSync(p, "utf8"))) { fs.unlinkSync(p); removed++; }
+      else console.log(`kept (not a stub): ${path.relative(root, p)}`);
+    }
+  };
+  walk(root);
+  if (fs.readdirSync(root).length === 0) fs.rmdirSync(root);
+  console.log(`schools/${sub}: removed ${removed} stub pages`);
 }
-
-// Hub for /schools/undergrad/ itself
-fs.writeFileSync(path.join(outRoot, "index.html"), stub("/schools/", "College"));
-console.log(`Wrote ${count} school stubs + hub to ${outRoot}`);
-
-// Retired /schools/med/<slug>/ pages: point each at its /medical-schools/ guide
-// (guides are built by build-medical-school-pages.py from work/med-school-content).
-const medRoot = path.join(__dirname, "..", "public", "schools", "med");
-const medContent = path.join(__dirname, "med-school-content");
-let medCount = 0;
-if (fs.existsSync(medRoot)) {
-  for (const e of fs.readdirSync(medRoot, { withFileTypes: true })) {
-    if (!e.isDirectory()) continue;
-    const hasGuide = fs.existsSync(path.join(medContent, `${e.name}.md`));
-    const target = hasGuide ? `/medical-schools/${e.name}/letters-of-recommendation/` : "/medical-schools/";
-    const name = e.name.replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase());
-    fs.writeFileSync(path.join(medRoot, e.name, "index.html"), stub(target, name));
-    medCount++;
-  }
-  fs.writeFileSync(path.join(medRoot, "index.html"), stub("/medical-schools/", "Medical School"));
-}
-console.log(`Wrote ${medCount} medical school stubs + hub to ${medRoot}`);

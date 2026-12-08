@@ -1,29 +1,23 @@
-// Replace retired pages with redirect stubs and point internal links at their targets.
-// Run after any page generator, then run generate-sitemap.js.
+// Remove retired pages (the server answers 410 Gone for them, see seo-fix/) and point
+// internal links at the page that replaced each one. Run after any page generator,
+// then run generate-sitemap.js.
 const fs = require("fs");
 const path = require("path");
 const { retiredPages } = require("./retired-pages");
-const redirectStub = require("./redirect-stub");
 
 const publicDir = path.join(__dirname, "..", "public");
 const isStub = (html) => html.includes('http-equiv="refresh"');
 
-// 1. Stubs
-for (const [slug, target] of Object.entries(retiredPages)) {
-  const label0 = target === "/" ? "Letter of Recommendation Template" : "Recommendation letter template";
-  // A key ending in .html names a legacy flat file (e.g. pages/x.html): stub that file only
-  if (slug.endsWith(".html")) {
-    fs.mkdirSync(path.dirname(path.join(publicDir, slug)), { recursive: true });
-    fs.writeFileSync(path.join(publicDir, slug), redirectStub(target, label0));
-    continue;
-  }
+// 1. Delete the retired files: <slug>/index.html (and the folder once empty),
+//    a legacy flat copy <slug>.html, or the file itself for keys ending in .html.
+let removed = 0;
+const rm = (f) => { if (fs.existsSync(f)) { fs.unlinkSync(f); removed++; } };
+for (const slug of Object.keys(retiredPages)) {
+  if (slug.endsWith(".html")) { rm(path.join(publicDir, slug)); continue; }
   const dir = path.join(publicDir, slug);
-  fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, "index.html"), redirectStub(target, label0));
-  // Legacy flat copy (e.g. blog/<slug>.html) gets the same stub
-  if (fs.existsSync(path.join(publicDir, `${slug}.html`))) {
-    fs.writeFileSync(path.join(publicDir, `${slug}.html`), redirectStub(target, label0));
-  }
+  rm(path.join(dir, "index.html"));
+  if (fs.existsSync(dir) && fs.readdirSync(dir).length === 0) fs.rmdirSync(dir);
+  rm(path.join(publicDir, `${slug}.html`));
 }
 
 // 2. Internal links
@@ -80,4 +74,4 @@ function walk(dir) {
   }
 }
 walk(publicDir);
-console.log(`${Object.keys(retiredPages).length} stubs; ${files} files updated, ${dropped} duplicate links dropped`);
+console.log(`${Object.keys(retiredPages).length} retired paths; ${removed} files removed; ${files} files updated, ${dropped} duplicate links dropped`);
