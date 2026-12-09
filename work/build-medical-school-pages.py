@@ -234,10 +234,11 @@ def build_index():
     <title>{esc(meta['title'])}</title>
     <meta property="og:image" content="{url}summary.svg" />
     <link rel="canonical" href="{url}" />
-    <link rel="stylesheet" href="{R}styles.css" />
+    <link rel="stylesheet" href="{R}styles.css?v=6" />
     <link rel="icon" href="{R}favicon.ico" sizes="32x32" />
     <link rel="icon" href="{R}favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="{R}apple-touch-icon.png" />
+    <script src="{R}school-search.js?v=1" defer></script>
 {ld}
 {bsp.HEAD_TAIL}
   <body>
@@ -253,6 +254,7 @@ def build_index():
         <p class="eyebrow">{esc(meta['eyebrow'])}</p>
         <h1>{esc(meta['h1'])}</h1>
         {intro}
+        {bsp.school_search_box(R)}
       </section>
 
       <section class="seo-copy" id="at-a-glance">
@@ -306,3 +308,4 @@ if __name__ == "__main__":
         print("built", build(s).relative_to(ROOT))
     if (ROOT / "work" / "medical-schools-index.md").exists() and len(list(SRC.glob("*.md"))) == 21:
         print("built", build_index().relative_to(ROOT))
+    print("built", bsp.build_search_index().relative_to(ROOT))

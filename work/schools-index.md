@@ -3,7 +3,7 @@ title: Which Colleges Require Letters of Recommendation? 34 Schools
 description: Which colleges require letters of recommendation? A school-by-school list of 34 US universities: required, optional, program-only or not used.
 h1: Which Colleges Require Letters of Recommendation?
 eyebrow: Undergraduate admission
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 Which colleges require letters of recommendation? Fewer than many students expect. Some universities read two teacher letters and a counselor letter for every applicant, some accept a letter if you choose to send one, and some large public universities do not read letters at all. We checked the admissions pages of 34 US universities and sorted them into four groups so you can see at a glance how many letters each school needs, who should write them and where the exceptions are.
 
