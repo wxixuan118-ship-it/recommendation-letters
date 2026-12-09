@@ -6,7 +6,7 @@
 | 文件 | 用途 |
 |---|---|
 | `redirect-map.tsv` | 所有旧网址的总表：旧网址、新网址、状态码（301 / 410）、原因。`generate-sitemap.js` 也读它 |
-| `rl_redirects.caddy` | 由 `work/generate-redirect-rules.js` 生成的 Caddy 规则，**不要手改** |
+| `rl_redirects.caddy` | 由 `work/generate-redirect-rules.js` 生成的 Caddy 规则，**不要手改**；网站容器（根目录 `Dockerfile` + `deploy/Caddyfile`）直接导入它 |
 
 当前：**130 个 301**，**3 个 410**（`/_redirects`、`/partners.html`、`/schools/med/university-of-north-carolina-school-of-medicine/`，后者没有对应的新医学院页，跳到医学院总览页会被谷歌当成软 404）。
 
@@ -34,16 +34,24 @@ node work/generate-redirect-rules.js           # 更新 redirect-map.tsv 和 rl_
 node work/generate-sitemap.js
 ```
 
-3. 把新的 `rl_redirects.caddy` 部署到服务器（见下）。**先部署规则再上线删页的代码**，否则旧网址会先返回一段时间 404。
+3. 提交并推送到 `main`。规则和删页的代码在同一个镜像里一起上线，不会出现旧网址先 404 的空档。
 
-## 在 Caddy 上部署
+## 怎么上线
 
-1. 把 `rl_redirects.caddy` 放到服务器，例如 `/etc/caddy/rl_redirects.caddy`。
-2. Caddyfile 最顶部（所有站点块之外）写 `import /etc/caddy/rl_redirects.caddy`，在 `recommendation-letters.com { … }` 站点块里写 `import rl_redirects`。
-   如果之前已经导入了 `rl_410.caddy`，把那两行删掉（两个文件定义的是同一批网址）。
-   如果 www 已经由 Cloudflare 或别的站点块处理，删掉文件末尾的 www 那一段。
-3. `caddy validate --config /etc/caddy/Caddyfile` 通过后执行 `caddy reload`。
-4. 在 Cloudflare 清一下缓存。
+AnySites 的静态托管不读 `_redirects`、`_headers` 或 Caddyfile，所以网站改用仓库根目录的 `Dockerfile` 部署（fishcareai.com 也是这样）：
+
+- 推送到 `main` 后，AnySites 用 `Dockerfile` 构建镜像：官方 Caddy 2.11（ECR Public 镜像源，AnySites 构建机连不上 Docker Hub）+ `public/` + `deploy/Caddyfile` + `rl_redirects.caddy`。
+- 容器只在 3000 端口提供 HTTP；HTTPS 由外层的 AnySites 代理和 Cloudflare 负责。
+- www → 非 www 也在 `rl_redirects.caddy` 里（www 上的旧网址直接跳到最终页面）。
+
+本地按 AnySites 的方式试跑：
+
+```bash
+docker build -t rl-site . && docker run --rm -p 8780:3000 rl-site
+curl -sI -H 'Host: recommendation-letters.com' http://127.0.0.1:8780/recommendation-letter-example/
+```
+
+自己的 Caddy 服务器也能直接用 `rl_redirects.caddy`：Caddyfile 最顶部写 `import /etc/caddy/rl_redirects.caddy`，站点块里写 `import rl_redirects`。
 
 ## 验收
 

@@ -74,30 +74,35 @@ const width = Math.max(...moved.map(([from]) => from.length)) + 2;
 const caddy = `# ===== recommendation-letters.com 旧网址规则（由 work/generate-redirect-rules.js 生成，不要手改）=====
 # 数据来源：seo-fix/redirect-map.tsv + work/retired-pages.js
 # ${moved.length} 个旧网址 301 到对应的新页面；${gone.length} 个没有对应新页的网址返回 410。
-# 用法：Caddyfile 最顶部（所有站点块之外）写 \`import /etc/caddy/rl_redirects.caddy\`，
-#       再在 recommendation-letters.com { ... } 站点块里写一行 \`import rl_redirects\`
-# 规则只命中精确路径；Caddy 默认指令顺序里 redir / respond 在 file_server 之前执行。
+# 用法：网站容器（仓库根目录的 Dockerfile + deploy/Caddyfile）已经导入这个文件，推送到 main 就生效。
+#       自己的 Caddy 服务器：Caddyfile 最顶部写 \`import /etc/caddy/rl_redirects.caddy\`，
+#       再在站点块里写一行 \`import rl_redirects\`。
+# 规则只命中精确路径；route 块里按书写顺序执行，都在 file_server 之前。
 
 (rl_redirects) {
 	map {path} {rl_target} {
 ${moved.map(([from, r]) => `\t\t${from.padEnd(width)}${r.to}`).join("\n")}
 		default ""
 	}
+	@rl_www_moved {
+		host www.recommendation-letters.com
+		expression \`{rl_target} != ""\`
+	}
+	@rl_www host www.recommendation-letters.com
 	@rl_moved expression \`{rl_target} != ""\`
-	redir @rl_moved {rl_target} permanent
-
 	# 已删除、没有对应新页的网址：410 告诉搜索引擎永久移除
 	@rl_gone path ${gone.join(" ")}
-	respond @rl_gone 410
-
-	# 首页规范化：/index.html → /（站内已不再链接 /index.html）
 	@rl_index_html path /index.html
-	redir @rl_index_html / permanent
-}
 
-# www → 非 www（如果 www 已由 Cloudflare 或别的站点块处理，删掉这一段）
-www.recommendation-letters.com {
-	redir https://recommendation-letters.com{uri} permanent
+	route {
+		# www → 非 www；www 上的旧网址直接跳到最终页面，不经过两次跳转
+		redir @rl_www_moved https://recommendation-letters.com{rl_target} permanent
+		redir @rl_www https://recommendation-letters.com{uri} permanent
+		redir @rl_moved {rl_target} permanent
+		respond @rl_gone 410
+		# 首页规范化：/index.html → /（站内已不再链接 /index.html）
+		redir @rl_index_html / permanent
+	}
 }
 `;
 fs.writeFileSync(caddyPath, caddy);

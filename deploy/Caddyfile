@@ -1,0 +1,18 @@
+# recommendation-letters.com 的网站容器配置（Dockerfile 用它启动 Caddy）。
+# AnySites 的静态托管不读 _redirects 或 Caddyfile，所以网站改用 Dockerfile 部署：
+# 推送到 main 后 AnySites 构建这个镜像，旧网址规则（seo-fix/rl_redirects.caddy）随代码一起上线。
+# 外面是 AnySites 的代理和 Cloudflare，负责 HTTPS；容器内只听 3000 端口的 HTTP。
+{
+	admin off
+	auto_https off
+	persist_config off
+}
+
+import /etc/caddy/rl_redirects.caddy
+
+:3000 {
+	encode zstd gzip
+	import rl_redirects
+	root * /srv
+	file_server
+}
