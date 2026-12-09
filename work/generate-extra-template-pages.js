@@ -224,6 +224,13 @@ function pageHtml(config) {
       name: template.title
     }))
   };
+  const collectionPage = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: config.h1,
+    url: `${BASE_URL}/${config.slug}.html`,
+    dateModified: config.updated
+  };
   const firstTemplate = templates[0];
 
   return `<!doctype html>
@@ -244,6 +251,7 @@ function pageHtml(config) {
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <script type="application/ld+json">${JSON.stringify(itemList)}</script>
+    <script type="application/ld+json">${JSON.stringify(collectionPage)}</script>
 ${GA_SNIPPET}
   </head>
   <body>
@@ -355,6 +363,7 @@ const pages = [
     type: "cover",
     title: "Cover Letter Templates | 80+ Job Application Examples",
     h1: "Cover Letter Templates",
+    updated: "2026-12-09",
     eyebrow: "Job application templates",
     description:
       "Browse 80+ cover letter templates for entry-level jobs, internships, career changes, remote work, executives, marketing, sales, software, healthcare, teaching, finance, and more.",
@@ -375,6 +384,7 @@ const pages = [
     type: "resignation",
     title: "Resignation Letter Templates | 80+ Notice Letter Examples",
     h1: "Resignation Letter Templates",
+    updated: "2026-12-09",
     eyebrow: "Professional notice templates",
     description:
       "Browse 80+ resignation letter templates for two weeks notice, immediate resignation, formal letters, email notices, relocation, retirement, internships, part-time jobs, and more.",
