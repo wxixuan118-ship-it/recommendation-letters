@@ -3,6 +3,7 @@ name: Boston University Chobanian & Avedisian School of Medicine
 short: BU medical school
 city: Boston, Massachusetts
 updated: 2026-12-08
+published: 2026-08-15
 title: BU Medical School Letters of Recommendation (2026–27): Requirements
 description: BU medical school letters of recommendation: one committee or packet letter, or three individual letters (up to five). Format rules and MD-PhD letters.
 h1: BU Medical School Letters of Recommendation: Committee Letter or Three Individual Letters

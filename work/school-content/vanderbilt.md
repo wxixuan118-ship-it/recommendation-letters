@@ -3,6 +3,7 @@ name: Vanderbilt University
 short: Vanderbilt
 state: Tennessee
 updated: 2026-12-08
+published: 2026-08-15
 title: Vanderbilt Letters of Recommendation (2026–27): What to Submit
 description: Vanderbilt letters of recommendation: a counselor plus two core-subject teachers, usually from junior or senior year. Why extras won't help.
 h1: Vanderbilt Letters of Recommendation: Counselor and Two Core Teachers

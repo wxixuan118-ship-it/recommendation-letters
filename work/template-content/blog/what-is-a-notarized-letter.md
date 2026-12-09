@@ -4,6 +4,7 @@ description: What is a notarized letter? What a notary checks, acknowledgment vs
 h1: What Is a Notarized Letter? Meaning, Uses and Format
 eyebrow: Blog · Formal letters
 updated: 2026-12-08
+published: 2026-08-15
 summary: What it proves=The signer's identity and signature, not the content | Two common acts=Acknowledgment and jurat | Bring=The unsigned letter and a valid photo ID | Recommendation letters=Rarely need notarizing
 card: A notary confirms who signed, not whether it is true | Acknowledgment: you confirm you signed willingly | Jurat: you swear the contents are true | Do not sign until you are in front of the notary
 ---

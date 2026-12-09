@@ -3,6 +3,7 @@ name: Harvard Medical School
 short: Harvard Medical School
 city: Boston, Massachusetts
 updated: 2026-12-08
+published: 2026-08-15
 title: Harvard Medical School Letters of Recommendation (2026–27)
 description: Harvard Medical School letters of recommendation: up to six letters through AMCAS, more only from research supervisors, and an employer letter if working.
 h1: Harvard Medical School Letters of Recommendation: Up to Six, Chosen With Care

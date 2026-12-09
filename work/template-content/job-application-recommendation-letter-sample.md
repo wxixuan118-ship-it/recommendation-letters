@@ -4,6 +4,7 @@ description: A job application recommendation letter sample tied to a real job p
 h1: Job Application Recommendation Letter Sample
 eyebrow: By application
 updated: 2026-12-08
+published: 2026-08-15
 summary: Best for=Candidates whose application asks for a letter, or who want one on file | Typical writers=Former supervisors, clients, professors for new graduates | Typical length=300–500 words | Key move=Match examples to the job posting
 card: Read the job posting before writing | Lead with the relationship and the role | Use one or two examples that match the job | Offer to speak by phone for a reference check
 ---

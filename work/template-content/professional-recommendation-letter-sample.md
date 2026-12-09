@@ -4,6 +4,7 @@ description: A professional recommendation letter sample from a client, an execu
 h1: Professional Recommendation Letter Sample
 eyebrow: By use case
 updated: 2026-12-08
+published: 2026-08-15
 summary: Best for=Experienced professionals, consultants, freelancers and executives | Common writers=Clients, executives, board members, business partners | Typical length=350–600 words | Main focus=Business impact and trustworthiness
 card: Professional letters go beyond direct supervisors | Clients and partners speak to outcomes and trust | Executives speak to leadership and strategy | Quantify impact without sharing confidential data
 ---

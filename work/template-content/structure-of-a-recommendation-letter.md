@@ -4,6 +4,7 @@ description: The structure of a recommendation letter explained part by part, fr
 h1: Structure of a Recommendation Letter
 eyebrow: Writing guides
 updated: 2026-12-08
+published: 2026-08-15
 summary: Parts=Heading, greeting, opening, evidence paragraphs, comparison, closing, signature | Typical length=One page, 4–6 paragraphs | Body pattern=One paragraph per piece of evidence | Format=Business letter, single-spaced, PDF
 card: The opening states relationship and purpose | Each body paragraph carries one piece of evidence | A comparison paragraph calibrates the praise | The closing gives a clear endorsement and contact
 ---

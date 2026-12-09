@@ -3,7 +3,7 @@
 from hand-written files in work/med-school-content/<slug>.md.
 
 Same Markdown format as work/school-content (see build-school-pages.py), with these front-matter keys:
-    name, short, city, updated, title, description, h1, eyebrow,
+    name, short, city, updated, published (first publish date; never bump), title, description, h1, eyebrow,
     summary (Label=Value | ...), card (line | line), related (path=anchor | ...),
     service (AMCAS / TMDSAS), letters (individual-letter rule), committee (committee-letter policy),
     deadline (letter deadline or "See school"), verdict (one line for the hub)
@@ -68,7 +68,8 @@ def build(slug):
             {"@type": "ListItem", "position": 2, "name": "Medical Schools", "item": f"{BASE}/medical-schools/"},
             {"@type": "ListItem", "position": 3, "name": meta["name"], "item": url}]},
         {"@context": "https://schema.org", "@type": "Article", "headline": meta["h1"],
-         "description": meta["description"], "mainEntityOfPage": url, "dateModified": meta["updated"],
+         "description": meta["description"], "mainEntityOfPage": url,
+         "datePublished": meta["published"], "dateModified": meta["updated"],
          "image": url + "summary.svg", "author": {"@type": "Organization", "name": "Recommendation Templates"}},
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": " ".join(plain(a) for a in aa)}}
@@ -233,10 +234,11 @@ def build_index():
     <title>{esc(meta['title'])}</title>
     <meta property="og:image" content="{url}summary.svg" />
     <link rel="canonical" href="{url}" />
-    <link rel="stylesheet" href="{R}styles.css" />
+    <link rel="stylesheet" href="{R}styles.css?v=6" />
     <link rel="icon" href="{R}favicon.ico" sizes="32x32" />
     <link rel="icon" href="{R}favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="{R}apple-touch-icon.png" />
+    <script src="{R}school-search.js?v=1" defer></script>
 {ld}
 {bsp.HEAD_TAIL}
   <body>
@@ -252,6 +254,7 @@ def build_index():
         <p class="eyebrow">{esc(meta['eyebrow'])}</p>
         <h1>{esc(meta['h1'])}</h1>
         {intro}
+        {bsp.school_search_box(R)}
       </section>
 
       <section class="seo-copy" id="at-a-glance">
@@ -305,3 +308,4 @@ if __name__ == "__main__":
         print("built", build(s).relative_to(ROOT))
     if (ROOT / "work" / "medical-schools-index.md").exists() and len(list(SRC.glob("*.md"))) == 21:
         print("built", build_index().relative_to(ROOT))
+    print("built", bsp.build_search_index().relative_to(ROOT))

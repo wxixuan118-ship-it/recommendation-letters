@@ -3,6 +3,7 @@ name: Northeastern University
 short: Northeastern
 state: Massachusetts
 updated: 2026-12-08
+published: 2026-08-15
 title: Northeastern Letters of Recommendation (2026–27): Requirements
 description: Northeastern letters of recommendation: one teacher and one counselor. How co-op culture shapes who to ask, plus EA and ED deadlines.
 h1: Northeastern Letters of Recommendation: One Teacher, One Counselor

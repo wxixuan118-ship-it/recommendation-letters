@@ -4,6 +4,7 @@ description: Letter of recommendation samples and examples: five finished letter
 h1: Letter of Recommendation Sample
 eyebrow: Core templates
 updated: 2026-12-09
+published: 2026-08-15
 summary: What this page includes=Five complete letters plus a weak-vs-strong example | Situations=Nursing school, teaching job, research assistant, college athlete, volunteer leader, program manager | Best for=Writers who learn best from finished examples | Use them for=Structure and level of detail, not wording
 card: Each sample shows a different writer and purpose | Every letter names the relationship in the first lines | Each one centers on a specific moment | The weak-vs-strong example shows what to fix in a draft
 ---

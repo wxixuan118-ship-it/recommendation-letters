@@ -4,6 +4,7 @@ description: Recommendation letter FAQ: who should write one, whether you can dr
 h1: Recommendation Letter FAQ
 eyebrow: Common questions
 updated: 2026-12-08
+published: 2026-08-15
 summary: Questions answered=18, from choosing writers to thanking them | Best writer=Someone who knows your work well and recently | Drafting your own=Only when the writer asks and the program allows | Ask=At least four to six weeks ahead
 card: Choose writers who know your work, not famous names | Draft your own letter only if asked and permitted | Strong letters are specific and calibrated | Give writers time, materials and a thank-you
 ---

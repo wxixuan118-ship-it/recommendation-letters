@@ -4,6 +4,7 @@ description: A personal recommendation letter template for friends, neighbors an
 h1: Personal Recommendation Letter Template
 eyebrow: By use case
 updated: 2026-12-08
+published: 2026-08-15
 summary: Best for=Rentals, memberships, volunteer roles, pet adoption and community programs | Typical writers=Friends, neighbors, mentors, faith or community leaders | Typical length=200–400 words | Tone=Warm, plain and specific
 card: Personal letters describe everyday reliability | Say how long and how well you know the person | One real story beats a list of compliments | Keep it short and include contact details
 ---

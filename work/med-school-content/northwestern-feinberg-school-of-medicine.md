@@ -3,6 +3,7 @@ name: Northwestern University Feinberg School of Medicine
 short: Feinberg School of Medicine
 city: Chicago, Illinois
 updated: 2026-12-08
+published: 2026-08-15
 title: Northwestern Feinberg Letters of Recommendation (2026–27)
 description: Feinberg School of Medicine letters of recommendation: committee letter, packet or three letters, one in science. No extra letters before an interview.
 h1: Feinberg School of Medicine Letters of Recommendation: Exactly What to Send, and When

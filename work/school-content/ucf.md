@@ -3,6 +3,7 @@ name: University of Central Florida
 short: UCF
 state: Florida
 updated: 2026-12-08
+published: 2026-08-15
 title: UCF Letters of Recommendation (2026–27): Not Considered, Exceptions
 description: UCF letters of recommendation are neither required nor considered in general admission. Limited-access majors, scholarships and appeals are the exceptions.
 h1: UCF Letters of Recommendation: Not Part of General Admission

@@ -3,6 +3,7 @@ name: University of Michigan
 short: University of Michigan
 state: Michigan
 updated: 2026-12-08
+published: 2026-08-15
 title: University of Michigan Letters of Recommendation (2026–27)
 description: University of Michigan letters of recommendation: one teacher evaluation plus the counselor's School Report. How Engineering, Nursing and SMTD differ.
 h1: University of Michigan Letters of Recommendation: Teacher Evaluation and School Report

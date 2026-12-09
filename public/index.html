@@ -20,7 +20,7 @@
     <meta property="og:url" content="https://recommendation-letters.com/" />
     <title>Letter of Recommendation Template | Free Word &amp; PDF Download</title>
     <link rel="canonical" href="https://recommendation-letters.com/" />
-    <link rel="stylesheet" href="./styles.css?v=5" />
+    <link rel="stylesheet" href="./styles.css?v=6" />
     <link rel="icon" href="./favicon.ico" sizes="32x32" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
@@ -69,6 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "FAQPage",
+        "dateModified": "2026-12-09",
         "mainEntity": [
           {
             "@type": "Question",
@@ -184,6 +185,16 @@
           </span>
           <span class="hero-badge badge-formats"><b>DOC</b><b>PDF</b><b>TXT</b> Free download</span>
         </div>
+      </section>
+
+      <section class="school-search school-search-home" data-school-search data-base="./" aria-labelledby="schoolSearchTitle">
+        <h2 id="schoolSearchTitle">Find a school's letter requirements</h2>
+        <p>Look up how many letters a school wants, who should write them and how they are sent. Guides for <a href="./schools/">34 colleges</a> and <a href="./medical-schools/">21 medical schools</a>, some with a sample letter.</p>
+        <label class="sr-only" for="schoolSearchInput">Search by school name</label>
+        <div class="search-wrap school-search-field">
+          <input id="schoolSearchInput" type="search" placeholder="Type a school name: MIT, Yale, Harvard Medical…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="schoolSearchResults" />
+        </div>
+        <ul class="school-search-results" id="schoolSearchResults" role="listbox" hidden></ul>
       </section>
 
       <nav class="popular-searches" aria-label="Popular recommendation letter searches">
@@ -707,5 +718,6 @@
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
     <script src="./app.js?v=5"></script>
+    <script src="./school-search.js?v=1" defer></script>
   </body>
 </html>

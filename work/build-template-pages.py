@@ -13,6 +13,7 @@ Format (same conventions as build-school-pages.py, plus letter blocks):
     h1: ...
     eyebrow: ...
     updated: YYYY-MM-DD
+    published: YYYY-MM-DD  first publish date (Article pages); set once, never bump
     summary: Label=Value | Label=Value | ...
     card: line | line | line      (text for the summary graphic)
     ---
@@ -173,6 +174,7 @@ def build(slug):
             "headline": meta["h1"],
             "description": meta["description"],
             "mainEntityOfPage": url,
+            "datePublished": meta["published"],
             "dateModified": meta["updated"],
             "image": img_url,
             "author": {"@type": "Organization", "name": "Recommendation Templates"},

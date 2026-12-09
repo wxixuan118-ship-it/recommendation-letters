@@ -4,6 +4,7 @@ description: A manager recommendation letter template with a finished sample, th
 h1: Manager Recommendation Letter Template
 eyebrow: By recommender
 updated: 2026-12-08
+published: 2026-08-15
 summary: Best for=Managers recommending a current or former direct report | Typical length=350–550 words | Strongest evidence=Results you supervised and can verify | Watch for=Company policy on references
 card: State how long you managed the person and in what role | Describe one result with numbers you can verify | Show how they worked with people, not just tasks | Say plainly whether you would hire them again
 ---

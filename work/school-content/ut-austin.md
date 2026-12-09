@@ -3,6 +3,7 @@ name: University of Texas at Austin
 short: UT Austin
 state: Texas
 updated: 2026-12-08
+published: 2026-08-15
 title: UT Austin Letters of Recommendation (2026–27): Optional, Up to Two
 description: UT Austin letters of recommendation are optional, up to two. When they help, why UT suggests outside voices, and which honors programs require them.
 h1: UT Austin Letters of Recommendation: Optional, but Worth a Thought

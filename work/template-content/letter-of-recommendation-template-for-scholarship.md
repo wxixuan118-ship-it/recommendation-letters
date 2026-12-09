@@ -4,6 +4,7 @@ description: A letter of recommendation template for scholarship committees, wit
 h1: Letter of Recommendation Template for Scholarship
 eyebrow: By use case
 updated: 2026-12-08
+published: 2026-08-15
 summary: Best for=Students and adults applying for merit, need, service or field-specific awards | Key step=Read the award's selection criteria first | Typical length=300–600 words | Common writers=Teachers, counselors, employers, community leaders
 card: Read the scholarship's criteria before writing | Give one example for each criterion you can support | Explain need or hardship only with permission | Name the award and the foundation in the letter
 ---

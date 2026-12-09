@@ -4,6 +4,7 @@ description: How to write a letter of recommendation in seven steps, with a work
 h1: How to Write a Letter of Recommendation
 eyebrow: Writing guides
 updated: 2026-12-09
+published: 2026-08-15
 summary: Steps=Seven, from deciding to sending | Worked example=A lab supervisor writing for a graduate applicant | Time needed=About an hour with good notes | Result=A one-page letter built on evidence
 card: Decide honestly whether you can help | Collect material before you draft | Build the letter around one or two stories | Finish with a clear level of support
 ---

@@ -3,6 +3,7 @@ name: Arizona State University
 short: ASU
 state: Arizona
 updated: 2026-12-08
+published: 2026-08-15
 title: ASU Letters of Recommendation (2026–27): When You Need Them
 description: ASU letters of recommendation aren't needed for general admission, but Barrett, The Honors College requires two. How Barrett letters work and who writes them.
 h1: ASU Letters of Recommendation: General Admission vs. Barrett Honors

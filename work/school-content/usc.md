@@ -3,6 +3,7 @@ name: University of Southern California
 short: USC
 state: California
 updated: 2026-12-08
+published: 2026-08-15
 title: USC Letters of Recommendation (2026–27): One Required Letter
 description: USC letters of recommendation: one required letter from your counselor or a teacher, plus extra letters for some majors like Cinematic Arts.
 h1: USC Letters of Recommendation: One Letter, Chosen Well

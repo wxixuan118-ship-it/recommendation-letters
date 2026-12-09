@@ -3,6 +3,7 @@ name: Albany Medical College
 short: Albany Medical College
 city: Albany, New York
 updated: 2026-12-08
+published: 2026-08-15
 title: Albany Medical College Letters of Recommendation (2026–27)
 description: Albany Medical College letters of recommendation: committee letter preferred, or three to four individual letters through AMCAS. Who to ask and what to avoid.
 h1: Albany Medical College Letters of Recommendation: Committee Letter or Up to Four

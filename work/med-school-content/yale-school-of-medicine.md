@@ -3,6 +3,7 @@ name: Yale School of Medicine
 short: Yale School of Medicine
 city: New Haven, Connecticut
 updated: 2026-12-08
+published: 2026-08-15
 title: Yale School of Medicine Letters of Recommendation (2026–27)
 description: Yale School of Medicine letters of recommendation: a premedical committee letter is recommended, or at least three individual letters by November 15.
 h1: Yale School of Medicine Letters of Recommendation: Committee Letter or Three Writers

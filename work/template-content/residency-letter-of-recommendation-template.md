@@ -4,6 +4,7 @@ description: A residency letter of recommendation template for ERAS with a clerk
 h1: Residency Letter of Recommendation Template
 eyebrow: Medical
 updated: 2026-12-08
+published: 2026-09-27
 summary: Used for=US residency applications through ERAS | Typical number=Three to four letters per program | Common writers=Clerkship directors, attendings, research mentors, chairs | Format=Signed PDF on letterhead uploaded by the writer
 card: Letters are uploaded by writers, not applicants | Program directors read for clinical evidence | Specialty-specific letters often carry the most weight | Some specialties use standardized evaluation forms
 ---

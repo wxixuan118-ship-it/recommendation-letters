@@ -1,51 +1,38 @@
 ---
 title: Privacy Policy | Recommendation Templates
-description: Privacy policy for Recommendation Templates: what the download form collects, what stays in your browser, how Google Analytics is used and your choices.
+description: Privacy policy for Recommendation Templates: downloads need no name or email, letters you write stay in your browser, and how Google Analytics is used.
 h1: Privacy Policy
 eyebrow: Privacy
-updated: 2026-12-08
-summary: Download form=Name, email, use case, template, format and time | Letters you write=Stay in your browser | Analytics=Google Analytics with cookies | Selling data=We do not sell personal information
-card: The download form asks for your name and email | Letters you edit are built in your browser | Google Analytics measures site visits | You can clear stored details at any time
+updated: 2026-12-09
+summary: Downloads=No form, no name or email needed | Letters you write=Stay in your browser | Analytics=Google Analytics with cookies | Selling data=We do not sell personal information
+card: Downloads need no name or email | Letters you edit are built in your browser | Google Analytics measures site visits | We do not sell personal information
 ---
-This privacy policy explains what information [Recommendation Templates](./about.html) collects when you browse the site, use the letter editor or request a template download, how that information is used, and the choices you have. We have tried to write it in plain language and to describe only what the site actually does.
+This privacy policy explains what information [Recommendation Templates](./about.html) collects when you browse the site, use the letter editor or download a template, how that information is used, and the choices you have. We have tried to write it in plain language and to describe only what the site actually does.
 
-In short: the site collects contact details only when you fill in the download form, uses Google Analytics to understand how pages are used, keeps the letters you write in your own browser, and does not sell personal information.
+In short: you can read, edit and download everything without giving us your name or email address. The letters you write stay in your own browser. The site uses Google Analytics to understand how pages are used, and it does not sell personal information.
 
 ## Privacy at a glance
 
 - **Browsing** the templates, samples and guides does not require an account or any personal details.
-- **The download form** asks for your name, email address and intended use before a template downloads.
-- **Your form details are saved in your browser** so you do not have to re-enter them.
+- **Downloads** start straight away. There is no form, and you are not asked for a name or email address.
 - **Letters you write in the editor** are assembled on your device for download; their text is not sent to us.
 - **Google Analytics** collects usage information, using cookies.
 - **Our hosting and content delivery providers** process technical data, such as IP addresses, to deliver and protect the site.
 - **We do not sell** personal information.
 
-## Information you give us: the download form
+## Downloads and the letter editor
 
-When you download a template, the site shows a short form. It collects:
-
-- **Your name.**
-- **Your email address.**
-- **Your use case**, chosen from a short list, such as school, work or a personal reference.
-- **The template you selected** and **the file format** you chose (PDF, Word-compatible or plain text), filled in automatically.
-- **The time of the request**, recorded automatically.
-
-When you submit the form, these details are sent to this website. We use them for the purposes described below. The form does not ask for passwords, payment details or government identification numbers, and you should not enter them.
-
-If you prefer not to share an email address, you can still read every sample letter on the site and adapt the wording yourself without downloading a file.
-
-## Information stored in your browser
-
-After you submit the download form, the same details are saved in your browser's local storage, a small storage area that websites can use on your own device. This lets later downloads start without asking you to fill in the form again.
-
-This stored copy stays on your device. You can remove it at any time by clearing site data for recommendation-letters.com in your browser settings, or by clearing your browser's stored website data in general. If you do, the form will appear again the next time you download a template.
-
-## Letters you write in the editor
-
-The template editor runs in your browser. When you change the wording, fonts or colors of a letter and download it, the file is created on your device. The text of your letter, including the names and details of the person you are recommending, is not sent to our server as part of the download.
+The template editor and the download buttons run entirely in your browser. When you change the wording, fonts or colors of a letter and download it as PDF, Word-compatible or plain text, the file is created on your device. The text of your letter, including the names and details of the person you are recommending, is not sent to our server.
 
 Because letters often contain personal information about other people, such as students or employees, we designed the editor this way on purpose. Keep the downloaded file somewhere secure, as you would any document containing personal details.
+
+The site does not set its own cookies and does not save your letters or your details in your browser's storage.
+
+## The earlier download form
+
+Until December 2026, the site asked for a name, an email address and an intended use before a template downloaded, and saved those details in your browser's local storage so the form would not appear again. That form has been removed.
+
+If you filled it in, a copy of what you typed may still be stored in your browser. The site no longer reads it. You can delete it by clearing the site data for recommendation-letters.com in your browser settings. If you have a question about details you submitted through the old form, contact us as described below.
 
 ## Analytics: Google Analytics
 
@@ -66,19 +53,22 @@ You can limit analytics by blocking or deleting cookies in your browser, using y
 
 Like almost every website, this site is delivered through hosting and content delivery services, including Cloudflare. To send you pages quickly and protect the site against abuse, these services process technical information about each request, such as your IP address, browser type, the page requested and the time of the request. This information may appear in security and server logs.
 
+## Images loaded from other websites
+
+The homepage shows badges from product directories that list this site. Those badge images are loaded from the directories' own websites, so when your browser displays them, those websites receive the standard technical details of the request, such as your IP address and browser type. Their handling of that data is covered by their own privacy policies.
+
 ## How we use information
 
 We use the information described above to:
 
-- Provide template downloads and unlock files after the form is completed.
 - Understand which templates, formats and topics are most useful, so we can improve the library.
-- Send relevant template updates to people who requested downloads.
-- Respond to questions or requests you send us.
 - Measure and improve how the site works, and keep it secure.
+- Respond to questions or requests you send us.
 
 ## What we do not do
 
-- We do not sell or rent personal contact information.
+- We do not ask for your name or email address to download a template.
+- We do not sell or rent personal information.
 - We do not receive the text of letters you write in the editor.
 - We do not ask for passwords, payment card numbers or government ID numbers through the site.
 - We do not knowingly collect information from children under 13.
@@ -89,20 +79,20 @@ We share information only with service providers that help us run the site, such
 
 ## How long we keep information
 
-We keep download form details for as long as they are useful for the purposes in this policy, such as understanding template demand and sending template updates, and then delete them. Analytics data is kept according to the retention settings of our analytics provider. Information stored in your browser stays there until you clear it.
+Analytics data is kept according to the retention settings of our analytics provider. Hosting and security logs are kept by our providers according to their own practices. If you email us, we keep the message as long as needed to answer it. Anything stored in your browser stays there until you clear it.
 
 ## Your privacy choices and rights
 
 You have several ways to control your information:
 
-- **Browse without the form.** All [samples and guides](./blog.html) and [school pages](./schools/) can be read without providing any details.
+- **Use the site without sharing details.** Every template, [sample and guide](./blog.html) and [school page](./schools/) can be read, edited and downloaded without giving us any personal information.
 - **Manage cookies.** Block or delete cookies to limit analytics.
-- **Clear stored details.** Remove the saved form details from your browser at any time.
+- **Clear stored details.** Clear the site data for recommendation-letters.com to remove anything saved in your browser by the earlier download form.
 - **Ask about your data.** Depending on where you live, you may have the right to ask what personal information we hold about you, to correct it or to have it deleted. Contact us as described below, and we will respond within the time required by applicable law.
 
 ## Children's privacy
 
-The site provides templates and guides that students may use, often with help from teachers and parents. It is not directed to children under 13, and we do not knowingly collect personal information from them. If you believe a child under 13 has submitted the download form, contact us and we will delete the information.
+The site provides templates and guides that students may use, often with help from teachers and parents. It is not directed to children under 13, and we do not knowingly collect personal information from them. If you believe a child under 13 has sent us personal information, contact us and we will delete it.
 
 ## Links to other websites
 
@@ -127,16 +117,16 @@ For privacy questions or requests, contact the site owner through the email addr
 ## FAQ: Privacy questions
 
 ### Do I need to create an account?
-No. The site has no accounts. Only the download form asks for personal details.
+No. The site has no accounts, and you can use every template without giving any personal details.
+
+### Do I need to give my email to download a template?
+No. Downloads start straight away, without a form.
 
 ### Does the site see the letters I write?
 No. The editor builds your letter in your browser, and the letter text is not sent to us when you download it.
 
-### Why does the download form ask for my email?
-To provide downloads, understand which templates people use and send relevant template updates.
-
-### How do I stop the form from remembering me?
-Clear the site data for recommendation-letters.com in your browser settings. The form will appear again on your next download.
-
 ### Does the site use cookies?
-Google Analytics uses cookies to measure visits. You can block or delete them in your browser settings.
+The site does not set its own cookies. Google Analytics uses cookies to measure visits, and you can block or delete them in your browser settings.
+
+### I filled in the old download form. What happens to my details?
+The form has been removed and the site no longer reads anything it saved. To delete the copy kept in your browser, clear the site data for recommendation-letters.com. For anything else, contact us as described above.

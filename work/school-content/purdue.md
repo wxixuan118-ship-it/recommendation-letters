@@ -3,6 +3,7 @@ name: Purdue University
 short: Purdue
 state: Indiana
 updated: 2026-12-08
+published: 2026-08-15
 title: Purdue Letters of Recommendation (2026–27): Optional but Encouraged
 description: Purdue letters of recommendation are optional but strongly encouraged for scholarships, the Honors College and competitive majors. Who to ask.
 h1: Purdue Letters of Recommendation: When "Optional" Still Matters

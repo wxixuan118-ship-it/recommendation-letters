@@ -4,6 +4,7 @@ description: An Army letter of recommendation template for commissioning, warran
 h1: Army Letter of Recommendation Template
 eyebrow: Military
 updated: 2026-12-08
+published: 2026-09-27
 summary: Common uses=Officer, warrant officer and school packets; civilian jobs and college | Typical writers=Company or battalion commanders, senior NCOs, warrant officers | Key evidence=Duty performance, leadership, potential | Always check=The current program announcement or regulation
 card: Identify the writer's rank, position and relationship | Describe duty performance with concrete results | Speak directly to potential for the program | Translate military terms when the reader is civilian
 ---

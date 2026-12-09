@@ -5,10 +5,13 @@ Each school has its own file in work/school-content/<slug>.md, written from scra
 pages do not share template prose. Format:
 
     ---
-    key: value            (name, short, state, title, description, h1, eyebrow, updated)
+    key: value            (name, short, state, title, description, h1, eyebrow, updated, published)
+                          published = first publish date; set once, never bump
     summary: Label=Value | Label=Value | ...
     card: line | line | line          (text for the summary graphic)
     related: path=anchor | path=anchor
+    source: https://...   (optional) the official page the facts were checked against
+    verified: YYYY-MM-DD  (optional) the day they were checked; shown under the summary box
     ---
     Opening paragraph(s)...
 
@@ -115,6 +118,146 @@ def parse(path):
     return meta, m.group(2).strip()
 
 
+LETTER_RE = re.compile(r"^:::letter (.+?)\n(.*?)\n:::\s*$", re.S | re.M)
+MODEL_LABEL = "Model letter · illustrative, not a real applicant"
+
+
+def extract_letters(body):
+    """Pull `:::letter Title ... :::` blocks out of the body.
+
+    Returns (body with @@LETTERn@@ placeholders, [(title, text), ...]). Inside a block, a blank
+    line separates paragraphs, single newlines become line breaks, and a paragraph starting
+    with ">> " is a note on the paragraph above it (shown on the page, left out of the copied
+    text and the Word file).
+    """
+    letters = []
+
+    def grab(m):
+        letters.append((m.group(1).strip(), m.group(2)))
+        return f"\n\n@@LETTER{len(letters) - 1}@@\n\n"
+
+    return LETTER_RE.sub(grab, body), letters
+
+
+def letter_parts(text):
+    """[(kind, [lines])] with kind 'p' or 'note'."""
+    out = []
+    for para in re.split(r"\n\s*\n", text.strip()):
+        lines = [l.strip() for l in para.splitlines() if l.strip()]
+        if not lines:
+            continue
+        if lines[0].startswith(">> "):
+            out.append(("note", [" ".join(lines)[3:].strip()]))
+        else:
+            out.append(("p", lines))
+    return out
+
+
+def letter_file(slug, i):
+    return f"{slug}-model-letter{'' if i == 0 else '-' + str(i + 1)}.docx"
+
+
+def model_letter_html(i, title, text, slug):
+    rows = []
+    for kind, lines in letter_parts(text):
+        if kind == "note":
+            rows.append(f'              <p class="letter-note"><strong>Why this works:</strong> {inline(lines[0])}</p>')
+        else:
+            rows.append("              <p data-letter-line>" + "<br />".join(inline(l) for l in lines) + "</p>")
+    body = "\n".join(rows)
+    return f"""<div class="model-letter" data-letter>
+            <p class="model-letter-label">{MODEL_LABEL}</p>
+            <article class="letter-preview">
+              <h3>{esc(title)}</h3>
+{body}
+            </article>
+            <p class="letter-actions">
+              <button class="button secondary" type="button" data-copy-letter>Copy letter text</button>
+              <a class="button secondary" href="{letter_file(slug, i)}" download>Download as Word (.docx)</a>
+            </p>
+          </div>"""
+
+
+def write_letter_docx(path, title, text, date):
+    """Write the letter as a real .docx. Output is byte-stable: fixed document dates and zip
+    timestamps, and the file is only rewritten when its bytes change."""
+    import datetime
+    import io
+    import zipfile
+
+    from docx import Document
+    from docx.shared import Inches, Pt, RGBColor
+
+    doc = Document()
+    for s in doc.sections:
+        s.top_margin = s.bottom_margin = s.left_margin = s.right_margin = Inches(1)
+    style = doc.styles["Normal"]
+    style.font.name = "Times New Roman"
+    style.font.size = Pt(12)
+    style.paragraph_format.space_after = Pt(12)
+    note = doc.add_paragraph()
+    run = note.add_run("Model letter from recommendation-letters.com. It is an illustration, not a real "
+                       "applicant's letter. Replace every name and detail with your own.")
+    run.italic = True
+    run.font.size = Pt(9)
+    run.font.color.rgb = RGBColor(0x66, 0x66, 0x66)
+    for kind, lines in letter_parts(text):
+        if kind != "p":
+            continue
+        para = doc.add_paragraph()
+        for n, line in enumerate(lines):
+            if n:
+                para.add_run().add_break()
+            para.add_run(plain(line))
+    when = datetime.datetime.strptime(date, "%Y-%m-%d")
+    cp = doc.core_properties
+    cp.title, cp.author, cp.last_modified_by, cp.comments = title, "Recommendation Templates", "", ""
+    cp.created = cp.modified = when
+    raw = io.BytesIO()
+    doc.save(raw)
+    out = io.BytesIO()
+    with zipfile.ZipFile(raw) as src, zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as dst:
+        for name in sorted(src.namelist()):
+            info = zipfile.ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0))
+            info.compress_type = zipfile.ZIP_DEFLATED
+            info.external_attr = 0o644 << 16
+            dst.writestr(info, src.read(name), compresslevel=9)
+    data = out.getvalue()
+    if not path.exists() or path.read_bytes() != data:
+        path.write_bytes(data)
+
+
+def school_search_box(base, heading=None):
+    """The "find a school" box. `base` is the path from the page to the site root ("./", "../")."""
+    head = f'\n        <h2 id="schoolSearchTitle">{esc(heading)}</h2>' if heading else ""
+    return f"""<div class="school-search" data-school-search data-base="{base}">{head}
+          <label class="sr-only" for="schoolSearchInput">Search by school name</label>
+          <div class="search-wrap school-search-field">
+            <input id="schoolSearchInput" type="search" placeholder="Type a school name: MIT, Yale, Harvard Medical…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="schoolSearchResults" />
+          </div>
+          <ul class="school-search-results" id="schoolSearchResults" role="listbox" hidden></ul>
+        </div>"""
+
+
+def build_search_index():
+    """Write public/school-search.json: every college and medical school page, for the search box."""
+    rows = []
+    for p in sorted(SRC.glob("*.md")):
+        m, body = parse(p)
+        rows.append({"n": m["name"], "s": m["short"], "p": m["state"], "t": "College",
+                     "u": f"schools/{p.stem}-letters-of-recommendation/", "v": m["verdict"],
+                     "l": 1 if LETTER_RE.search(body) else 0})
+    for p in sorted((ROOT / "work" / "med-school-content").glob("*.md")):
+        m, body = parse(p)
+        rows.append({"n": m["name"], "s": m["short"], "p": m["city"], "t": "Medical school",
+                     "u": f"medical-schools/{p.stem}/letters-of-recommendation/", "v": m["verdict"],
+                     "l": 1 if LETTER_RE.search(body) else 0})
+    rows.sort(key=lambda r: r["n"].lower())
+    out = ROOT / "public" / "school-search.json"
+    out.write_text(json.dumps(rows, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    return out
+
+
 def blocks(body):
     """Split body into (kind, payload) blocks."""
     out = []
@@ -146,8 +289,12 @@ def blocks(body):
     return out
 
 
-def render_article(bl):
-    """Render blocks; returns (intro_html, article_html, faq_items, faq_heading)."""
+def render_article(bl, letters=None, slug=None):
+    """Render blocks; returns (intro_html, article_html, faq_items, faq_heading).
+
+    `## Heading {#some-id}` gives the heading that id. With `letters` (from extract_letters),
+    @@LETTERn@@ placeholders become model letters.
+    """
     intro, sections, faq, faq_heading = [], [], [], None
     current = None  # list of html strings for the open section
     in_faq = False
@@ -160,7 +307,8 @@ def render_article(bl):
                 current = None
                 continue
             in_faq = False
-            current = [f"<h2>{inline(val)}</h2>"]
+            hid = re.match(r"(.*?)\s*\{#([a-z0-9-]+)\}$", val)
+            current = [f'<h2 id="{hid.group(2)}">{inline(hid.group(1))}</h2>' if hid else f"<h2>{inline(val)}</h2>"]
             sections.append(current)
             continue
         if in_faq:
@@ -171,7 +319,10 @@ def render_article(bl):
                 q[1].append(val)
             continue
         target = current if current is not None else intro
-        if kind == "h3":
+        if letters and kind == "p" and val.startswith("@@LETTER"):
+            n = int(re.search(r"\d+", val).group())
+            target.append(model_letter_html(n, letters[n][0], letters[n][1], slug))
+        elif kind == "h3":
             target.append(f"<h3>{inline(val)}</h3>")
         elif kind == "p":
             target.append(f"<p>{inline(val)}</p>")
@@ -251,7 +402,8 @@ def school_entries():
 def build(slug):
     meta, body = parse(SRC / f"{slug}.md")
     url = f"{BASE}/schools/{slug}-letters-of-recommendation/"
-    intro, article, faq, faq_heading = render_article(blocks(body))
+    body, letters = extract_letters(body)
+    intro, article, faq, faq_heading = render_article(blocks(body), letters, slug)
     summary = [x.split("=", 1) for x in meta["summary"].split("|")]
     related = [x.split("=", 1) for x in meta["related"].split("|")]
     related = add_siblings(related, [
@@ -277,6 +429,7 @@ def build(slug):
             "headline": meta["h1"],
             "description": meta["description"],
             "mainEntityOfPage": url,
+            "datePublished": meta["published"],
             "dateModified": meta["updated"],
             "image": url + "summary.svg",
             "author": {"@type": "Organization", "name": "Recommendation Templates"},
@@ -307,6 +460,20 @@ def build(slug):
         f"<div><span>{esc(k.strip())}</span><strong>{esc(v.strip())}</strong></div>" for k, v in summary
     )
     related_html = "\n          ".join(f'<a href="{esc(p.strip())}">{esc(a.strip())}</a>' for p, a in related)
+    # Pages with the newer blocks load the letter script and a fresh stylesheet URL; the rest
+    # are left byte-for-byte as they were.
+    new_blocks = bool(letters or meta.get("verified"))
+    css = "../../styles.css?v=6" if new_blocks else "../../styles.css"
+    letter_js = '\n    <script src="../../letter-tools.js?v=1" defer></script>' if letters else ""
+    verified_html = ""
+    if meta.get("verified"):
+        import datetime
+        day = datetime.datetime.strptime(meta["verified"], "%Y-%m-%d")
+        verified_html = (
+            f'\n\n      <p class="verified-line">The requirements above were checked against <a href="{esc(meta["source"])}">'
+            f'{esc(meta["short"])}\'s official instructions</a> on {day.strftime("%B")} {day.day}, {day.year}.'
+            + (' <a href="#sample-letter">Jump to the sample letter</a>.' if letters else "") + "</p>"
+        )
 
     page = f"""<!doctype html>
 <html lang="en">
@@ -321,10 +488,10 @@ def build(slug):
     <meta property="og:image" content="{url}summary.svg" />
     <title>{esc(meta['title'])}</title>
     <link rel="canonical" href="{url}" />
-    <link rel="stylesheet" href="../../styles.css" />
+    <link rel="stylesheet" href="{css}" />
     <link rel="icon" href="../../favicon.ico" sizes="32x32" />
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="../../apple-touch-icon.png" />
+    <link rel="apple-touch-icon" href="../../apple-touch-icon.png" />{letter_js}
 {ld}
 {HEAD_TAIL}
   <body>
@@ -346,7 +513,7 @@ def build(slug):
 
       <section class="keyword-summary" aria-label="Requirements summary" id="requirements">
         {summary_html}
-      </section>
+      </section>{verified_html}
 
       <article class="blog-article">
         <figure>
@@ -379,6 +546,8 @@ def build(slug):
     d.mkdir(parents=True, exist_ok=True)
     (d / "index.html").write_text(page, encoding="utf-8")
     (d / "summary.svg").write_text(svg_card(meta), encoding="utf-8")
+    for i, (title, text) in enumerate(letters):
+        write_letter_docx(d / letter_file(slug, i), title, text, meta["updated"])
     return d
 
 
@@ -521,10 +690,11 @@ def build_index():
     <title>{esc(meta['title'])}</title>
     <meta property="og:image" content="{url}summary.svg" />
     <link rel="canonical" href="{url}" />
-    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="../styles.css?v=6" />
     <link rel="icon" href="../favicon.ico" sizes="32x32" />
     <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+    <script src="../school-search.js?v=1" defer></script>
 {ld}
 {HEAD_TAIL}
   <body>
@@ -540,6 +710,7 @@ def build_index():
         <p class="eyebrow">{esc(meta['eyebrow'])}</p>
         <h1>{esc(meta['h1'])}</h1>
         {intro}
+        {school_search_box("../")}
       </section>
 
       <section class="seo-copy" id="at-a-glance">
@@ -586,3 +757,4 @@ if __name__ == "__main__":
     for s in slugs:
         print("built", build(s).relative_to(ROOT))
     print("built", build_index().relative_to(ROOT))
+    print("built", build_search_index().relative_to(ROOT))

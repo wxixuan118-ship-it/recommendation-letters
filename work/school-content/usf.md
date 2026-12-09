@@ -3,6 +3,7 @@ name: University of South Florida
 short: USF
 state: Florida
 updated: 2026-12-08
+published: 2026-08-15
 title: USF Letters of Recommendation (2026–27): Not Required or Reviewed
 description: USF letters of recommendation are neither required nor recommended, and USF won't consider them for general admission. What the Honors College asks for instead.
 h1: USF Letters of Recommendation: Skip Them for General Admission
