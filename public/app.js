@@ -403,13 +403,11 @@ const categoryPageGroups = [
     pages: [
       ["Student", "letter-of-recommendation-template-for-student"],
       ["Employee", "recommendation-letter-for-employee-template"],
-      ["Academic", "academic-letter-of-recommendation-template"],
       ["Professional", "professional-recommendation-letter-sample"],
       ["Personal", "personal-recommendation-letter-template"],
       ["College application", "letter-of-recommendation-template-for-college-application"],
       ["Graduate school", "graduate-school-recommendation-letter-sample"],
       ["Scholarship", "letter-of-recommendation-template-for-scholarship"],
-      ["From an employer", "recommendation-letter-from-employer-sample"],
       ["Character reference", "character-reference-letter-template"]
     ]
   },

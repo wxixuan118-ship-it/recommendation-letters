@@ -26,8 +26,7 @@ A few common situations, and where each one should begin:
 
 Most applicants find the asking harder than anything else. These pages cover whom to approach, how to phrase the request and what to send once the person agrees.
 
-- [How to ask for a recommendation letter](./how-to-ask-for-a-recommendation-letter/): a seven-step approach covering timing, asking in person, the packet of materials and the thank-you note.
-- [How to ask for a letter of recommendation via email](./blog/how-to-ask-for-a-letter-of-recommendation-via-email/): subject lines, the email broken down line by line, five sample emails and a follow-up schedule.
+- [How to ask for a recommendation letter](./how-to-ask-for-a-recommendation-letter/): a seven-step approach covering timing, asking in person or by email (subject lines and eight sample emails), the packet of materials and the thank-you note.
 - [Ask for a letter of recommendation templates](./ask-for-a-letter-of-recommendation-template/): eight ready-to-edit requests for teachers, counselors, managers, coaches, colleagues and research supervisors.
 
 Read the email guide if your writer is a professor you no longer see, and the request templates if you want wording to adapt quickly.
@@ -36,12 +35,11 @@ Read the email guide if your writer is a professor you no longer see, and the re
 
 Writers usually need two things: a clear process and a sense of what a finished letter looks like. These guides cover both, from first notes to final proofreading.
 
-- [How to write a letter of recommendation](./how-to-write-a-letter-of-recommendation/): seven steps with a single worked example, ending with the finished letter.
+- [How to write a letter of recommendation](./how-to-write-a-letter-of-recommendation/): seven steps with a single worked example, the finished letter, a two-week timeline and how to submit through portals.
 - [Tips for writing a recommendation letter](./tips-for-writing-a-recommendation-letter/): fifteen tips, most with a before-and-after rewrite.
 - [Structure of a recommendation letter](./structure-of-a-recommendation-letter/): the job of each part of the letter, from the greeting to the signature block.
 - [What to include in a recommendation letter](./what-to-include-in-a-recommendation-letter/): the evidence readers look for and what to leave out.
 - [How long should a recommendation letter be?](./how-long-should-a-recommendation-letter-be/): typical word counts by situation and a paragraph-by-paragraph budget.
-- [Recommendation letter writing guide](./recommendation-letter-writing-guide/): a complete reference for writers who want the full picture in one place.
 
 If you have only an hour, read the step-by-step guide first and use the length guide to check your draft.
 
@@ -53,8 +51,7 @@ If you have never written a recommendation letter, this order works well. Spend 
 
 Sometimes the fastest way to write is to read a strong example first. These pages show full letters for general use.
 
-- [Letter of recommendation sample](./letter-of-recommendation-sample/): several complete samples with notes on why each works.
-- [Recommendation letter example](./recommendation-letter-example/): an annotated example built around one memorable story.
+- [Letter of recommendation sample](./letter-of-recommendation-sample/): five complete samples with notes on why each works, plus one letter shown as a weak draft and a strong revision.
 - [Reference letter template](./reference-letter-template/): a general-purpose reference that confirms role, dates and character.
 - [Reference letter vs. recommendation letter](./difference-between-reference-letter-and-recommendation-letter/): how the two differ and which one a reader is asking for.
 
@@ -87,8 +84,7 @@ Employers read letters quickly and look for results, reliability and how a perso
 
 - [Job application recommendation letter sample](./job-application-recommendation-letter-sample/): supporting a candidate for a specific role.
 - [Professional recommendation letter sample](./professional-recommendation-letter-sample/): for experienced professionals, consultants and freelancers.
-- [Recommendation letter from an employer](./recommendation-letter-from-employer-sample/): written by a current or former employer.
-- [Recommendation letter for an employee](./recommendation-letter-for-employee-template/): a manager's letter for a team member.
+- [Recommendation letter for an employee](./recommendation-letter-for-employee-template/): templates for four role levels, plus employer samples for a layoff and an HR-approved letter.
 - [Manager recommendation letter template](./manager-recommendation-letter-template/): recommending someone for a management role.
 - [Coworker recommendation letter example](./coworker-recommendation-letter-example/): a peer's view of a colleague.
 

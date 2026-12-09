@@ -1,6 +1,6 @@
-// Remove retired pages (the server answers 410 Gone for them, see seo-fix/) and point
+// Remove retired pages (the server 301-redirects them, see seo-fix/) and point
 // internal links at the page that replaced each one. Run after any page generator,
-// then run generate-sitemap.js.
+// then generate-redirect-rules.js and generate-sitemap.js.
 const fs = require("fs");
 const path = require("path");
 const { retiredPages } = require("./retired-pages");
@@ -8,14 +8,15 @@ const { retiredPages } = require("./retired-pages");
 const publicDir = path.join(__dirname, "..", "public");
 const isStub = (html) => html.includes('http-equiv="refresh"');
 
-// 1. Delete the retired files: <slug>/index.html (and the folder once empty),
-//    a legacy flat copy <slug>.html, or the file itself for keys ending in .html.
+// 1. Delete the retired files: <slug>/index.html and its generated summary.svg (and the
+//    folder once empty), a legacy flat copy <slug>.html, or the file itself for .html keys.
 let removed = 0;
 const rm = (f) => { if (fs.existsSync(f)) { fs.unlinkSync(f); removed++; } };
 for (const slug of Object.keys(retiredPages)) {
   if (slug.endsWith(".html")) { rm(path.join(publicDir, slug)); continue; }
   const dir = path.join(publicDir, slug);
   rm(path.join(dir, "index.html"));
+  rm(path.join(dir, "summary.svg"));
   if (fs.existsSync(dir) && fs.readdirSync(dir).length === 0) fs.rmdirSync(dir);
   rm(path.join(publicDir, `${slug}.html`));
 }

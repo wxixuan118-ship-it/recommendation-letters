@@ -205,12 +205,59 @@ def svg_card(meta):
     )
 
 
+# Rough geographic order, so a school's neighbours in the ring are in the same or a nearby state.
+REGION_ORDER = [
+    "Washington", "California", "Arizona", "Texas", "Minnesota", "Wisconsin", "Illinois",
+    "Michigan", "Indiana", "Ohio", "Pennsylvania", "New York", "New Hampshire", "Connecticut",
+    "Massachusetts", "Maryland", "Washington, D.C.", "Virginia", "North Carolina", "South Carolina",
+    "Georgia", "Tennessee", "Florida",
+]
+STATE_ALIAS = {"DC": "Washington, D.C.", "Washington, DC": "Washington, D.C."}
+
+
+def state_rank(state):
+    state = STATE_ALIAS.get(state.strip(), state.strip())
+    return (REGION_ORDER.index(state) if state in REGION_ORDER else len(REGION_ORDER), state)
+
+
+def neighbours(entries, slug, n=2):
+    """entries: (slug, state, name) for every page in one cluster. Returns the n pages on each
+    side of `slug` in a ring ordered by region, so every page is linked from 2n siblings."""
+    ring = sorted(entries, key=lambda e: (state_rank(e[1]), e[2].lower()))
+    i = next(k for k, e in enumerate(ring) if e[0] == slug)
+    picks = [ring[(i + k) % len(ring)] for k in [*range(-n, 0), *range(1, n + 1)]]
+    return [e for e in dict.fromkeys(picks) if e[0] != slug]
+
+
+def add_siblings(related, siblings):
+    """Append sibling links the hand-written related list does not already have."""
+    have = {p.strip() for p, _ in related}
+    return related + [[p, a] for p, a in siblings if p not in have]
+
+
+_ENTRIES = None
+
+
+def school_entries():
+    global _ENTRIES
+    if _ENTRIES is None:
+        _ENTRIES = []
+        for p in sorted(SRC.glob("*.md")):
+            m, _ = parse(p)
+            _ENTRIES.append((p.stem, m["state"], m["short"]))
+    return _ENTRIES
+
+
 def build(slug):
     meta, body = parse(SRC / f"{slug}.md")
     url = f"{BASE}/schools/{slug}-letters-of-recommendation/"
     intro, article, faq, faq_heading = render_article(blocks(body))
     summary = [x.split("=", 1) for x in meta["summary"].split("|")]
     related = [x.split("=", 1) for x in meta["related"].split("|")]
+    related = add_siblings(related, [
+        (f"../{s}-letters-of-recommendation/", f"{name} letters of recommendation")
+        for s, _, name in neighbours(school_entries(), slug)
+    ])
     lines = len(meta["card"].split("|"))
     svg_h = 110 + 44 * lines
 

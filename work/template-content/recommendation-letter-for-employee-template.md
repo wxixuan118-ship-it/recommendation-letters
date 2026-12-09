@@ -1,13 +1,13 @@
 ---
-title: Recommendation Letter for Employee Template (4 Role Levels)
-description: A recommendation letter for employee template in four versions, for hourly staff, professionals, team leads and internal promotions, with phrases to use.
+title: Recommendation Letter for Employee Template + Employer Samples
+description: Recommendation letter for employee templates for four role levels, plus employer samples for a layoff and an HR-approved letter, and what employers may say.
 h1: Recommendation Letter for Employee Template
 eyebrow: By use case
-updated: 2026-12-08
+updated: 2026-12-09
 summary: Best for=Supervisors writing for a current or former employee | Versions=Hourly, professional, team lead, internal promotion | Typical length=250–500 words | Key choice=Evidence that matches the employee's level
 card: Match the template to the employee's role level | Frontline letters stress reliability and service | Professional letters stress expertise and results | Promotion letters show readiness for the next level
 ---
-A recommendation letter for employee template works best when it matches the kind of work the employee does. A letter for a restaurant server should not read like a letter for a software engineer, and a letter supporting an internal promotion has a different job from a letter for an outside employer. This page gives you four templates, one for each common situation, along with sample phrases, a list of evidence to collect and guidance on keeping the letter fair and specific.
+A recommendation letter for employee template works best when it matches the kind of work the employee does. A letter for a restaurant server should not read like a letter for a software engineer, and a letter supporting an internal promotion has a different job from a letter for an outside employer. This page gives you four templates, one for each common situation, along with sample phrases, a list of evidence to collect and guidance on keeping the letter fair and specific. It also covers letters written on the company's behalf: two recommendation letter from employer samples, the reference-policy checks to make first, and what employers may and should not say.
 
 ## Choose the right version
 
@@ -121,6 +121,73 @@ Front-End Supervisor, FreshMart
 
 Use these only when true and follow each with an example.
 
+## Writing as the employer: check reference policy first
+
+A manager's letter is a personal endorsement. A letter from the employer, written by an owner, senior executive or HR on company letterhead, speaks for the organization, and readers use it to confirm employment facts (title, dates, full- or part-time status, main duties), standing (whether the employee left in good standing and is eligible for rehire) and performance. Employer letters are common for new jobs, immigration and visa applications, rental and mortgage applications, professional licensing and employees affected by layoffs or closures.
+
+Many companies, especially larger ones, restrict references. Some allow only HR to confirm dates and job titles; others allow managers to write letters only with HR approval. These policies exist because employers worry about defamation claims, discrimination claims and inconsistent statements. Before writing, confirm whether you are authorized to write on company letterhead, whether HR needs to review the letter, and whether any facts, such as a separation agreement, limit what you can say. If policy prevents a full letter, ask HR whether you may write a personal letter clearly marked as your own opinion.
+
+## Recommendation letter from employer samples
+
+**After a layoff.** Employees laid off in restructurings often worry that future employers will assume poor performance. A clear employer letter can remove that doubt.
+
+:::letter Sample: employer letter for an employee affected by a layoff
+To Whom It May Concern:
+
+This letter confirms that Andre Thompson was employed by Clearwater Technologies as a Customer Success Manager from June 2020 to August 2025. His position was eliminated as part of a company-wide restructuring that closed our Denver office and affected forty-two employees. His departure was not related to his performance.
+
+Andre managed a portfolio of about sixty mid-sized business customers. His customers renewed at a rate above our team average for each of the last three years, and he received our quarterly customer champion award twice. He also developed the onboarding checklist that our customer success team still uses.
+
+Andre is eligible for rehire, and I would welcome the chance to work with him again. I recommend him strongly to any organization seeking an experienced customer success professional.
+
+Sincerely,
+Karen Liu
+Vice President, Customer Success
+Clearwater Technologies
+:::
+
+**HR-approved, from a larger company.** In larger organizations, a manager may draft the letter and HR may review it. The result is more formal and includes standard employment facts.
+
+:::letter Sample: HR-reviewed employer recommendation
+Re: Employment and Recommendation for Samuel Okoye
+
+To Whom It May Concern:
+
+Samuel Okoye has been employed by Harborview Financial Group since January 2019. He currently holds the position of Senior Accountant in our Corporate Finance department, a full-time role. His responsibilities include monthly close processes, reconciliation of intercompany accounts and preparation of schedules for our external auditors.
+
+Samuel's manager, Deborah Hayes, Controller, reports that he consistently meets deadlines in a demanding close calendar and is relied on by colleagues for his knowledge of our accounting systems. In 2024 he led the reconciliation workstream for a systems upgrade, which was completed without delaying the quarterly close.
+
+Harborview Financial Group considers Samuel a valued employee in good standing. Please direct verification requests to our HR department at [HR email address].
+
+Sincerely,
+Linda Park
+Human Resources Business Partner, Harborview Financial Group
+
+Deborah Hayes
+Controller, Harborview Financial Group
+:::
+
+## What employers should and should not include
+
+Include:
+- Accurate title, dates and duties.
+- One or two specific examples of performance or contribution.
+- Whether the employee left in good standing and is eligible for rehire, if true.
+- Contact details for verification.
+
+Avoid:
+- Protected characteristics such as age, race, religion, disability, pregnancy, family status or national origin.
+- Medical leave, workers' compensation claims or other legally protected absences.
+- Disciplinary matters or the reasons for separation, unless agreed with the employee and HR and relevant to the letter.
+- Confidential business information, client names or salary, unless the employee requests salary confirmation for a mortgage or visa.
+- Statements you cannot support with records.
+
+## Employer letters for visas, licensing and closed businesses
+
+Immigration authorities and licensing boards often require employer letters that verify experience in detail: precise dates, hours per week, job duties described in terms of the occupation, and sometimes the supervisor's own credentials. These letters may be compared with tax records, so follow any list of required elements closely and check every date against payroll records.
+
+When a business closes, a former owner or manager can still write a letter using a personal address and phone number, stating the business name, its location, the years it operated and the employee's role. Include any records you still have, such as pay stubs or tax forms, if the employee needs proof for a visa or license.
+
 ## Evidence to gather before writing
 
 Look at performance reviews, attendance records, sales or quality metrics, customer comments, awards and project documents. Ask the employee for a short list of accomplishments and the job description they are applying for. Choose two or three examples that fit the new role.
@@ -161,3 +228,12 @@ Yes, if company policy allows it. Many supervisors support employees seeking pro
 
 ### Should I mention weaknesses?
 Not usually in a letter. Online reference forms sometimes ask for development areas; answer honestly and constructively.
+
+### Can an employer refuse to write a recommendation letter?
+Yes. In most places employers are not required to provide a recommendation, though some must confirm employment if asked. Some jurisdictions require employers to provide a certificate or statement of service on request.
+
+### Who signs a recommendation letter from an employer?
+The owner, a senior manager or HR, depending on company policy. A letter signed by both the direct manager and HR combines personal knowledge with company authority.
+
+### Should an employer letter mention why the employee left?
+Only when it helps the employee and they agree, such as explaining a layoff or relocation.
