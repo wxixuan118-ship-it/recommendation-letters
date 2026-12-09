@@ -246,6 +246,9 @@ function postHtml(post, p = "../") {
     <title>${escapeHtml(post.title)}</title>
     <link rel="canonical" href="${BASE_URL}/blog/${post.slug}/" />
     <link rel="stylesheet" href="${p}styles.css" />
+    <link rel="icon" href="${p}favicon.ico" sizes="32x32" />
+    <link rel="icon" href="${p}favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="${p}apple-touch-icon.png" />
     <script type="application/ld+json">${JSON.stringify(articleSchema)}</script>
 ${GA_SNIPPET}
   </head>
@@ -337,6 +340,9 @@ function blogIndexHtml() {
     <title>Blog | Recommendation Letters</title>
     <link rel="canonical" href="${BASE_URL}/blog.html" />
     <link rel="stylesheet" href="./styles.css" />
+    <link rel="icon" href="./favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <script type="application/ld+json">${JSON.stringify(itemList)}</script>
 ${GA_SNIPPET}
   </head>

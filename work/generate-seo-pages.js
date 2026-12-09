@@ -406,6 +406,9 @@ function pageHtml(page) {
     <title>${escapeHtml(page.title)} | ${titleSuffix}</title>
     <link rel="canonical" href="${BASE_URL}/pages/${page.slug}.html" />
     <link rel="stylesheet" href="../styles.css" />
+    <link rel="icon" href="../favicon.ico" sizes="32x32" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
     <script type="application/ld+json">${JSON.stringify(faq)}</script>
     <script type="application/ld+json">${JSON.stringify(creativeWork)}</script>
 ${GA_SNIPPET}

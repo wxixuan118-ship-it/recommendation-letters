@@ -96,6 +96,9 @@ def build(slug):
     <title>{esc(meta['title'])}</title>
     <link rel="canonical" href="{url}" />
     <link rel="stylesheet" href="{R}styles.css" />
+    <link rel="icon" href="{R}favicon.ico" sizes="32x32" />
+    <link rel="icon" href="{R}favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="{R}apple-touch-icon.png" />
 {ld}
 {bsp.HEAD_TAIL}
   <body>
@@ -157,21 +160,21 @@ def hub_svg(chart):
     """Bar chart of minimum individual letters, from the hub's `chart: Label=N | ...` line."""
     items = [(k.strip(), int(v)) for k, v in (x.split("=") for x in chart.split("|"))]
     total = sum(n for _, n in items)
-    colors = ["#5f9b88", "#2f6f5e", "#c58b3c", "#8a8f98"]
+    colors = ["#7ea2f5", "#1d4ed8", "#f5a524", "#8a8f98"]
     bars = []
     for i, ((label, n), c) in enumerate(zip(items, colors)):
         y = 96 + i * 46
         w = max(6, round(420 * n / total))
         bars.append(
-            f'<text x="30" y="{y + 20}" font-size="18" fill="#1f2933">{esc(label)}</text>'
+            f'<text x="30" y="{y + 20}" font-size="18" fill="#111c33">{esc(label)}</text>'
             f'<rect x="200" y="{y}" width="{w}" height="28" rx="6" fill="{c}"/>'
-            f'<text x="{210 + w}" y="{y + 20}" font-size="18" font-weight="700" fill="#1f2933">{n} schools</text>')
+            f'<text x="{210 + w}" y="{y + 20}" font-size="18" font-weight="700" fill="#111c33">{n} schools</text>')
     return (
         '<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" role="img" '
         'aria-label="Minimum individual letters of recommendation at 21 medical schools">'
-        '<rect width="760" height="300" rx="18" fill="#f6f4ee"/>'
-        '<rect x="0" y="0" width="760" height="62" rx="18" fill="#2f6f5e"/><rect x="0" y="40" width="760" height="22" fill="#2f6f5e"/>'
-        f'<text x="30" y="40" font-size="22" font-weight="700" fill="#ffffff" font-family="Georgia, serif">'
+        '<rect width="760" height="300" rx="18" fill="#f3f6ff"/>'
+        '<rect x="0" y="0" width="760" height="62" rx="18" fill="#1d4ed8"/><rect x="0" y="40" width="760" height="22" fill="#1d4ed8"/>'
+        f'<text x="30" y="40" font-size="22" font-weight="700" fill="#ffffff" font-family="Helvetica, Arial, sans-serif">'
         f'Minimum individual letters at {total} medical schools</text>'
         f'<g font-family="Helvetica, Arial, sans-serif">{"".join(bars)}</g></svg>\n')
 
@@ -231,6 +234,9 @@ def build_index():
     <meta property="og:image" content="{url}summary.svg" />
     <link rel="canonical" href="{url}" />
     <link rel="stylesheet" href="{R}styles.css" />
+    <link rel="icon" href="{R}favicon.ico" sizes="32x32" />
+    <link rel="icon" href="{R}favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="{R}apple-touch-icon.png" />
 {ld}
 {bsp.HEAD_TAIL}
   <body>

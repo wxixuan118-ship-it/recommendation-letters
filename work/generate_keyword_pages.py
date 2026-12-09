@@ -635,6 +635,9 @@ def generate_page_html(data):
     <title>{data['title']}</title>
     <link rel="canonical" href="https://recommendation-letters.com/{slug}/" />
     <link rel="stylesheet" href="../styles.css" />
+    <link rel="icon" href="../favicon.ico" sizes="32x32" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
     <script type="application/ld+json">{{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{{"@type":"ListItem","position":1,"name":"Home","item":"https://recommendation-letters.com/"}},{{"@type":"ListItem","position":2,"name":"{data['category']}","item":"https://recommendation-letters.com/#templates"}},{{"@type":"ListItem","position":3,"name":"{title_cap}","item":"https://recommendation-letters.com/{slug}/"}}]}}</script>
     <script type="application/ld+json">{{"@context":"https://schema.org","@type":"CreativeWork","name":"{title_cap}","headline":"{title_cap}","description":"{data['meta_desc']}","url":"https://recommendation-letters.com/{slug}/","isAccessibleForFree":true,"about":"{kw}","inLanguage":"en"}}</script>
     <script type="application/ld+json">{faq_schema}</script>

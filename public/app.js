@@ -393,6 +393,7 @@ const state = {
   length: "All",
   tone: "All",
   search: "",
+  showAll: false,
   selectedId: templates[0].id
 };
 
@@ -442,6 +443,10 @@ const categoryStrip = document.querySelector("#categories");
 const templateGrid = document.querySelector("#templateGrid");
 const emptyState = document.querySelector("#emptyState");
 const resultTitle = document.querySelector("#resultTitle");
+const resultCount = document.querySelector("#resultCount");
+const showAllButton = document.querySelector("#showAll");
+// With no search or filter active, the library opens with a short list and a "Show all" button.
+const INITIAL_VISIBLE = 9;
 const toast = document.querySelector("#toast");
 const leadModal = document.querySelector("#leadModal");
 const leadForm = document.querySelector("#leadForm");
@@ -485,11 +490,25 @@ function fillCategorySelect() {
 
 function renderCategoryChips() {
   categoryStrip.innerHTML = categories
-    .map(
-      (category) =>
-        `<button class="category-chip ${state.category === category ? "active" : ""}" type="button" data-category="${category}">${category}</button>`
-    )
+    .map((category) => {
+      const active = state.category === category;
+      const count =
+        category === "All"
+          ? templates.length
+          : templates.filter((template) => template.category === category).length;
+      return `<button class="category-chip ${active ? "active" : ""}" type="button" data-category="${category}" aria-pressed="${active}">${category}<span class="chip-count">${count}</span></button>`;
+    })
     .join("");
+}
+
+function isFiltering() {
+  return (
+    state.category !== "All" ||
+    state.role !== "All" ||
+    state.length !== "All" ||
+    state.tone !== "All" ||
+    state.search.trim() !== ""
+  );
 }
 
 function matchesTemplate(template) {
@@ -524,8 +543,15 @@ function renderTemplates() {
       ? "All recommendation letter templates"
       : `${state.category} templates`;
 
+  const visible =
+    state.showAll || isFiltering() ? filtered : filtered.slice(0, INITIAL_VISIBLE);
+
   emptyState.classList.toggle("hidden", filtered.length > 0);
-  templateGrid.innerHTML = filtered.map(renderCard).join("");
+  templateGrid.innerHTML = visible.map(renderCard).join("");
+  resultCount.innerHTML = filtered.length
+    ? `Showing <strong>${visible.length}</strong> of ${filtered.length} templates`
+    : "";
+  showAllButton.hidden = visible.length >= filtered.length;
 
   if (!filtered.some((template) => template.id === state.selectedId) && filtered[0]) {
     state.selectedId = filtered[0].id;
@@ -536,25 +562,23 @@ function renderTemplates() {
 function renderCard(template) {
   const pageUrl = getPageUrl(template);
   return `
-    <article class="template-card">
-      <div class="card-top">
-        <div>
+    <article class="template-card" data-cat="${slugify(template.category)}">
+      <button class="card-thumb" type="button" data-preview="${template.id}" aria-label="Preview ${template.title}">
+        <span class="thumb-sheet" aria-hidden="true"><i></i><i></i><i class="hl"></i><i></i><i class="short"></i></span>
+      </button>
+      <div class="card-body">
+        <div class="card-tags">
           <span class="tag">${template.category}</span>
           <span class="tag alt">${template.length}</span>
-          <h3>${template.title}</h3>
-          <p>${template.description}</p>
-          ${pageUrl ? `<a class="guide-link" href="${pageUrl}">Read template guide</a>` : ""}
         </div>
-        <div class="mini-doc" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-      </div>
-      <div class="facts">
-        <span class="fact"><b>Role</b>${template.role}</span>
-        <span class="fact"><b>Tone</b>${template.tone}</span>
-        <span class="fact"><b>For</b>${template.audience}</span>
+        <h3>${template.title}</h3>
+        <p>${template.description}</p>
+        <p class="card-meta">${template.role} · ${template.tone} · ${template.audience}</p>
+        ${pageUrl ? `<a class="guide-link" href="${pageUrl}">Read the full guide <span aria-hidden="true">→</span></a>` : ""}
       </div>
       <div class="card-actions">
+        <button class="button soft" type="button" data-edit="${template.id}">Edit online</button>
         <button class="button secondary" type="button" data-preview="${template.id}">Preview</button>
-        <button class="button primary" type="button" data-edit="${template.id}">Edit Online</button>
       </div>
     </article>
   `;
@@ -990,9 +1014,26 @@ fillCategorySelect();
 fillSelect(roleFilter, roles);
 fillSelect(lengthFilter, lengths);
 fillSelect(toneFilter, tones);
+document.querySelectorAll("[data-template-count]").forEach((node) => {
+  node.textContent = templates.length;
+});
 renderCategoryChips();
 renderTemplates();
 renderDetail(templates[0]);
+
+showAllButton.addEventListener("click", () => {
+  state.showAll = true;
+  renderTemplates();
+});
+
+// The Filters panel is a <details> popover: close it on an outside click or Escape.
+const moreFilters = document.querySelector(".more-filters");
+document.addEventListener("click", (event) => {
+  if (moreFilters?.open && !moreFilters.contains(event.target)) moreFilters.open = false;
+});
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && moreFilters?.open) moreFilters.open = false;
+});
 
 categoryFilter.addEventListener("change", (event) => {
   if (event.target.value.startsWith("page:")) {

@@ -190,17 +190,17 @@ def svg_card(meta):
     for i, line in enumerate(lines):
         y = 104 + i * 44
         rows.append(
-            f'<circle cx="44" cy="{y - 6}" r="7" fill="#2f6f5e"/>'
-            f'<text x="62" y="{y}" font-size="19" fill="#1f2933">{esc(line)}</text>'
+            f'<circle cx="44" cy="{y - 6}" r="7" fill="#1d4ed8"/>'
+            f'<text x="62" y="{y}" font-size="19" fill="#111c33">{esc(line)}</text>'
         )
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="760" height="{h}" viewBox="0 0 760 {h}" '
         f'role="img" aria-label="{esc(meta["short"])} letters of recommendation summary">'
-        f'<rect width="760" height="{h}" rx="18" fill="#f6f4ee"/>'
-        f'<rect x="0" y="0" width="760" height="62" rx="18" fill="#2f6f5e"/>'
-        f'<rect x="0" y="40" width="760" height="22" fill="#2f6f5e"/>'
+        f'<rect width="760" height="{h}" rx="18" fill="#f3f6ff"/>'
+        f'<rect x="0" y="0" width="760" height="62" rx="18" fill="#1d4ed8"/>'
+        f'<rect x="0" y="40" width="760" height="22" fill="#1d4ed8"/>'
         f'<text x="30" y="40" font-size="22" font-weight="700" fill="#ffffff" '
-        f'font-family="Georgia, serif">{esc(meta["short"])} letters of recommendation at a glance</text>'
+        f'font-family="Helvetica, Arial, sans-serif">{esc(meta["short"])} letters of recommendation at a glance</text>'
         f'<g font-family="Helvetica, Arial, sans-serif">{"".join(rows)}</g></svg>\n'
     )
 
@@ -322,6 +322,9 @@ def build(slug):
     <title>{esc(meta['title'])}</title>
     <link rel="canonical" href="{url}" />
     <link rel="stylesheet" href="../../styles.css" />
+    <link rel="icon" href="../../favicon.ico" sizes="32x32" />
+    <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="../../apple-touch-icon.png" />
 {ld}
 {HEAD_TAIL}
   <body>
@@ -394,23 +397,23 @@ GROUP_LABEL = {"required": "Required", "optional": "Optional", "program": "Progr
 
 def index_svg(counts):
     total = sum(n for _, n in counts)
-    colors = ["#2f6f5e", "#5f9b88", "#c58b3c", "#8a8f98"]
+    colors = ["#1d4ed8", "#7ea2f5", "#f5a524", "#8a8f98"]
     bars = []
     for i, ((label, n), c) in enumerate(zip(counts, colors)):
         y = 96 + i * 46
         w = round(440 * n / total)
         bars.append(
-            f'<text x="30" y="{y + 20}" font-size="18" fill="#1f2933">{esc(label)}</text>'
+            f'<text x="30" y="{y + 20}" font-size="18" fill="#111c33">{esc(label)}</text>'
             f'<rect x="190" y="{y}" width="{w}" height="28" rx="6" fill="{c}"/>'
-            f'<text x="{200 + w}" y="{y + 20}" font-size="18" font-weight="700" fill="#1f2933">{n} schools</text>'
+            f'<text x="{200 + w}" y="{y + 20}" font-size="18" font-weight="700" fill="#111c33">{n} schools</text>'
         )
     return (
         '<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" '
         'role="img" aria-label="Which colleges require letters of recommendation, by group">'
-        '<rect width="760" height="300" rx="18" fill="#f6f4ee"/>'
-        '<rect x="0" y="0" width="760" height="62" rx="18" fill="#2f6f5e"/>'
-        '<rect x="0" y="40" width="760" height="22" fill="#2f6f5e"/>'
-        f'<text x="30" y="40" font-size="22" font-weight="700" fill="#ffffff" font-family="Georgia, serif">'
+        '<rect width="760" height="300" rx="18" fill="#f3f6ff"/>'
+        '<rect x="0" y="0" width="760" height="62" rx="18" fill="#1d4ed8"/>'
+        '<rect x="0" y="40" width="760" height="22" fill="#1d4ed8"/>'
+        f'<text x="30" y="40" font-size="22" font-weight="700" fill="#ffffff" font-family="Helvetica, Arial, sans-serif">'
         f'Letters of recommendation at {total} US universities</text>'
         f'<g font-family="Helvetica, Arial, sans-serif">{"".join(bars)}</g></svg>\n'
     )
@@ -519,6 +522,9 @@ def build_index():
     <meta property="og:image" content="{url}summary.svg" />
     <link rel="canonical" href="{url}" />
     <link rel="stylesheet" href="../styles.css" />
+    <link rel="icon" href="../favicon.ico" sizes="32x32" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
 {ld}
 {HEAD_TAIL}
   <body>
