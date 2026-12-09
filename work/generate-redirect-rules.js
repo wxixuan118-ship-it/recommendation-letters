@@ -4,8 +4,10 @@
 //   work/retired-pages.js      pages merged by the generators (added to the map as 301s)
 //
 // Writes seo-fix/redirect-map.tsv back (sorted, chains resolved, retired pages included;
-// generate-sitemap.js reads it to keep old URLs out of the sitemap) and
-// seo-fix/rl_redirects.caddy. Fails if a target is missing from public/ or is itself old.
+// generate-sitemap.js reads it to keep old URLs out of the sitemap), seo-fix/rl_redirects.caddy
+// (real 301/410s when the site runs as a container) and, for static hosting, an instant
+// redirect page in public/ at every 301 URL. Fails if a target is missing from public/ or is
+// itself old.
 // Run after generate-retired-page-redirects.js, before generate-sitemap.js.
 const fs = require("fs");
 const path = require("path");
@@ -17,6 +19,10 @@ const publicDir = path.join(root, "public");
 const mapPath = path.join(root, "seo-fix", "redirect-map.tsv");
 const caddyPath = path.join(root, "seo-fix", "rl_redirects.caddy");
 const HEADER = "旧网址\t新网址\t状态码\t原因";
+// Redirect pages written into public/ for every 301 (see writeStubs below) carry this marker.
+const STUB_MARK = "<!-- rl-redirect-stub:";
+const fileFor = (p) => (p.endsWith("/") ? path.join(publicDir, p, "index.html") : path.join(publicDir, p));
+const isRedirectStub = (file) => fs.readFileSync(file, "utf8").includes(STUB_MARK);
 
 const rows = new Map(); // old path -> { to, code, why }
 const lines = fs.existsSync(mapPath) ? fs.readFileSync(mapPath, "utf8").split("\n").slice(1) : [];
@@ -55,8 +61,8 @@ for (const [from, r] of rows) {
   if (!fs.existsSync(file)) errors.push(`${from} -> ${r.to}, which is not in public/`);
 }
 for (const [from, r] of rows) {
-  const file = from.endsWith("/") ? path.join(publicDir, from, "index.html") : path.join(publicDir, from);
-  if (fs.existsSync(file)) errors.push(`${from} is listed as old but still exists in public/`);
+  const file = fileFor(from);
+  if (fs.existsSync(file) && !isRedirectStub(file)) errors.push(`${from} is listed as old but still exists in public/`);
   if (r.code !== "301" && r.code !== "410") errors.push(`${from}: unknown status ${r.code}`);
 }
 if (errors.length) {
@@ -106,4 +112,46 @@ ${moved.map(([from, r]) => `\t\t${from.padEnd(width)}${r.to}`).join("\n")}
 }
 `;
 fs.writeFileSync(caddyPath, caddy);
-console.log(`redirect rules: ${moved.length} x 301, ${gone.length} x 410 -> seo-fix/rl_redirects.caddy`);
+
+// Static hosting (AnySites "Static" projects) can't send a 301, so every moved URL also gets a
+// page that refreshes instantly to its new home and names it as canonical. Google treats an
+// instant meta refresh as a permanent redirect. On a host that runs rl_redirects.caddy the real
+// 301 answers first and these pages are never served. 410 URLs get no page (they stay 404).
+const escapeHtml = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const titleOf = (p) => (fs.readFileSync(fileFor(p), "utf8").match(/<title>([^<]*)<\/title>/) || [, ""])[1].trim();
+const stubFor = (to) => {
+  const url = BASE + to;
+  const title = titleOf(to) || "Page moved";
+  return `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    ${STUB_MARK} written by work/generate-redirect-rules.js from seo-fix/redirect-map.tsv, do not edit -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>${title}</title>
+    <link rel="canonical" href="${escapeHtml(url)}" />
+    <meta http-equiv="refresh" content="0; url=${escapeHtml(to)}" />
+  </head>
+  <body>
+    <p>This page has moved to <a href="${escapeHtml(to)}">${title}</a>.</p>
+  </body>
+</html>
+`;
+};
+const wanted = new Set(moved.map(([from]) => fileFor(from)));
+let stale = 0;
+(function sweep(dir) {
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const p = path.join(dir, e.name);
+    if (e.isDirectory()) { sweep(p); if (fs.readdirSync(p).length === 0) fs.rmdirSync(p); }
+    else if (e.name.endsWith(".html") && !wanted.has(p) && isRedirectStub(p)) { fs.unlinkSync(p); stale++; }
+  }
+})(publicDir);
+for (const [from, r] of moved) {
+  const file = fileFor(from);
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, stubFor(r.to));
+}
+
+console.log(`redirect rules: ${moved.length} x 301, ${gone.length} x 410 -> seo-fix/rl_redirects.caddy; ` +
+  `${moved.length} redirect pages in public/${stale ? `, ${stale} stale removed` : ""}`);
