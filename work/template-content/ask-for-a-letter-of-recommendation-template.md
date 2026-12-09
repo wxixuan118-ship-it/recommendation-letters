@@ -4,6 +4,7 @@ description: An ask for a letter of recommendation template set with eight ready
 h1: Ask for a Letter of Recommendation Template
 eyebrow: Request
 updated: 2026-12-08
+published: 2026-09-27
 summary: What this page includes=Eight request templates for different writers | Formats=Email, written note and short text message | Best for=Students, job seekers and professionals | Pair with=A brag sheet or résumé sent after a yes
 card: Pick the template that matches your writer | Name the opportunity and the deadline | Remind the writer of shared work | Offer materials and an easy way to say no
 ---

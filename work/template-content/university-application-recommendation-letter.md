@@ -4,6 +4,7 @@ description: A university application recommendation letter guide for UCAS refer
 h1: University Application Recommendation Letter
 eyebrow: By recommender
 updated: 2026-12-08
+published: 2026-08-15
 summary: Best for=International, transfer and non-US university applicants | UK format=UCAS reference in three sections | Transfer applicants=Usually a college professor or advisor | International students=Letter in English, on letterhead, signed
 card: Match the letter to each country's admissions system | UCAS references follow three set sections | Transfer letters come from college faculty | International letters need clear context and translation
 ---

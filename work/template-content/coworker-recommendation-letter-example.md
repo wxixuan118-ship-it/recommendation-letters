@@ -4,6 +4,7 @@ description: A coworker recommendation letter example from a peer's point of vie
 h1: Coworker Recommendation Letter Example
 eyebrow: By recommender
 updated: 2026-12-08
+published: 2026-08-15
 summary: Best for=Colleagues vouching for a peer at the same level | Typical length=250–450 words | Strongest evidence=Shared projects and day-to-day collaboration | Pair it with=A manager reference when possible
 card: Explain how you worked together and for how long | Describe collaboration you saw up close | Mention how the person treats peers under pressure | Stay within what a peer can honestly observe
 ---

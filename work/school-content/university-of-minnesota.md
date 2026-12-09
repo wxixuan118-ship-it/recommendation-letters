@@ -3,6 +3,7 @@ name: University of Minnesota Twin Cities
 short: University of Minnesota
 state: Minnesota
 updated: 2026-12-08
+published: 2026-08-15
 title: University of Minnesota Letters of Recommendation (2026–27)
 description: University of Minnesota letters of recommendation aren't required. When a voluntary letter helps, test-optional context and program exceptions.
 h1: University of Minnesota Letters of Recommendation: Not Required, Sometimes Useful

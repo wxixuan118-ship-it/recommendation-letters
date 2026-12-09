@@ -4,6 +4,7 @@ description: A law school recommendation letter template for professors and empl
 h1: Law School Recommendation Letter Template
 eyebrow: By application
 updated: 2026-12-08
+published: 2026-08-15
 summary: Best for=JD and LLM applicants | Submission=Through LSAC's Credential Assembly Service | Strongest writer=A professor who graded the applicant's writing | Typical length=One to two pages
 card: Most JD letters go through LSAC, not email | Professors who graded writing make strong writers | Describe analysis, argument and writing quality | Employers can speak to professionalism and judgment
 ---

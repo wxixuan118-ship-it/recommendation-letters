@@ -4,6 +4,7 @@ description: A graduate school recommendation letter sample for a master's appli
 h1: Graduate School Recommendation Letter Sample
 eyebrow: By use case
 updated: 2026-12-08
+published: 2026-08-15
 summary: Best for=Master's, PhD and professional degree applicants | Typical requirement=Three letters, at least two academic | Strongest evidence=Research, writing and independent work | Typical length=One to two pages
 card: Explain the academic relationship and its depth | Describe research or advanced work in detail | Address readiness for independent study | Use a comparison committees can calibrate
 ---

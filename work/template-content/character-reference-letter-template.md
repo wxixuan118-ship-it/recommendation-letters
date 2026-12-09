@@ -4,6 +4,7 @@ description: A character reference letter template for court, housing, adoption 
 h1: Character Reference Letter Template
 eyebrow: By use case
 updated: 2026-12-08
+published: 2026-08-15
 summary: Best for=Court sentencing, housing, adoption, immigration, volunteer and community applications | Typical writers=Employers, mentors, clergy, neighbors, longtime friends | Typical length=300–600 words | Core rule=Honest, firsthand and relevant to the decision
 card: Explain how and how long you have known the person | Describe character through specific behavior | For court letters, acknowledge the situation honestly | Never mislead the reader or overstate facts
 ---

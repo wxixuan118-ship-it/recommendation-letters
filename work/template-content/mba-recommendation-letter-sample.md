@@ -4,6 +4,7 @@ description: An MBA recommendation letter sample written in the question-and-ans
 h1: MBA Recommendation Letter Sample
 eyebrow: By application
 updated: 2026-12-08
+published: 2026-08-15
 summary: Best for=MBA, EMBA and specialized business master's applicants | Usual writer=Current or recent direct supervisor | Format=Answers to two or three set questions | Typical length=250–500 words per answer
 card: Most schools ask set questions, not an open letter | Compare the applicant with peers in the same role | Describe constructive feedback and the response | Show leadership with a specific team result
 ---

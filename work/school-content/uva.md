@@ -3,6 +3,7 @@ name: University of Virginia
 short: UVA
 state: Virginia
 updated: 2026-12-08
+published: 2026-08-15
 title: UVA Letters of Recommendation (2026–27): Counselor + One Teacher
 description: UVA letters of recommendation: one counselor and one core-subject teacher. What to do if your counselor can't write, why extra letters rarely help, and timing.
 h1: UVA Letters of Recommendation: Two Letters That Do the Work

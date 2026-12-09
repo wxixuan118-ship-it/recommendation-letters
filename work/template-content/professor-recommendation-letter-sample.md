@@ -4,6 +4,7 @@ description: A professor recommendation letter sample with a research-focused le
 h1: Professor Recommendation Letter Sample
 eyebrow: By recommender
 updated: 2026-12-08
+published: 2026-08-15
 summary: Best for=College students and graduates applying to graduate school, fellowships or jobs | Typical length=500–900 words for graduate programs | Strongest evidence=Research, seminar work, office hours | Key element=Comparison with other students you have taught
 card: Explain how you know the student and in which courses | Describe academic work beyond the grade | Rank the student against a defined peer group | Address readiness for advanced, independent work
 ---

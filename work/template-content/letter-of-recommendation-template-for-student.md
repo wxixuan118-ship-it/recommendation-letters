@@ -4,6 +4,7 @@ description: A letter of recommendation template for student applicants, with sa
 h1: Letter of Recommendation Template for Student
 eyebrow: By use case
 updated: 2026-12-08
+published: 2026-08-15
 summary: Best for=Students applying to honor societies, programs, study abroad or jobs | Typical writers=Teachers, advisors, coaches, club sponsors | Typical length=250–450 words | Main focus=Readiness for the specific opportunity
 card: Name the opportunity and how you know the student | Pick evidence that matches what the program values | Keep it short for most student programs | Sign with a title and school contact details
 ---

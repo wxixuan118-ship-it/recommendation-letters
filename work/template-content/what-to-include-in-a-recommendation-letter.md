@@ -4,6 +4,7 @@ description: What to include in a recommendation letter: the 10 essential elemen
 h1: What to Include in a Recommendation Letter
 eyebrow: Writing guides
 updated: 2026-12-08
+published: 2026-08-15
 summary: Essential elements=10, from relationship to contact details | Most often missing=Specific examples and a comparison | Leave out=Protected and private information | Use it for=Checking a draft before you send it
 card: Ten elements every recommendation needs | Evidence and comparison are most often missing | Some information should never be included | Check the reader's instructions for extra items
 ---

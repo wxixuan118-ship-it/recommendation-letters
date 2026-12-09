@@ -5,7 +5,8 @@ Each school has its own file in work/school-content/<slug>.md, written from scra
 pages do not share template prose. Format:
 
     ---
-    key: value            (name, short, state, title, description, h1, eyebrow, updated)
+    key: value            (name, short, state, title, description, h1, eyebrow, updated, published)
+                          published = first publish date; set once, never bump
     summary: Label=Value | Label=Value | ...
     card: line | line | line          (text for the summary graphic)
     related: path=anchor | path=anchor
@@ -277,6 +278,7 @@ def build(slug):
             "headline": meta["h1"],
             "description": meta["description"],
             "mainEntityOfPage": url,
+            "datePublished": meta["published"],
             "dateModified": meta["updated"],
             "image": url + "summary.svg",
             "author": {"@type": "Organization", "name": "Recommendation Templates"},

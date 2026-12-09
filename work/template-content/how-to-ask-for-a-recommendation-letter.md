@@ -4,6 +4,7 @@ description: How to ask for a recommendation letter in person or via email: subj
 h1: How to Ask for a Recommendation Letter
 eyebrow: Writing guides
 updated: 2026-12-09
+published: 2026-08-15
 summary: Best time to ask=4–6 weeks before the first deadline | Best way=In person or by video, followed by an email | Always send=Deadlines, résumé and the opportunity | After it is sent=Thank-you note and the outcome
 card: Choose someone who knows your work well | Ask early, in person if you can | Send a tidy packet the same day | Follow up politely and thank them afterward
 ---

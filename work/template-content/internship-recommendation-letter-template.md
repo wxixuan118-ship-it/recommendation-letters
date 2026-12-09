@@ -4,6 +4,7 @@ description: An internship recommendation letter template for students seeking i
 h1: Internship Recommendation Letter Template
 eyebrow: By recommender
 updated: 2026-12-08
+published: 2026-08-15
 summary: Best for=Students applying for internships and interns seeking their next role | Typical length=300–500 words | Strongest evidence=Coursework, projects or tasks tied to the internship | Common writers=Professors, advisors, internship supervisors
 card: Name the internship and why the student fits it | Use a class project or task as proof of skill | Show reliability: deadlines, follow-through, questions | End with readiness for a professional setting
 ---

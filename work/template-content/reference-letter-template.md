@@ -4,6 +4,7 @@ description: A reference letter template in three forms, for employment, tenancy
 h1: Reference Letter Template
 eyebrow: Core templates
 updated: 2026-12-08
+published: 2026-08-15
 summary: Best for=Employment, tenancy, academic and general references | Common format=Open letter addressed "To Whom It May Concern" | Typical length=200–450 words | Main purpose=Confirming facts and vouching for reliability
 card: Reference letters confirm facts first | Open letters can be reused for many readers | Landlord references focus on rent and care of property | Date and sign every reference you give
 ---

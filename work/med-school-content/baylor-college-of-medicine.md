@@ -3,6 +3,7 @@ name: Baylor College of Medicine
 short: Baylor College of Medicine
 city: Houston, Texas
 updated: 2026-12-08
+published: 2026-08-15
 title: Baylor College of Medicine Letters of Recommendation (2026–27)
 description: Baylor College of Medicine letters of recommendation go through TMDSAS: one committee packet or three individual letters, up to four, plus format rules.
 h1: Baylor College of Medicine Letters of Recommendation Through TMDSAS

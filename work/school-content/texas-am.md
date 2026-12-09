@@ -3,6 +3,7 @@ name: Texas A&M University
 short: Texas A&M
 state: Texas
 updated: 2026-12-08
+published: 2026-08-15
 title: Texas A&M Letters of Recommendation (2026–27): Optional, Up to Two
 description: Texas A&M letters of recommendation are optional: submit up to two through the AIS portal. When letters help, who to ask, and Galveston rules.
 h1: Texas A&M Letters of Recommendation: Optional Pieces of an Aggie Application

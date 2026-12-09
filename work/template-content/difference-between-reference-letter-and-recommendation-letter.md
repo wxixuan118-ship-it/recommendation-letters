@@ -4,6 +4,7 @@ description: Reference letter vs recommendation letter: how purpose, audience, t
 h1: Reference Letter vs Recommendation Letter
 eyebrow: Common questions
 updated: 2026-12-08
+published: 2026-08-15
 summary: Reference letter=General, often open, confirms facts and character | Recommendation letter=Targeted, argues for a specific opportunity | Overlap=Many people use the terms interchangeably | When unsure=Ask what the reader expects
 card: A reference confirms; a recommendation advocates | References are often open and reusable | Recommendations are written for one opportunity | Regional usage blurs the two terms
 ---

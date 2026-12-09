@@ -4,6 +4,7 @@ description: A landlord recommendation letter template for a former tenant, with
 h1: Landlord Recommendation Letter Template
 eyebrow: Rental
 updated: 2026-12-08
+published: 2026-09-27
 summary: Written by=A current or former landlord or property manager | Read by=A new landlord, property manager or housing program | Core facts=Dates, rent, payment history, condition, deposit | Typical length=150–350 words
 card: Confirm the tenancy dates and monthly rent | Describe payment history honestly | Note how the tenant cared for the property | Say whether you would rent to them again
 ---

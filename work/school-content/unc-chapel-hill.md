@@ -3,6 +3,7 @@ name: University of North Carolina at Chapel Hill
 short: UNC Chapel Hill
 state: North Carolina
 updated: 2026-12-08
+published: 2026-08-15
 title: UNC Chapel Hill Letters of Recommendation Guide (2026–27)
 description: UNC Chapel Hill letters of recommendation: one required letter from a teacher or counselor, plus an optional supplemental letter. Who to choose.
 h1: UNC Chapel Hill Letters of Recommendation: The Required Letter and the Optional One

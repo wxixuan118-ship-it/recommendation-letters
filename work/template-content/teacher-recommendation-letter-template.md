@@ -4,6 +4,7 @@ description: A teacher recommendation letter template with two complete samples,
 h1: Teacher Recommendation Letter Template
 eyebrow: By recommender
 updated: 2026-12-08
+published: 2026-08-15
 summary: Best for=High school teachers writing for college, scholarship or program applicants | Typical length=400–650 words, one page | Core evidence=Classroom moments only you witnessed | Usually submitted=Common App, school portal or email
 card: Open with the class, the year and your vantage point | Build the middle around two classroom moments | Compare the student honestly with peers you have taught | Close with a clear level of endorsement
 ---

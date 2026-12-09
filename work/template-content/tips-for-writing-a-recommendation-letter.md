@@ -4,6 +4,7 @@ description: Practical tips for writing a recommendation letter, each with a bef
 h1: Tips for Writing a Recommendation Letter
 eyebrow: Writing guides
 updated: 2026-12-08
+published: 2026-08-15
 summary: Number of tips=15, grouped by stage | Format=Each tip with a before-and-after rewrite | Best for=Writers improving a draft or starting one | Time needed=30–60 minutes for most letters
 card: Plan with notes before you draft | Replace adjectives with moments | Calibrate praise with honest comparisons | Edit for length, clarity and accuracy
 ---

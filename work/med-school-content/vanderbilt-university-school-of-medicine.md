@@ -3,6 +3,7 @@ name: Vanderbilt University School of Medicine
 short: Vanderbilt School of Medicine
 city: Nashville, Tennessee
 updated: 2026-12-08
+published: 2026-08-15
 title: Vanderbilt Medical School Letters of Recommendation (2026–27)
 description: Vanderbilt School of Medicine letters of recommendation: three to five letters or a committee letter with letters attached, and why skipping it matters.
 h1: Vanderbilt School of Medicine Letters of Recommendation: Three to Five, Quality First

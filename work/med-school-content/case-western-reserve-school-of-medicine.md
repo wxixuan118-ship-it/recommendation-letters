@@ -3,6 +3,7 @@ name: Case Western Reserve University School of Medicine
 short: Case Western medical school
 city: Cleveland, Ohio
 updated: 2026-12-08
+published: 2026-08-15
 title: Case Western Med School Letters of Recommendation (2026–27)
 description: Case Western medical school letters of recommendation: three to five, at least two from science faculty or a research PI, or a committee packet.
 h1: Case Western Medical School Letters of Recommendation: Three to Five, Two in Science

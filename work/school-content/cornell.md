@@ -3,6 +3,7 @@ name: Cornell University
 short: Cornell
 state: New York
 updated: 2026-12-08
+published: 2026-08-15
 title: Cornell Letters of Recommendation (2026–27): Rules by College
 description: Cornell letters of recommendation: a counselor plus two teacher evaluations, at least one from math, science or CS. How each Cornell college differs.
 h1: Cornell Letters of Recommendation: Counselor, Teachers and College Rules

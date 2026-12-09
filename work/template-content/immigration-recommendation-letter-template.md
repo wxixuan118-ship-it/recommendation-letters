@@ -4,6 +4,7 @@ description: An immigration recommendation letter template for personal support 
 h1: Immigration Recommendation Letter Template
 eyebrow: Immigration
 updated: 2026-12-08
+published: 2026-09-27
 summary: Used for=Personal support letters in immigration cases | Common types=Good moral character, bona fide marriage, community ties, hardship | Typical writers=Friends, employers, neighbors, clergy, community leaders | Key rule=Truthful, specific, signed, with contact details
 card: Personal letters support facts in the case | Describe what you have seen with dates and places | Include your full name, status and contact details | Ask the attorney whether a sworn declaration is needed
 ---

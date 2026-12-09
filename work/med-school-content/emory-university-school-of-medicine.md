@@ -3,6 +3,7 @@ name: Emory University School of Medicine
 short: Emory School of Medicine
 city: Atlanta, Georgia
 updated: 2026-12-08
+published: 2026-08-15
 title: Emory School of Medicine Letters of Recommendation (2026–27)
 description: Emory School of Medicine letters of recommendation: a committee packet, a letter-service packet or three letters by December 1, and the committee question.
 h1: Emory School of Medicine Letters of Recommendation: Three Options and a December 1 Deadline

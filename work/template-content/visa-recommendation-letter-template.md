@@ -4,6 +4,7 @@ description: A visa recommendation letter template for expert support letters, e
 h1: Visa Recommendation Letter Template
 eyebrow: By application
 updated: 2026-12-08
+published: 2026-08-15
 summary: Common uses=Expert support letters, employer letters, visitor invitations | Who usually writes=Independent experts, employers, hosts | Key principle=Facts and credentials over praise | Important=Work with an immigration attorney on petitions
 card: Know which visa and which criteria the letter supports | Establish the writer's own credentials first | Describe specific contributions with evidence | Keep facts consistent with the rest of the petition
 ---

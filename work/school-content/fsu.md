@@ -3,6 +3,7 @@ name: Florida State University
 short: FSU
 state: Florida
 updated: 2026-12-08
+published: 2026-08-15
 title: FSU Letters of Recommendation (2026–27): Policy and Appeals
 description: FSU letters of recommendation play no role in freshman admission decisions. The exception is an appeal. What FSU reviews and how appeals work.
 h1: FSU Letters of Recommendation: No Role in Decisions, Except on Appeal

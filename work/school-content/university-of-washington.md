@@ -3,6 +3,7 @@ name: University of Washington
 short: University of Washington
 state: Washington
 updated: 2026-12-08
+published: 2026-08-15
 title: University of Washington Letters of Recommendation (2026–27)
 description: University of Washington letters of recommendation are not accepted for admission, appeals or the waitlist. What UW reads instead.
 h1: University of Washington Letters of Recommendation: Not Accepted, Even on Appeal

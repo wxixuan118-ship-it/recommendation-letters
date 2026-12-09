@@ -4,6 +4,7 @@ description: How long should a recommendation letter be? Typical word counts for
 h1: How Long Should a Recommendation Letter Be?
 eyebrow: Writing guides
 updated: 2026-12-08
+published: 2026-08-15
 summary: Most letters=One page, about 300 to 500 words | Graduate and medical school=One to two pages | Job references=About 250 to 400 words | Portal limits=Always follow the stated maximum
 card: One page fits most recommendation letters | Academic letters can run to two pages | A word limit in the instructions always wins | Specific detail matters more than length
 ---

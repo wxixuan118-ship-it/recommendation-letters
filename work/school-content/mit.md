@@ -3,6 +3,7 @@ name: Massachusetts Institute of Technology
 short: MIT
 state: Massachusetts
 updated: 2026-12-08
+published: 2026-08-15
 title: MIT Letters of Recommendation (2026–27): Two Teacher Evaluations
 description: MIT letters of recommendation: two teacher evaluations, one STEM and one humanities, plus a counselor report and an optional supplemental letter.
 h1: MIT Letters of Recommendation: What the Two Evaluations Should Show

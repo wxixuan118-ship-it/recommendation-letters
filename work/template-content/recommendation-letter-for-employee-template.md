@@ -4,6 +4,7 @@ description: Recommendation letter for employee templates for four role levels, 
 h1: Recommendation Letter for Employee Template
 eyebrow: By use case
 updated: 2026-12-09
+published: 2026-08-15
 summary: Best for=Supervisors writing for a current or former employee | Versions=Hourly, professional, team lead, internal promotion | Typical length=250–500 words | Key choice=Evidence that matches the employee's level
 card: Match the template to the employee's role level | Frontline letters stress reliability and service | Professional letters stress expertise and results | Promotion letters show readiness for the next level
 ---

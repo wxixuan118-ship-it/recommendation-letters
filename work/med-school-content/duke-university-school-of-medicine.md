@@ -3,6 +3,7 @@ name: Duke University School of Medicine
 short: Duke School of Medicine
 city: Durham, North Carolina
 updated: 2026-12-08
+published: 2026-08-15
 title: Duke School of Medicine Letters of Recommendation (2026–27)
 description: Duke School of Medicine letters of recommendation: four letters minimum, eight maximum, or one committee letter. Letterhead rules and the November 15 deadline.
 h1: Duke School of Medicine Letters of Recommendation: Four Letters or a Committee Letter

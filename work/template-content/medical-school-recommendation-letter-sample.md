@@ -4,6 +4,7 @@ description: Medical school recommendation letter samples from a science profess
 h1: Medical School Recommendation Letter Sample
 eyebrow: Medical school letters
 updated: 2026-12-08
+published: 2026-08-15
 summary: Samples=Science professor, clinical supervisor, research mentor | Plus=A fill-in template for any writer | Typical length=One to two pages | Delivery=AMCAS, AACOMAS or TMDSAS letter services
 card: Describe what you saw the applicant do | Address competencies with evidence | Compare the applicant with peers you have known | Keep personal opinions about medicine out of it
 ---

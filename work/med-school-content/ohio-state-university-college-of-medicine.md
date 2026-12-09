@@ -3,6 +3,7 @@ name: The Ohio State University College of Medicine
 short: Ohio State College of Medicine
 city: Columbus, Ohio
 updated: 2026-12-08
+published: 2026-08-15
 title: Ohio State Med School Letters of Recommendation (2026–27)
 description: Ohio State College of Medicine letters of recommendation: two minimum, no maximum, one from a BCPM professor who graded you. Which extra letters actually help.
 h1: Ohio State College of Medicine Letters of Recommendation: Two Required, No Upper Limit

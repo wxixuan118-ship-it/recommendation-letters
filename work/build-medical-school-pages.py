@@ -3,7 +3,7 @@
 from hand-written files in work/med-school-content/<slug>.md.
 
 Same Markdown format as work/school-content (see build-school-pages.py), with these front-matter keys:
-    name, short, city, updated, title, description, h1, eyebrow,
+    name, short, city, updated, published (first publish date; never bump), title, description, h1, eyebrow,
     summary (Label=Value | ...), card (line | line), related (path=anchor | ...),
     service (AMCAS / TMDSAS), letters (individual-letter rule), committee (committee-letter policy),
     deadline (letter deadline or "See school"), verdict (one line for the hub)
@@ -68,7 +68,8 @@ def build(slug):
             {"@type": "ListItem", "position": 2, "name": "Medical Schools", "item": f"{BASE}/medical-schools/"},
             {"@type": "ListItem", "position": 3, "name": meta["name"], "item": url}]},
         {"@context": "https://schema.org", "@type": "Article", "headline": meta["h1"],
-         "description": meta["description"], "mainEntityOfPage": url, "dateModified": meta["updated"],
+         "description": meta["description"], "mainEntityOfPage": url,
+         "datePublished": meta["published"], "dateModified": meta["updated"],
          "image": url + "summary.svg", "author": {"@type": "Organization", "name": "Recommendation Templates"}},
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": " ".join(plain(a) for a in aa)}}

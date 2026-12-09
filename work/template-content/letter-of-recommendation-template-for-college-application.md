@@ -4,6 +4,7 @@ description: A letter of recommendation template for college applications: couns
 h1: Letter of Recommendation Template for College Application
 eyebrow: By use case
 updated: 2026-12-08
+published: 2026-08-15
 summary: Letters most colleges ask for=One counselor plus one or two teachers | Optional extra=One supplemental letter from a coach, employer or mentor | Typical length=400–700 words | Usual timing=Requested by the end of junior year
 card: Counselor letters explain the student in the school context | Teacher letters describe learning in one classroom | Supplemental letters add a new side of the student | Each letter should tell readers something new
 ---
