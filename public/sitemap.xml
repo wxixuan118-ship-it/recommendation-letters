@@ -361,6 +361,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recommendation-letters.com/schools/brown-letters-of-recommendation/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recommendation-letters.com/schools/caltech-letters-of-recommendation/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recommendation-letters.com/schools/carnegie-mellon-letters-of-recommendation/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
@@ -373,7 +385,19 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recommendation-letters.com/schools/columbia-letters-of-recommendation/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recommendation-letters.com/schools/cornell-letters-of-recommendation/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recommendation-letters.com/schools/dartmouth-letters-of-recommendation/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -403,6 +427,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recommendation-letters.com/schools/harvard-letters-of-recommendation/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recommendation-letters.com/schools/johns-hopkins-letters-of-recommendation/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recommendation-letters.com/schools/mit-letters-of-recommendation/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
@@ -410,6 +446,18 @@
   </url>
   <url>
     <loc>https://recommendation-letters.com/schools/northeastern-letters-of-recommendation/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recommendation-letters.com/schools/northwestern-letters-of-recommendation/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recommendation-letters.com/schools/notre-dame-letters-of-recommendation/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -427,14 +475,32 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recommendation-letters.com/schools/penn-letters-of-recommendation/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recommendation-letters.com/schools/penn-state-letters-of-recommendation/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://recommendation-letters.com/schools/princeton-letters-of-recommendation/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://recommendation-letters.com/schools/purdue-letters-of-recommendation/</loc>
     <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recommendation-letters.com/schools/rice-letters-of-recommendation/</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -465,6 +531,12 @@
   <url>
     <loc>https://recommendation-letters.com/schools/ucf-letters-of-recommendation/</loc>
     <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://recommendation-letters.com/schools/uchicago-letters-of-recommendation/</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
