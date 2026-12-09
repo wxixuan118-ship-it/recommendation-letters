@@ -9,7 +9,7 @@ h1: UNC Chapel Hill Letters of Recommendation: The Required Letter and the Optio
 eyebrow: Chapel Hill, North Carolina · Common App
 summary: Required letters=One | Typical writer=Teacher or counselor | Supplemental letter=Optional | Applies to=First-year and transfer applicants | Platform=Common App
 card: UNC requires one letter of recommendation | A teacher or counselor usually writes it | An optional supplemental letter is available | Admitted students may later be able to view letters
-related: ../duke-letters-of-recommendation/=Duke's recommendation requirements | ../uva-letters-of-recommendation/=UVA's counselor and teacher letters | ../../letter-of-recommendation-template-for-scholarship/=Scholarship recommendation template | ../../blog/how-to-ask-for-a-letter-of-recommendation-via-email/=How to ask for a letter of recommendation via email
+related: ../duke-letters-of-recommendation/=Duke's recommendation requirements | ../uva-letters-of-recommendation/=UVA's counselor and teacher letters | ../../letter-of-recommendation-template-for-scholarship/=Scholarship recommendation template | ../../how-to-ask-for-a-recommendation-letter/=How to ask for a recommendation letter
 group: required
 verdict: One letter; a supplemental letter is optional
 ---

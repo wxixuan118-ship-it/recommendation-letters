@@ -1,9 +1,9 @@
 ---
 title: How to Write a Letter of Recommendation in 7 Steps
-description: How to write a letter of recommendation in seven steps, with one worked example built paragraph by paragraph, the finished letter and a checklist.
+description: How to write a letter of recommendation in seven steps, with a worked example, the finished letter, a two-week timeline and how to submit through portals.
 h1: How to Write a Letter of Recommendation
 eyebrow: Writing guides
-updated: 2026-12-08
+updated: 2026-12-09
 summary: Steps=Seven, from deciding to sending | Worked example=A lab supervisor writing for a graduate applicant | Time needed=About an hour with good notes | Result=A one-page letter built on evidence
 card: Decide honestly whether you can help | Collect material before you draft | Build the letter around one or two stories | Finish with a clear level of support
 ---
@@ -134,6 +134,48 @@ Some phrases sound positive but read as hesitant to experienced readers:
 
 If you have a genuine reservation that the reader should know, it is better to discuss it with the candidate or decline than to hint at it.
 
+## Submitting the letter and keeping it confidential
+
+Most letters now go through a system rather than the post:
+- **Application portals** (Common App, LSAC, AMCAS, university and employer systems) usually email you a unique link. Watch your spam folder.
+- **Email submissions** should go to the address specified, with a clear subject line such as "Recommendation for [Name], [Program]."
+- **Mailed letters** may need to be sealed and signed across the flap.
+- **Online forms** may ask for ratings and short answers in addition to, or instead of, a letter.
+
+Submit a few days before the deadline when possible; portals can be slow. For many academic applications, applicants can waive their right to see letters. In the United States this right comes from FERPA, the federal law that gives students access to their education records unless they waive it for recommendations. Most applicants waive, readers view waived letters as more candid, and if the applicant has waived access you should not share the letter with them. For job references and personal letters, sharing is up to you; pick a consistent policy.
+
+## A realistic timeline
+
+- **Day 1:** Request received. Decide within a few days.
+- **Day 3:** Agree and ask for materials.
+- **Day 7:** Materials received. Review and make notes.
+- **Day 10:** Write the first draft.
+- **Day 12:** Revise and finalize.
+- **Day 14:** Submit, confirm with the person and file a copy.
+
+Two weeks is comfortable for most letters. Complex letters, such as for doctoral programs or immigration petitions, may need more time.
+
+## Writing many letters in one season
+
+Teachers, professors and managers may write dozens of letters a year. To keep quality high:
+- Set a request deadline and a cap on the number of letters you will write.
+- Use a standard questionnaire to collect information from every requester.
+- Block time on your calendar for letter writing.
+- Write the evidence for each person fresh, even if you reuse a format.
+- Keep a copy of each letter and a simple spreadsheet of names, opportunities, deadlines and submission dates. People often come back for the next application, and a saved letter makes the next one much faster.
+
+## Handling special requests
+
+**You are asked for a letter in a language you do not write well.** Write in the language you know best and ask whether a translation is acceptable. Most institutions prefer an accurate letter with a certified translation over a weak letter in their language.
+
+**You are asked to rate the person on a scale.** Rate honestly and keep ratings consistent with your letter. Inflated ratings without supporting evidence reduce your credibility.
+
+**The deadline has passed.** Contact the program or employer. Some accept late letters, especially if the applicant's file is otherwise complete. Tell the person promptly either way.
+
+## Ethical and legal considerations
+
+A recommendation letter is a statement of your professional judgment, and readers rely on it. Write only what you believe to be true, based on your own knowledge. Avoid comments on protected characteristics such as age, health, religion or family status. Do not disclose private information without permission. If your institution or employer has a reference policy, follow it, and ask HR or your department if you are unsure.
+
 ## FAQ: Writing a recommendation letter
 
 ### How do you start a letter of recommendation?
@@ -150,3 +192,9 @@ Decline politely and early, so the candidate can find another writer. A lukewarm
 
 ### Can I reuse the same letter for several applications?
 Yes, if you update the addressee, program name and any details specific to each opportunity, and check that nothing from another application remains.
+
+### Can I let the person read my letter?
+For academic applications where they waived access, no. For other letters, it is your choice.
+
+### What if the portal link expired?
+Contact the program or employer directly, explain the situation and ask for a new link or an alternative submission method.

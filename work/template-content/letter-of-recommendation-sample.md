@@ -1,13 +1,13 @@
 ---
-title: Letter of Recommendation Sample: 5 Finished Letters to Adapt
-description: A letter of recommendation sample collection with five finished letters, for nursing school, a teaching job, a research assistant, an athlete and a volunteer.
+title: Letter of Recommendation Sample: 6 Examples, Weak vs Strong
+description: Letter of recommendation samples and examples: five finished letters for school, work and volunteering, plus one letter shown as a weak draft and a strong revision.
 h1: Letter of Recommendation Sample
 eyebrow: Core templates
-updated: 2026-12-08
-summary: What this page includes=Five complete, realistic letters | Situations=Nursing school, teaching job, research assistant, college athlete, volunteer leader | Best for=Writers who learn best from finished examples | Use them for=Structure and level of detail, not wording
-card: Each sample shows a different writer and purpose | Every letter names the relationship in the first lines | Each one centers on a specific moment | Use the samples for structure, then write your own
+updated: 2026-12-09
+summary: What this page includes=Five complete letters plus a weak-vs-strong example | Situations=Nursing school, teaching job, research assistant, college athlete, volunteer leader, program manager | Best for=Writers who learn best from finished examples | Use them for=Structure and level of detail, not wording
+card: Each sample shows a different writer and purpose | Every letter names the relationship in the first lines | Each one centers on a specific moment | The weak-vs-strong example shows what to fix in a draft
 ---
-A letter of recommendation sample is often the fastest way to understand what a finished letter should look like. This page collects five complete letters, each written by a different kind of recommender for a different purpose. All names and organizations are fictional. Read the one closest to your situation, notice how it is built, and then write your own letter with your own details. A short note after each sample points out what makes it work.
+A letter of recommendation sample is often the fastest way to understand what a finished letter should look like. This page collects five complete letters, each written by a different kind of recommender for a different purpose, followed by a sixth recommendation letter example shown twice: as a typical weak draft and as a strong revision of the same letter. All names and organizations are fictional. Read the one closest to your situation, notice how it is built, and then write your own letter with your own details. A short note after each sample points out what makes it work.
 
 ## How to use these samples
 
@@ -125,6 +125,67 @@ Board Chair, Northside Community Garden
 
 **Why it works:** Concrete results and a single closing image show leadership and humility together.
 
+## Sample 6: the same letter, weak and strong
+
+Jasmine Carter worked for three years as a program coordinator at a youth nonprofit, the Riverside Youth Alliance, and is applying for a program manager role at Bright Futures Foundation. Her former director, Mark Sullivan, thinks highly of her. His first draft, however, reads like many letters readers see every day.
+
+:::letter Weak example: first draft
+Dear Hiring Manager,
+
+I am writing to recommend Jasmine Carter for the position at your organization. Jasmine is an excellent employee and a wonderful person. She is hardworking, dedicated, organized and passionate about helping young people.
+
+During her time with us, Jasmine was responsible for many programs and did a great job with all of them. She works well with others and is always willing to help. She has strong communication skills and is very reliable.
+
+Jasmine would be a great asset to any organization. I highly recommend her without reservation. Please feel free to contact me if you have any questions.
+
+Sincerely,
+Mark Sullivan
+:::
+
+The draft is positive, polite and grammatically correct. It is also almost useless to a hiring manager:
+- **No relationship context.** The reader does not know Mark's role, Jasmine's title, how long they worked together or what the organization does.
+- **No position named.** "The position at your organization" suggests a generic letter sent everywhere.
+- **Only adjectives.** Hardworking, dedicated, organized, passionate, reliable: every letter says these things. None is shown.
+- **No scale, results or comparison.** "Many programs" and "a great job" give the reader nothing to measure, and nothing says how Jasmine compares with others.
+- **Interchangeable.** Replace "Jasmine" with any other name and the letter still works. That is the clearest sign a letter is weak.
+
+:::letter Strong example: revised letter
+Dear Ms. Alvarez,
+
+I am delighted to recommend Jasmine Carter for the Program Manager position at Bright Futures Foundation. As Executive Director of the Riverside Youth Alliance, I supervised Jasmine for three years while she served as our Program Coordinator, responsible for after-school tutoring and summer enrichment for about 250 middle school students each year.
+
+The clearest example of Jasmine's work is how she rebuilt our tutoring program. When she arrived, attendance dropped by half after the first month of each semester. Jasmine called thirty families to ask why, learned that many students lacked a safe way to get home after 5 p.m., and arranged a partnership with the city transit authority for free evening bus passes. Average attendance rose from 55 percent to 82 percent within a year, and the partnership is still in place.
+
+Jasmine also manages people well. She recruited and trained forty volunteer tutors a year, created a simple onboarding guide, and held monthly check-ins with every volunteer. Our volunteer return rate rose from about one in three to more than half during her time with us.
+
+She is calm in a crisis. When a summer program site flooded two days before opening, she found a replacement space at a local church, rearranged schedules for 120 students and informed every family by text and phone within a day.
+
+I have supervised about twenty program staff in fifteen years. Jasmine is one of the two strongest, and the one I would most like to hire again. She is ready to manage a larger program, and I recommend her with complete confidence. I can be reached at (555) 016-4418.
+
+Sincerely,
+Mark Sullivan
+Executive Director, Riverside Youth Alliance
+:::
+
+**What changed.** The opening now names the reader, the position, Mark's title, the length of the relationship and the scale of Jasmine's work. "Dedicated" became a story with a problem, an investigation, a solution and a measured result. "Works well with others" became recruiting and retaining volunteers, with numbers. "Reliable" became a short crisis story. A ranking against a defined group, twenty staff in fifteen years, makes the enthusiasm believable. The revision is about twice as long, but every sentence carries information.
+
+Many organizations ask references to answer a few questions online instead. Here is the strong letter cut to about 100 words for a reference portal:
+
+:::letter Short example: portal version
+I supervised Jasmine Carter for three years as Program Coordinator at the Riverside Youth Alliance. She raised tutoring attendance from 55 to 82 percent by identifying a transportation barrier and arranging free evening bus passes with the city. She trained forty volunteers a year and increased volunteer retention significantly. When a summer site flooded two days before opening, she relocated 120 students within a day. She is one of the two strongest program staff I have supervised in fifteen years, and I would rehire her without hesitation.
+:::
+
+## Common weak phrases and stronger replacements
+
+The same weaknesses appear in many first drafts. Here are frequent examples and how to fix them:
+- **"She is a hard worker."** Replace with the work itself: "She rebuilt our volunteer schedule over two weekends so that every site had coverage."
+- **"He has excellent communication skills."** Show it: "He explained our new billing policy to 200 families in two languages, by phone and in person, with almost no complaints."
+- **"She is a team player."** Describe the team moment: "When a colleague went on leave, she took over his three clients without being asked and briefed him fully when he returned."
+- **"He would be an asset to any organization."** Make it specific to the reader: "He is ready to manage a program the size of yours."
+- **"I recommend her without reservation."** Keep it, but earn it first. The phrase means more after concrete evidence.
+
+A useful test is to ask whether a sentence could appear in a letter about anyone else. If it could, it needs a detail that belongs only to this person.
+
 ## Turning a sample into your own letter
 
 Pick the sample closest to your situation and make a short list: who you are, how you know the person, two moments you witnessed, and what the reader needs to know. Then write each paragraph in your own words. If you find yourself copying a sentence from a sample, stop and replace it with a detail only you could know.
@@ -146,3 +207,9 @@ Professional but warm. Avoid slang and inside jokes, but write naturally.
 
 ### What should I do if none of the samples match my situation?
 Use the four-part pattern above: relationship, specific moments, connection to the opportunity and a clear endorsement.
+
+### What makes a recommendation letter example strong?
+Specific scenes, measurable results, clear relationship context and an honest comparison with others the writer has known.
+
+### Is it bad if my letter is short?
+Not if every sentence is specific. A short, concrete letter beats a long, vague one.

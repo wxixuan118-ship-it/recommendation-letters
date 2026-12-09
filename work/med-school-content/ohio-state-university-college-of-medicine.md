@@ -9,7 +9,7 @@ h1: Ohio State College of Medicine Letters of Recommendation: Two Required, No U
 eyebrow: Columbus, Ohio · AMCAS
 summary: Minimum=Two letters | Maximum=None set | Required writer=A BCPM professor who graded you | Committee letter=Can satisfy the requirement | Strongly recommended=Letters from outside the classroom
 card: At least two letters, no maximum | One from a biology, chemistry, physics or math professor | A committee composite can satisfy the rule | Add supervisors from clinical, research or service work
-related: ../../case-western-reserve-school-of-medicine/letters-of-recommendation/=Case Western medical school letters | ../../university-of-michigan-medical-school/letters-of-recommendation/=Michigan Medical School letters | ../../../medical-school-recommendation-letter-sample/=Medical school recommendation letter sample | ../../../recommendation-letter-from-employer-sample/=Recommendation letter from an employer
+related: ../../case-western-reserve-school-of-medicine/letters-of-recommendation/=Case Western medical school letters | ../../university-of-michigan-medical-school/letters-of-recommendation/=Michigan Medical School letters | ../../../medical-school-recommendation-letter-sample/=Medical school recommendation letter sample | ../../../recommendation-letter-for-employee-template/=Recommendation letter for an employee
 service: AMCAS
 letters: 2+ (1 BCPM)
 committee: Accepted

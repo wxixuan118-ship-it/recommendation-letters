@@ -9,7 +9,7 @@ h1: Georgia Tech Letters of Recommendation: Optional but Welcome
 eyebrow: Atlanta, Georgia · Common App
 summary: Required=No | Counselor letter=One accepted | Teacher letters=Up to two accepted | Best teacher subjects=English, math, science, social science or language | No counselor letter?=Not held against you
 card: Letters are accepted, not required | One counselor recommendation is accepted | Up to two teacher recommendations are accepted | A missing counselor letter will not hurt your review
-related: ../mit-letters-of-recommendation/=MIT's two teacher evaluations | ../carnegie-mellon-letters-of-recommendation/=Carnegie Mellon's requirements | ../../letter-of-recommendation-template-for-student/=Student recommendation letter template | ../../blog/how-to-ask-for-a-letter-of-recommendation-via-email/=Asking for a recommendation by email
+related: ../mit-letters-of-recommendation/=MIT's two teacher evaluations | ../carnegie-mellon-letters-of-recommendation/=Carnegie Mellon's requirements | ../../letter-of-recommendation-template-for-student/=Student recommendation letter template | ../../how-to-ask-for-a-recommendation-letter/=How to ask for a recommendation letter
 group: optional
 verdict: Accepted, not required: one counselor and up to two teachers
 ---

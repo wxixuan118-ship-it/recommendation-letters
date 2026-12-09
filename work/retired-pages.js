@@ -1,7 +1,7 @@
 // Pages merged into a stronger page so one keyword has one main URL.
-// Each retired path is deleted from public/ (the server answers 410 Gone, see seo-fix/),
-// is skipped by the generators and the sitemap, and internal links point at the
-// page that replaced it.
+// Each retired path is deleted from public/ (the server 301-redirects it to the page
+// below, see seo-fix/), is skipped by the generators and the sitemap, and internal
+// links point at the page that replaced it.
 const retiredPages = {
   // Same "letter of recommendation template" keyword group as the homepage
   "letter-of-recommendation-template": "/",
@@ -12,7 +12,7 @@ const retiredPages = {
   "pdf-recommendation-letter-template": "/",
   "downloadable-recommendation-letter-sample": "/",
   "fill-in-the-blank-recommendation-letter": "/",
-  "format-of-recommendation-letter": "/",
+  "format-of-recommendation-letter": "/structure-of-a-recommendation-letter/",
   // Closer main page exists
   "academic-letter-of-recommendation-template": "/letter-of-recommendation-template-for-student/",
   "recommendation-letter-template-for-scholarship": "/letter-of-recommendation-template-for-scholarship/",
@@ -27,11 +27,16 @@ const retiredPages = {
   "can-i-write-my-own-recommendation-letter": "/recommendation-letter-faq/",
   "what-makes-a-strong-recommendation-letter": "/recommendation-letter-faq/",
   "who-should-write-a-recommendation-letter": "/recommendation-letter-faq/",
-  "blog/how-to-write-an-email-asking-for-a-letter-of-recommendation": "/blog/how-to-ask-for-a-letter-of-recommendation-via-email/",
+  "blog/how-to-write-an-email-asking-for-a-letter-of-recommendation": "/how-to-ask-for-a-recommendation-letter/",
   "blog/how-to-ask-someone-to-write-a-letter-of-recommendation": "/how-to-ask-for-a-recommendation-letter/",
   "blog/law-school-letter-of-recommendation-sample": "/law-school-recommendation-letter-template/",
+  // Same search intent as a stronger page; unique sections folded into it (merged 2026-12-09)
+  "recommendation-letter-example": "/letter-of-recommendation-sample/",
+  "recommendation-letter-from-employer-sample": "/recommendation-letter-for-employee-template/",
+  "recommendation-letter-writing-guide": "/how-to-write-a-letter-of-recommendation/",
+  "blog/how-to-ask-for-a-letter-of-recommendation-via-email": "/how-to-ask-for-a-recommendation-letter/",
   // Legacy flat .html copies (only the file is stubbed)
-  "blog/how-to-ask-for-a-letter-of-recommendation-via-email.html": "/blog/how-to-ask-for-a-letter-of-recommendation-via-email/",
+  "blog/how-to-ask-for-a-letter-of-recommendation-via-email.html": "/how-to-ask-for-a-recommendation-letter/",
   "blog/what-is-a-notarized-letter.html": "/blog/what-is-a-notarized-letter/",
   "pages/letter-of-recommendation-example-for-coworker.html": "/coworker-recommendation-letter-example/",
   "pages/letter-of-recommendation-template-for-coworker.html": "/coworker-recommendation-letter-example/",
