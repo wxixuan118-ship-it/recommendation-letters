@@ -104,6 +104,9 @@ function aboutHtml() {
     <title>About Us & Recommendation Letter Formats</title>
     <link rel="canonical" href="${BASE_URL}/about.html" />
     <link rel="stylesheet" href="./styles.css" />
+    <link rel="icon" href="./favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
 ${GA_SNIPPET}
   </head>
   <body>
@@ -174,6 +177,9 @@ function faqHtml() {
     <title>Recommendation Letter FAQ | Common Questions Answered</title>
     <link rel="canonical" href="${BASE_URL}/recommendation-letter-faq/" />
     <link rel="stylesheet" href="../styles.css" />
+    <link rel="icon" href="../favicon.ico" sizes="32x32" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
     <script type="application/ld+json">${JSON.stringify(schema)}</script>
 ${GA_SNIPPET}
   </head>

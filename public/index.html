@@ -20,7 +20,10 @@
     <meta property="og:url" content="https://recommendation-letters.com/" />
     <title>Letter of Recommendation Template | Free Word &amp; PDF Download</title>
     <link rel="canonical" href="https://recommendation-letters.com/" />
-    <link rel="stylesheet" href="./styles.css?v=4" />
+    <link rel="stylesheet" href="./styles.css?v=5" />
+    <link rel="icon" href="./favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <style>
       .footer-directory-badges {
         display: flex;
@@ -174,77 +177,120 @@
     <main id="top">
       <section class="hero">
         <div class="hero-copy">
-          <p class="eyebrow">Free editable template</p>
-          <h1>Letter of Recommendation Template</h1>
+          <p class="eyebrow">Free editable templates</p>
+          <h1>Letter of Recommendation <span class="h1-accent">Template</span></h1>
           <p>
             Download a professional letter of recommendation template for Word, PDF, and Google Docs.
             Choose from dozens of customizable recommendation letter samples for students, employees,
             graduate school, scholarships, and more — all free to edit and download.
           </p>
           <div class="hero-actions">
-            <a class="button primary" href="#templates">Browse Templates</a>
-            <a class="button secondary" href="./about.html#formats">About &amp; Formats</a>
+            <a class="button primary large" href="#templates">
+              <span>Browse <span data-template-count>81</span> free templates</span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="button secondary large" href="#details">See a sample letter</a>
+          </div>
+          <ul class="hero-points">
+            <li>Edit online for free</li>
+            <li>DOC, PDF &amp; TXT downloads</li>
+            <li>Fill-in-the-blank fields</li>
+          </ul>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-sheet back"></div>
+          <div class="hero-sheet">
+            <div class="sheet-head">
+              <span class="sheet-logo"></span>
+              <span class="sheet-lines"><i></i><i></i></span>
+            </div>
+            <p>Dear Admissions Committee,</p>
+            <p>
+              I am pleased to recommend <mark>[Applicant Name]</mark> for admission to
+              <mark>[Program Name]</mark>. As <mark>[his/her/their]</mark> professor, I have seen
+              remarkable curiosity, discipline, and care for others.
+            </p>
+            <p class="sheet-faded"><i></i><i></i><i class="short"></i></p>
+            <p class="sheet-sign">Sincerely,<br /><mark>[Recommender Name]</mark></p>
+          </div>
+          <span class="hero-badge badge-edit">
+            <span class="badge-icon">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 3.5l3 3L7 16l-4 1 1-4 9.5-9.5z" /></svg>
+            </span>
+            <span>Edit online<small>Replace the highlighted fields</small></span>
+          </span>
+          <span class="hero-badge badge-formats"><b>DOC</b><b>PDF</b><b>TXT</b> Free download</span>
+        </div>
+      </section>
+
+      <nav class="popular-searches" aria-label="Popular recommendation letter searches">
+        <span class="popular-label">Popular searches</span>
+        <a href="./letter-of-recommendation-template-for-student/">Letter of recommendation template for student</a>
+        <a href="./coworker-recommendation-letter-example/">Coworker recommendation letter example</a>
+        <a href="./recommendation-letter-for-employee-template/">Recommendation letter for employee template</a>
+        <a href="./graduate-school-recommendation-letter-sample/">Graduate school recommendation letter sample</a>
+        <a href="./letter-of-recommendation-template-for-scholarship/">Letter of recommendation template for scholarship</a>
+      </nav>
+
+      <section class="library" id="templates" aria-labelledby="resultTitle">
+        <div class="results-head">
+          <div>
+            <p class="eyebrow">Template library</p>
+            <h2 id="resultTitle">All recommendation letter templates</h2>
+            <p class="template-intro">
+              Browse editable recommendation letter templates for academic applications,
+              scholarships, employee references, internships, coworker endorsements, personal
+              character references, and recommendation request letters. Each template includes a
+              preview, replaceable fields, and downloadable DOC, PDF, and text formats.
+            </p>
           </div>
         </div>
-        <aside class="hero-search-panel" aria-labelledby="alsoSearchTitle">
-          <p class="eyebrow">People also search for</p>
-          <h2 id="alsoSearchTitle">Popular searches</h2>
-          <nav class="hero-keyword-list" aria-label="Popular recommendation letter searches">
-            <a href="./letter-of-recommendation-template-for-student/"><strong>Letter of recommendation template</strong> for student</a>
-            <a href="./coworker-recommendation-letter-example/">Coworker <strong>recommendation letter example</strong></a>
-            <a href="./recommendation-letter-for-employee-template/"><strong>Recommendation letter</strong> for employee template</a>
-            <a href="./graduate-school-recommendation-letter-sample/"><strong>Graduate school</strong> recommendation letter sample</a>
-            <a href="./letter-of-recommendation-template-for-scholarship/">Letter of recommendation template for <strong>scholarship</strong></a>
-          </nav>
-        </aside>
-      </section>
 
-      <section class="toolbar" id="templates" aria-label="Template search and filters">
-        <div class="search-wrap">
-          <label for="searchInput">Search templates</label>
-          <input id="searchInput" type="search" placeholder="Search request, graduate, scholarship, employee..." />
+        <div class="toolbar" role="search" aria-label="Template search and filters">
+          <div class="search-wrap">
+            <label class="sr-only" for="searchInput">Search templates</label>
+            <input id="searchInput" type="search" placeholder="Search templates: graduate, scholarship, employee…" />
+          </div>
+          <details class="more-filters">
+            <summary>Filters</summary>
+            <div class="filter-grid">
+              <label>
+                Category
+                <select id="categoryFilter"></select>
+              </label>
+              <label>
+                Recommender
+                <select id="roleFilter"></select>
+              </label>
+              <label>
+                Length
+                <select id="lengthFilter"></select>
+              </label>
+              <label>
+                Tone
+                <select id="toneFilter"></select>
+              </label>
+            </div>
+          </details>
+          <button class="button ghost" id="resetFilters" type="button">Reset</button>
         </div>
-        <div class="filter-grid">
-          <label>
-            Category
-            <select id="categoryFilter"></select>
-          </label>
-          <label>
-            Recommender
-            <select id="roleFilter"></select>
-          </label>
-          <label>
-            Length
-            <select id="lengthFilter"></select>
-          </label>
-          <label>
-            Tone
-            <select id="toneFilter"></select>
-          </label>
+
+        <div class="category-strip" id="categories" aria-label="Template categories"></div>
+
+        <p class="results-count" id="resultCount"></p>
+
+        <div class="template-grid" id="templateGrid" aria-live="polite"></div>
+
+        <div class="empty-state hidden" id="emptyState">
+          <h2>No matching templates</h2>
+          <p>Clear filters or try searches like scholarship, professor, internship, or employee.</p>
         </div>
-      </section>
 
-      <section class="category-strip" id="categories" aria-label="Template categories"></section>
-
-      <section class="results-head">
-        <div>
-          <p class="eyebrow">Template library</p>
-          <h2 id="resultTitle">All recommendation letter templates</h2>
-          <p class="template-intro">
-            Browse editable recommendation letter templates for academic applications,
-            scholarships, employee references, internships, coworker endorsements, personal
-            character references, and recommendation request letters. Each template includes a
-            preview, replaceable fields, and downloadable DOC, PDF, and text formats.
-          </p>
+        <div class="show-all-wrap">
+          <button class="button secondary large" id="showAll" type="button" hidden>
+            <span>Show all <span data-template-count>81</span> templates</span>
+          </button>
         </div>
-        <button class="button ghost" id="resetFilters" type="button">Reset Filters</button>
-      </section>
-
-      <section class="template-grid" id="templateGrid" aria-live="polite"></section>
-
-      <section class="empty-state hidden" id="emptyState">
-        <h2>No matching templates</h2>
-        <p>Clear filters or try searches like scholarship, professor, internship, or employee.</p>
       </section>
 
       <section class="detail-shell" id="details" aria-label="Selected template preview">
@@ -738,6 +784,6 @@
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    <script src="./app.js?v=2"></script>
+    <script src="./app.js?v=4"></script>
   </body>
 </html>

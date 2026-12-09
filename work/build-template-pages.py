@@ -136,18 +136,18 @@ def svg_card(meta):
     lines = [x.strip() for x in meta["card"].split("|")]
     h = 110 + 44 * len(lines)
     rows = "".join(
-        f'<circle cx="44" cy="{98 + i * 44}" r="7" fill="#2f6f5e"/>'
-        f'<text x="62" y="{104 + i * 44}" font-size="19" fill="#1f2933">{esc(l)}</text>'
+        f'<circle cx="44" cy="{98 + i * 44}" r="7" fill="#1d4ed8"/>'
+        f'<text x="62" y="{104 + i * 44}" font-size="19" fill="#111c33">{esc(l)}</text>'
         for i, l in enumerate(lines)
     )
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="760" height="{h}" viewBox="0 0 760 {h}" '
         f'role="img" aria-label="{esc(meta["h1"])} at a glance">'
-        f'<rect width="760" height="{h}" rx="18" fill="#f6f4ee"/>'
-        f'<rect x="0" y="0" width="760" height="62" rx="18" fill="#2f6f5e"/>'
-        f'<rect x="0" y="40" width="760" height="22" fill="#2f6f5e"/>'
+        f'<rect width="760" height="{h}" rx="18" fill="#f3f6ff"/>'
+        f'<rect x="0" y="0" width="760" height="62" rx="18" fill="#1d4ed8"/>'
+        f'<rect x="0" y="40" width="760" height="22" fill="#1d4ed8"/>'
         f'<text x="30" y="40" font-size="22" font-weight="700" fill="#ffffff" '
-        f'font-family="Georgia, serif">{esc(meta["h1"])}: at a glance</text>'
+        f'font-family="Helvetica, Arial, sans-serif">{esc(meta["h1"])}: at a glance</text>'
         f'<g font-family="Helvetica, Arial, sans-serif">{rows}</g></svg>\n'
     )
 
@@ -279,6 +279,9 @@ def build(slug):
     <title>{esc(meta['title'])}</title>
     <link rel="canonical" href="{url}" />
     <link rel="stylesheet" href="{root}styles.css" />
+    <link rel="icon" href="{root}favicon.ico" sizes="32x32" />
+    <link rel="icon" href="{root}favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="{root}apple-touch-icon.png" />
 {ld}
 {bsp.HEAD_TAIL}
   <body>

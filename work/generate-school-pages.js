@@ -140,6 +140,9 @@ function medSchoolHtml(school) {
     <title>${escapeHtml(school.name)} Letters of Recommendation Requirements</title>
     <link rel="canonical" href="${canonicalUrl}" />
     <link rel="stylesheet" href="${depth}/styles.css" />
+    <link rel="icon" href="${depth}/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="${depth}/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="${depth}/apple-touch-icon.png" />
     <script type="application/ld+json">${JSON.stringify(breadcrumbSchema)}</script>
     <script type="application/ld+json">${JSON.stringify(articleSchema)}</script>
     <script type="application/ld+json">${JSON.stringify(faqSchema)}</script>
@@ -345,6 +348,9 @@ function undergradSchoolHtml(school) {
     <title>Does ${escapeHtml(school.name)} Require Letters of Recommendation?</title>
     <link rel="canonical" href="${canonicalUrl}" />
     <link rel="stylesheet" href="${depth}/styles.css" />
+    <link rel="icon" href="${depth}/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="${depth}/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="${depth}/apple-touch-icon.png" />
     <script type="application/ld+json">${JSON.stringify(breadcrumbSchema)}</script>
     <script type="application/ld+json">${JSON.stringify(articleSchema)}</script>
     <script type="application/ld+json">${JSON.stringify(faqSchema)}</script>
@@ -488,6 +494,9 @@ function medIndexHtml(schools) {
     <title>Medical School Letters of Recommendation Requirements</title>
     <link rel="canonical" href="${canonicalUrl}" />
     <link rel="stylesheet" href="../../styles.css" />
+    <link rel="icon" href="../../favicon.ico" sizes="32x32" />
+    <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="../../apple-touch-icon.png" />
     <script type="application/ld+json">${JSON.stringify(itemList)}</script>
 ${GA_SNIPPET}
   </head>
@@ -546,6 +555,9 @@ function undergradIndexHtml(schools) {
     <title>Does Your College Require Letters of Recommendation?</title>
     <link rel="canonical" href="${canonicalUrl}" />
     <link rel="stylesheet" href="../styles.css" />
+    <link rel="icon" href="../favicon.ico" sizes="32x32" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
 ${GA_SNIPPET}
   </head>
   <body>
