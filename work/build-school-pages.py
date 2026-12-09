@@ -359,8 +359,8 @@ def svg_card(meta):
 # Rough geographic order, so a school's neighbours in the ring are in the same or a nearby state.
 REGION_ORDER = [
     "Washington", "California", "Arizona", "Texas", "Minnesota", "Wisconsin", "Illinois",
-    "Michigan", "Indiana", "Ohio", "Pennsylvania", "New York", "New Hampshire", "Connecticut",
-    "Massachusetts", "Maryland", "Washington, D.C.", "Virginia", "North Carolina", "South Carolina",
+    "Michigan", "Indiana", "Ohio", "Pennsylvania", "New Jersey", "New York", "New Hampshire", "Connecticut",
+    "Rhode Island", "Massachusetts", "Maryland", "Washington, D.C.", "Virginia", "North Carolina", "South Carolina",
     "Georgia", "Tennessee", "Florida",
 ]
 STATE_ALIAS = {"DC": "Washington, D.C.", "Washington, DC": "Washington, D.C."}
@@ -715,7 +715,7 @@ def build_index():
 
       <section class="seo-copy" id="at-a-glance">
         <p class="eyebrow">At a glance</p>
-        <h2>Which colleges require letters of recommendation: all 34 schools</h2>
+        <h2>Which colleges require letters of recommendation: all {len(schools)} schools</h2>
         <figure>
           <img src="summary.svg" width="760" height="300" loading="lazy" alt="{esc(alt)}" style="max-width:100%;height:auto" />
         </figure>

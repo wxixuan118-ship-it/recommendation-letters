@@ -1,16 +1,16 @@
 ---
-title: Which Colleges Require Letters of Recommendation? 34 Schools
-description: Which colleges require letters of recommendation? A school-by-school list of 34 US universities: required, optional, program-only or not used.
+title: Which Colleges Require Letters of Recommendation? 46 Schools
+description: Which colleges require letters of recommendation? A school-by-school list of 46 US universities: required, optional, program-only or not used.
 h1: Which Colleges Require Letters of Recommendation?
 eyebrow: Undergraduate admission
 updated: 2026-12-09
 ---
-Which colleges require letters of recommendation? Fewer than many students expect. Some universities read two teacher letters and a counselor letter for every applicant, some accept a letter if you choose to send one, and some large public universities do not read letters at all. We checked the admissions pages of 34 US universities and sorted them into four groups so you can see at a glance how many letters each school needs, who should write them and where the exceptions are.
+Which colleges require letters of recommendation? Fewer than many students expect. Some universities read two teacher letters and a counselor letter for every applicant, some accept a letter if you choose to send one, and some large public universities do not read letters at all. We checked the admissions pages of 46 US universities and sorted them into four groups so you can see at a glance how many letters each school needs, who should write them and where the exceptions are.
 
 ## FAQ: Questions about college letter requirements
 
 ### Which colleges require letters of recommendation?
-In this list, 16 schools require at least one letter from every first-year applicant: MIT, Stanford, Yale, Cornell, NYU, Duke, Vanderbilt, Georgetown, the University of Michigan, UW-Madison, USC, UVA, UNC Chapel Hill, Northeastern, Boston University and Carnegie Mellon. Most of them ask for a counselor letter plus one or two teacher letters.
+In this list, 28 schools require at least one letter from every first-year applicant: Harvard, Princeton, Yale, Columbia, Penn, Brown, Dartmouth, Cornell, MIT, Stanford, Caltech, Johns Hopkins, Northwestern, UChicago, Duke, Vanderbilt, Rice, Notre Dame, Georgetown, Carnegie Mellon, NYU, USC, Northeastern, Boston University, the University of Michigan, UVA, UNC Chapel Hill and UW-Madison. Most of them ask for a counselor letter plus one or two teacher letters.
 
 ### Do public universities require letters of recommendation?
 Many do not. The University of Florida, Florida State, UCF, USF, the University of Washington and Virginia Tech do not use letters in first-year admission, and UCLA and UC Berkeley accept them only in specific cases. Public universities that do require letters include Michigan, UW-Madison, UVA and UNC Chapel Hill.
@@ -32,9 +32,9 @@ Policies change from one application cycle to the next. Before you ask anyone to
 
 ## Required letters: counselor and teacher combinations
 
-The schools that require letters fall into a few patterns. The most demanding is a counselor letter plus two teacher letters, which Yale, Stanford, Duke, Vanderbilt and Cornell ask for. MIT also wants two teacher evaluations, ideally one from a math or science teacher and one from a humanities, social science or language teacher, while your counselor submits the secondary school report. Cornell adds a subject rule: at least one of its two teachers should teach math, science or computer science.
+The schools that require letters fall into a few patterns. The most common is a counselor letter plus two teacher letters, which Harvard, Princeton, Yale, Columbia, Brown, Johns Hopkins, Rice, Stanford, Duke, Vanderbilt and Cornell ask for. Several add a subject rule. Harvard and Johns Hopkins want the two teachers to teach different subjects, and Princeton wants them from higher-level courses in different areas. Columbia Engineering and Cornell Engineering need one math or science teacher, and Brown wants one for Bachelor of Science and PLME applicants. MIT and Caltech ask for one STEM teacher and one humanities or social science teacher, and Caltech wants the second to comment on your writing. UChicago asks for two teachers from academic subjects, including any course with substantial reading, writing or discussion. Dartmouth asks for a counselor and two teachers and strongly encourages a fourth letter from a peer.
 
-A second pattern pairs a counselor with one teacher. UVA, Northeastern, Georgetown, Carnegie Mellon and Boston University work this way, and the University of Michigan asks for one teacher evaluation alongside the counselor's School Report. Georgetown lets you add an optional second teacher. Carnegie Mellon's requirements list only the counselor evaluation and one teacher recommendation.
+A second pattern pairs a counselor with one teacher. Penn, UVA, Northeastern, Georgetown, Carnegie Mellon and Boston University work this way, and the University of Michigan asks for one teacher evaluation alongside the counselor's School Report. Penn and Georgetown let you add one optional letter, and Northwestern asks for at least one teacher. Notre Dame requires one core-subject teacher and highly recommends a counselor letter as the second. Carnegie Mellon's requirements list only the counselor evaluation and one teacher recommendation.
 
 The lightest requirement is a single letter. NYU accepts one letter from a teacher, counselor or another adult who knows you in an academic or supervisory role. USC asks for one letter from either your counselor or a teacher, and UW-Madison wants one letter from an academic source. UNC Chapel Hill requires one letter and offers an optional supplemental letter.
 
