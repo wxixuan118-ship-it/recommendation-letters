@@ -339,59 +339,12 @@ ${GA_SNIPPET}
       </nav>
     </footer>
 
-    <div class="lead-modal hidden" id="leadModal" role="dialog" aria-modal="true" aria-labelledby="leadModalTitle">
-      <div class="lead-panel">
-        <button class="modal-close" id="leadClose" type="button" aria-label="Close contact form">&times;</button>
-        <p class="eyebrow">Template download</p>
-        <h2 id="leadModalTitle">Leave your contact to download</h2>
-        <p class="modal-copy">
-          Enter your details once to unlock template downloads. We will use this contact only for
-          template access and relevant updates.
-        </p>
-        <form
-          id="leadForm"
-          class="lead-form"
-          name="template-download-leads"
-          method="POST"
-          data-netlify="true"
-          netlify-honeypot="bot-field"
-        >
-          <input type="hidden" name="form-name" value="template-download-leads" />
-          <p class="honeypot">
-            <label>Do not fill this out: <input name="bot-field" /></label>
-          </p>
-          <label>
-            Name
-            <input id="leadName" name="name" autocomplete="name" required placeholder="Your name" />
-          </label>
-          <label>
-            Email
-            <input id="leadEmail" name="email" type="email" autocomplete="email" required placeholder="you@example.com" />
-          </label>
-          <label>
-            Use case
-            <select id="leadUseCase" name="useCase">
-              <option value="Job application">Job application</option>
-              <option value="Resignation">Resignation</option>
-              <option value="Recommendation letter">Recommendation letter</option>
-              <option value="HR document">HR document</option>
-              <option value="Other">Other</option>
-            </select>
-          </label>
-          <input id="leadTemplate" name="template" type="hidden" />
-          <input id="leadFormat" name="format" type="hidden" />
-          <input id="leadCapturedAt" name="capturedAt" type="hidden" />
-          <p class="form-error" id="leadError" role="alert"></p>
-          <button class="button primary" type="submit">Log In and Download</button>
-        </form>
-      </div>
-    </div>
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
     <script>
       window.templatePageData = ${dataScript({ pageType: config.type, templates })};
     </script>
-    <script src="./template-page.js"></script>
+    <script src="./template-page.js?v=2"></script>
   </body>
 </html>`;
 }

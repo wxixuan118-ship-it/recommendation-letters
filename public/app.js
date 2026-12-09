@@ -448,16 +448,6 @@ const showAllButton = document.querySelector("#showAll");
 // With no search or filter active, the library opens with a short list and a "Show all" button.
 const INITIAL_VISIBLE = 9;
 const toast = document.querySelector("#toast");
-const leadModal = document.querySelector("#leadModal");
-const leadForm = document.querySelector("#leadForm");
-const leadClose = document.querySelector("#leadClose");
-const leadError = document.querySelector("#leadError");
-const leadName = document.querySelector("#leadName");
-const leadEmail = document.querySelector("#leadEmail");
-const leadUseCase = document.querySelector("#leadUseCase");
-const leadTemplate = document.querySelector("#leadTemplate");
-const leadFormat = document.querySelector("#leadFormat");
-const leadCapturedAt = document.querySelector("#leadCapturedAt");
 const editorModal = document.querySelector("#editorModal");
 const editorClose = document.querySelector("#editorClose");
 const editorPage = document.querySelector("#editorPage");
@@ -468,8 +458,6 @@ const editorStatus = document.querySelector("#editorStatus");
 const finishEditing = document.querySelector("#finishEditing");
 const keepEditing = document.querySelector("#keepEditing");
 const downloadEdited = document.querySelector("#downloadEdited");
-const leadStorageKey = "recommendationTemplateLead";
-let pendingDownload = null;
 let editorState = null;
 
 function fillSelect(select, values) {
@@ -753,23 +741,9 @@ function downloadTemplate(template, format, customization = null) {
   showToast(`${template.title} downloaded as ${format}.`);
 }
 
-function hasLeadAccess() {
-  try {
-    const lead = JSON.parse(localStorage.getItem(leadStorageKey) || "null");
-    return Boolean(lead && lead.email && lead.name);
-  } catch {
-    return false;
-  }
-}
-
 function requestDownload(template, format, customization = null) {
-  if (hasLeadAccess()) {
-    downloadTemplate(template, format, customization);
-    return;
-  }
-
-  pendingDownload = { templateId: template.id, format, customization };
-  openLeadModal(template);
+  if (!template) return;
+  downloadTemplate(template, format, customization);
 }
 
 function openEditor(template) {
@@ -827,95 +801,6 @@ function editorCustomization() {
     color: editorState.color,
     style: editorState.style
   };
-}
-
-function openLeadModal(template) {
-  document.body.classList.add("modal-open");
-  leadModal.classList.remove("hidden");
-  leadError.textContent = "";
-  document.querySelector("#leadModalTitle").textContent = `Download ${template.title}`;
-  leadTemplate.value = template.title;
-  leadFormat.value = pendingDownload?.format || "DOC";
-  leadCapturedAt.value = new Date().toISOString();
-  window.setTimeout(() => leadName.focus(), 0);
-}
-
-function closeLeadModal() {
-  document.body.classList.remove("modal-open");
-  leadModal.classList.add("hidden");
-  leadError.textContent = "";
-}
-
-function isValidEmail(email) {
-  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-}
-
-function submitLead(event) {
-  event.preventDefault();
-  const name = leadName.value.trim();
-  const email = leadEmail.value.trim();
-  const useCase = leadUseCase.value;
-  const templateName = leadTemplate.value;
-  const format = leadFormat.value;
-  const capturedAt = new Date().toISOString();
-
-  if (!name) {
-    leadError.textContent = "Please enter your name.";
-    leadName.focus();
-    return;
-  }
-
-  if (!isValidEmail(email)) {
-    leadError.textContent = "Please enter a valid email address.";
-    leadEmail.focus();
-    return;
-  }
-
-  const lead = {
-    name,
-    email,
-    useCase,
-    template: templateName,
-    format,
-    capturedAt
-  };
-
-  leadCapturedAt.value = capturedAt;
-  try {
-    localStorage.setItem(leadStorageKey, JSON.stringify(lead));
-  } catch {
-    // If storage is unavailable, still allow the current download after form submission.
-  }
-  closeLeadModal();
-  showToast("Contact saved. Your download is starting.");
-
-  if (pendingDownload) {
-    const template = templates.find((item) => item.id === pendingDownload.templateId);
-    const downloadFormat = pendingDownload.format;
-    const customization = pendingDownload.customization;
-    pendingDownload = null;
-    if (template) {
-      window.setTimeout(() => downloadTemplate(template, downloadFormat, customization), 0);
-    }
-  }
-
-  sendLeadToNetlify();
-}
-
-function sendLeadToNetlify() {
-  try {
-    const formData = new FormData(leadForm);
-
-    fetch("/", {
-      method: "POST",
-      headers: { "Content-Type": "application/x-www-form-urlencoded" },
-      body: new URLSearchParams(formData).toString()
-    }).catch(() => {
-      // Local file previews cannot submit Netlify Forms; deployed Netlify pages will collect it.
-    });
-  } catch {
-    // Never block the download if background lead capture is unavailable.
-  }
 }
 
 function saveBlob(blob, filename) {
@@ -1141,28 +1026,10 @@ downloadEdited.addEventListener("click", () => {
 
 editorClose.addEventListener("click", closeEditor);
 
-leadForm.addEventListener("submit", submitLead);
-
-leadClose.addEventListener("click", () => {
-  pendingDownload = null;
-  closeLeadModal();
-});
-
-leadModal.addEventListener("click", (event) => {
-  if (event.target === leadModal) {
-    pendingDownload = null;
-    closeLeadModal();
-  }
-});
-
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && !editorModal.classList.contains("hidden")) {
     closeEditor();
     return;
-  }
-  if (event.key === "Escape" && !leadModal.classList.contains("hidden")) {
-    pendingDownload = null;
-    closeLeadModal();
   }
 });
 

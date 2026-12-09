@@ -3,7 +3,7 @@ name: Duke University
 short: Duke
 state: North Carolina
 updated: 2026-12-08
-title: Duke Letters of Recommendation: Requirements Guide
+title: Duke Letters of Recommendation (2026–27): Requirements Guide
 description: Duke letters of recommendation: one counselor and two teachers from core classes in your last two years. Formats Duke accepts, optional letters, and who to ask.
 h1: Duke Letters of Recommendation: Three Letters and How to Choose Them
 eyebrow: Durham, North Carolina · Common App or QuestBridge

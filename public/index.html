@@ -122,44 +122,7 @@
         <span>Recommendation Templates</span>
       </a>
       <nav class="topnav" aria-label="Primary navigation">
-        <details class="nav-dropdown">
-          <summary>Templates</summary>
-          <div class="nav-mega">
-            <div class="nav-mega-col">
-              <div class="nav-mega-title">Popular</div>
-              <a href="/">Letter of Rec Template</a>
-              <a href="./reference-letter-template/">Reference Letter Template</a>
-              <a href="./letter-of-recommendation-sample/">Letter of Rec Sample</a>
-            </div>
-            <div class="nav-mega-col">
-              <div class="nav-mega-title">For Students</div>
-              <a href="./letter-of-recommendation-template-for-student/">Student Recommendation</a>
-              <a href="./graduate-school-recommendation-letter-sample/">Graduate School</a>
-              <a href="./letter-of-recommendation-template-for-college-application/">College Application</a>
-              <a href="./letter-of-recommendation-template-for-scholarship/">Scholarship</a>
-              <a href="./professor-recommendation-letter-sample/">Professor Letter</a>
-              <a href="./teacher-recommendation-letter-template/">Teacher Letter</a>
-            </div>
-            <div class="nav-mega-col">
-              <div class="nav-mega-title">For Work</div>
-              <a href="./recommendation-letter-for-employee-template/">Employee Recommendation</a>
-              <a href="./manager-recommendation-letter-template/">Manager Letter</a>
-              <a href="./professional-recommendation-letter-sample/">Professional Sample</a>
-              <a href="./coworker-recommendation-letter-example/">Coworker Letter</a>
-              <a href="./job-application-recommendation-letter-sample/">Job Application</a>
-              <a href="./internship-recommendation-letter-template/">Internship</a>
-            </div>
-            <div class="nav-mega-col">
-              <div class="nav-mega-title">Specialized</div>
-              <a href="./immigration-recommendation-letter-template/">Immigration</a>
-              <a href="./landlord-recommendation-letter-template/">Landlord</a>
-              <a href="/residency-letter-of-recommendation-template/">Medical Residency</a>
-              <a href="./law-school-recommendation-letter-template/">Law School</a>
-              <a href="./army-letter-of-recommendation-template/">Army / Military</a>
-              <a href="./personal-recommendation-letter-template/">Personal / Character</a>
-            </div>
-          </div>
-        </details>
+        <a href="#templates">Letters of Recommendation</a>
         <details class="nav-dropdown">
           <summary>Blog</summary>
           <div class="nav-menu">
@@ -460,7 +423,9 @@
               Used for college, graduate school, or academic program applications. Written by
               professors, teachers, or advisors. Focuses on academic performance, research
               potential, and intellectual ability. Browse our <a href="./letter-of-recommendation-template-for-student/">student
-              recommendation letter templates</a> for examples.
+              recommendation letter templates</a>, the <a href="./letter-of-recommendation-template-for-college-application/">college
+              application recommendation letter template</a>, or a <a href="./teacher-recommendation-letter-template/">teacher
+              recommendation letter template</a> for examples.
             </p>
           </article>
           <article>
@@ -469,7 +434,9 @@
               Used for job applications and promotions. Written by managers, supervisors, or
               colleagues. Focuses on work performance, skills, reliability, and professional
               achievements. See our <a href="./recommendation-letter-for-employee-template/">employee
-              recommendation letter template</a> for a professional example.
+              recommendation letter template</a>, the <a href="./professional-recommendation-letter-sample/">professional
+              recommendation letter sample</a>, or an <a href="./internship-recommendation-letter-template/">internship
+              recommendation letter template</a> for students moving into work.
             </p>
           </article>
           <article>
@@ -487,7 +454,8 @@
               Used for personal references, court proceedings, housing applications, or community
               roles. Written by friends, neighbors, or community members. Focuses on personal
               character, integrity, and reliability. Try our <a href="./personal-recommendation-letter-template/">personal
-              recommendation letter template</a>.
+              recommendation letter template</a>, or the <a href="./landlord-recommendation-letter-template/">landlord
+              recommendation letter template</a> for rental applications.
             </p>
           </article>
           <article>
@@ -651,6 +619,8 @@
           <a href="./immigration-recommendation-letter-template/">Immigration</a>
           <a href="/residency-letter-of-recommendation-template/">Medical Residency</a>
           <a href="./law-school-recommendation-letter-template/">Law School</a>
+          <a href="./letter-of-recommendation-template-for-college-application/">College Application</a>
+          <a href="./army-letter-of-recommendation-template/">Army / Military</a>
         </div>
         <a class="footer-all-articles" href="#templates">Browse all templates</a>
 
@@ -671,53 +641,6 @@
       </nav>
     </footer>
 
-    <div class="lead-modal hidden" id="leadModal" role="dialog" aria-modal="true" aria-labelledby="leadModalTitle">
-      <div class="lead-panel">
-        <button class="modal-close" id="leadClose" type="button" aria-label="Close contact form">×</button>
-        <p class="eyebrow">Template download</p>
-        <h2 id="leadModalTitle">Leave your contact to download</h2>
-        <p class="modal-copy">
-          Enter your details once to unlock recommendation letter template downloads. We will use
-          this contact only for template access and relevant updates.
-        </p>
-        <form
-          id="leadForm"
-          class="lead-form"
-          name="template-download-leads"
-          method="POST"
-          data-netlify="true"
-          netlify-honeypot="bot-field"
-        >
-          <input type="hidden" name="form-name" value="template-download-leads" />
-          <p class="honeypot">
-            <label>Do not fill this out: <input name="bot-field" /></label>
-          </p>
-          <label>
-            Name
-            <input id="leadName" name="name" autocomplete="name" required placeholder="Your name" />
-          </label>
-          <label>
-            Email
-            <input id="leadEmail" name="email" type="email" autocomplete="email" required placeholder="you@example.com" />
-          </label>
-          <label>
-            Use case
-            <select id="leadUseCase" name="useCase">
-              <option value="School application">School application</option>
-              <option value="Scholarship">Scholarship</option>
-              <option value="Job reference">Job reference</option>
-              <option value="Internship">Internship</option>
-              <option value="Personal reference">Personal reference</option>
-            </select>
-          </label>
-          <input id="leadTemplate" name="template" type="hidden" />
-          <input id="leadFormat" name="format" type="hidden" />
-          <input id="leadCapturedAt" name="capturedAt" type="hidden" />
-          <p class="form-error" id="leadError" role="alert"></p>
-          <button class="button primary" type="submit">Log In and Download</button>
-        </form>
-      </div>
-    </div>
 
     <div class="editor-modal hidden" id="editorModal" role="dialog" aria-modal="true" aria-labelledby="editorHeading">
       <div class="editor-shell">
@@ -783,6 +706,6 @@
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    <script src="./app.js?v=4"></script>
+    <script src="./app.js?v=5"></script>
   </body>
 </html>

@@ -3,7 +3,7 @@ name: Virginia Tech
 short: Virginia Tech
 state: Virginia
 updated: 2026-12-08
-title: Virginia Tech Letters of Recommendation: Not Read
+title: Virginia Tech Letters of Recommendation (2026–27): Not Read
 description: Virginia Tech letters of recommendation are not required, requested or read. How the counselor letter of circumstance differs and what VT reviews.
 h1: Virginia Tech Letters of Recommendation: Not Requested and Not Read
 eyebrow: Blacksburg, Virginia · Common App or Coalition

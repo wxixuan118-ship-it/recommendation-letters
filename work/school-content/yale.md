@@ -3,7 +3,7 @@ name: Yale University
 short: Yale
 state: Connecticut
 updated: 2026-12-08
-title: Yale Letters of Recommendation: Two Teachers + Counselor
+title: Yale Letters of Recommendation (2026–27): Two Teachers + Counselor
 description: Yale letters of recommendation: two core-subject teachers and a counselor. Why Yale discourages extra letters and how readers use them.
 h1: Yale Letters of Recommendation: Who Writes and What Readers Want
 eyebrow: New Haven, Connecticut · Common App, Coalition or QuestBridge

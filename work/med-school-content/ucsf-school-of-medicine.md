@@ -3,7 +3,7 @@ name: UCSF School of Medicine
 short: UCSF School of Medicine
 city: San Francisco, California
 updated: 2026-12-08
-title: UCSF School of Medicine Letters of Recommendation
+title: UCSF School of Medicine Letters of Recommendation (2026–27)
 description: UCSF School of Medicine letters of recommendation: three to five letters through AMCAS or a preferred committee letter, and why letters of interest go unread.
 h1: UCSF School of Medicine Letters of Recommendation: Three to Five, Committee Preferred
 eyebrow: San Francisco, California · AMCAS

@@ -3,7 +3,7 @@ name: Clemson University
 short: Clemson
 state: South Carolina
 updated: 2026-12-08
-title: Clemson Letters of Recommendation: Admission vs. Honors
+title: Clemson Letters of Recommendation (2026–27): Admission vs. Honors
 description: Clemson letters of recommendation aren't required for general admission. The Honors College requires two academic letters. How to handle both.
 h1: Clemson Letters of Recommendation: What General and Honors Applicants Need
 eyebrow: Clemson, South Carolina · Common App or Clemson application

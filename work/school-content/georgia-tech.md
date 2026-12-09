@@ -3,7 +3,7 @@ name: Georgia Institute of Technology
 short: Georgia Tech
 state: Georgia
 updated: 2026-12-08
-title: Georgia Tech Letters of Recommendation: Optional
+title: Georgia Tech Letters of Recommendation (2026–27): Optional
 description: Georgia Tech letters of recommendation are accepted, not required: one counselor letter and up to two teacher letters. When to send them and who writes.
 h1: Georgia Tech Letters of Recommendation: Optional but Welcome
 eyebrow: Atlanta, Georgia · Common App

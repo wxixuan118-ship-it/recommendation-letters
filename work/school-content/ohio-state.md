@@ -3,7 +3,7 @@ name: The Ohio State University
 short: Ohio State
 state: Ohio
 updated: 2026-12-08
-title: Ohio State Letters of Recommendation: Optional, Up to Two
+title: Ohio State Letters of Recommendation (2026–27): Optional, Up to Two
 description: Ohio State letters of recommendation are optional: your counselor may send up to two via the Common App. When they help and Eminence rules.
 h1: Ohio State Letters of Recommendation: Optional and Counselor-Sent
 eyebrow: Columbus, Ohio · Common App

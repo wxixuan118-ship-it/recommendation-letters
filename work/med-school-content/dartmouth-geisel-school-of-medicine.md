@@ -3,7 +3,7 @@ name: Geisel School of Medicine at Dartmouth
 short: Geisel School of Medicine
 city: Hanover, New Hampshire
 updated: 2026-12-08
-title: Geisel School of Medicine Letters of Recommendation
+title: Geisel School of Medicine Letters of Recommendation (2026–27)
 description: Geisel School of Medicine letters of recommendation: a committee composite or packet, or three to five individual letters. Why late extra letters are not read.
 h1: Geisel School of Medicine Letters of Recommendation: Three to Five, Read Once
 eyebrow: Hanover, New Hampshire · AMCAS

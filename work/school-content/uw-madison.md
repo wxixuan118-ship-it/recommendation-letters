@@ -3,7 +3,7 @@ name: University of Wisconsin-Madison
 short: UW-Madison
 state: Wisconsin
 updated: 2026-12-08
-title: UW-Madison Letters of Recommendation: The One-Letter Rule
+title: UW-Madison Letters of Recommendation (2026–27): The One-Letter Rule
 description: UW-Madison letters of recommendation: one required letter from a teacher, professor or counselor. Who to ask and how to submit it.
 h1: UW-Madison Letters of Recommendation: What the One Required Letter Should Do
 eyebrow: Madison, Wisconsin · Common App or UW System Application

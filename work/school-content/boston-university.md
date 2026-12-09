@@ -3,7 +3,7 @@ name: Boston University
 short: BU
 state: Massachusetts
 updated: 2026-12-08
-title: BU Letters of Recommendation: What Boston University Needs
+title: BU Letters of Recommendation (2026–27): What Boston University Needs
 description: BU letters of recommendation: a counselor letter and a teacher evaluation via the Common App. Program differences, timing and who to ask.
 h1: BU Letters of Recommendation: Counselor Letter and Teacher Evaluation
 eyebrow: Boston, Massachusetts · Common App

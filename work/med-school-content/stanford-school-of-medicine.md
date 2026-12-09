@@ -3,7 +3,7 @@ name: Stanford University School of Medicine
 short: Stanford School of Medicine
 city: Stanford, California
 updated: 2026-12-08
-title: Stanford School of Medicine Letters of Recommendation
+title: Stanford School of Medicine Letters of Recommendation (2026–27)
 description: Stanford School of Medicine letters of recommendation: three to six individual letters through AMCAS by October 9, 2026. How Stanford counts committee packets.
 h1: Stanford School of Medicine Letters of Recommendation: Three to Six Individual Letters
 eyebrow: Stanford, California · AMCAS

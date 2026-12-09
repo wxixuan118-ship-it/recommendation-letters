@@ -3,7 +3,7 @@ name: San Diego State University
 short: SDSU
 state: California
 updated: 2026-12-08
-title: SDSU Letters of Recommendation: Cal State Apply Rules
+title: SDSU Letters of Recommendation (2026–27): Cal State Apply Rules
 description: SDSU letters of recommendation aren't needed for regular admission through Cal State Apply. EOP applicants need two letters. Deadlines and programs.
 h1: SDSU Letters of Recommendation: Regular Admission vs. EOP
 eyebrow: San Diego, California · Cal State Apply

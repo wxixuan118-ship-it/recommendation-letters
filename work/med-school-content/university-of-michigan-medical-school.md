@@ -3,7 +3,7 @@ name: University of Michigan Medical School
 short: Michigan Medical School
 city: Ann Arbor, Michigan
 updated: 2026-12-08
-title: Michigan Medical School Letters of Recommendation
+title: Michigan Medical School Letters of Recommendation (2026–27)
 description: Michigan Medical School letters of recommendation: three to four letters or a committee packet, all through AMCAS, plus what changes for MSTP applicants.
 h1: Michigan Medical School Letters of Recommendation: Three to Four, or a Committee Packet
 eyebrow: Ann Arbor, Michigan · AMCAS
