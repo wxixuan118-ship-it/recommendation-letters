@@ -34,7 +34,7 @@ Policies change from one application cycle to the next. Before you ask anyone to
 
 The schools that require letters fall into a few patterns. The most demanding is a counselor letter plus two teacher letters, which Yale, Stanford, Duke, Vanderbilt and Cornell ask for. MIT also wants two teacher evaluations, ideally one from a math or science teacher and one from a humanities, social science or language teacher, while your counselor submits the secondary school report. Cornell adds a subject rule: at least one of its two teachers should teach math, science or computer science.
 
-A second pattern pairs a counselor with one teacher. UVA, Northeastern, Georgetown, Carnegie Mellon and Boston University work this way, and the University of Michigan asks for one teacher evaluation alongside the counselor's School Report. Georgetown lets you add an optional second teacher. Carnegie Mellon allows a third letter but considers only two.
+A second pattern pairs a counselor with one teacher. UVA, Northeastern, Georgetown, Carnegie Mellon and Boston University work this way, and the University of Michigan asks for one teacher evaluation alongside the counselor's School Report. Georgetown lets you add an optional second teacher. Carnegie Mellon's requirements list only the counselor evaluation and one teacher recommendation.
 
 The lightest requirement is a single letter. NYU accepts one letter from a teacher, counselor or another adult who knows you in an academic or supervisory role. USC asks for one letter from either your counselor or a teacher, and UW-Madison wants one letter from an academic source. UNC Chapel Hill requires one letter and offers an optional supplemental letter.
 

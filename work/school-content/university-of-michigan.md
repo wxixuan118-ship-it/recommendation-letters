@@ -2,13 +2,13 @@
 name: University of Michigan
 short: University of Michigan
 state: Michigan
-updated: 2026-12-08
+updated: 2026-12-09
 published: 2026-08-15
 title: University of Michigan Letters of Recommendation (2026–27)
-description: University of Michigan letters of recommendation: one teacher evaluation plus the counselor's School Report. How Engineering, Nursing and SMTD differ.
+description: University of Michigan letters of recommendation: one teacher evaluation and the School Report, the new Early Decision plan, and a model letter.
 h1: University of Michigan Letters of Recommendation: Teacher Evaluation and School Report
 eyebrow: Ann Arbor, Michigan · Common App
-summary: Teacher evaluation=One required | Counselor=School Report (Common App) | Best writer=Core academic teacher from the past year | Writer restriction=No relatives | Some schools=Ask for more
+summary: Teacher evaluation=One required | Who writes it=A core academic teacher, or another non-relative who knows your classroom work | Counselor=School Report | Deadlines=Nov 1 (Early Decision and Early Action), Feb 1 (Regular Decision) | Application=Common App
 card: One teacher evaluation is required | Your counselor submits the Common App School Report | Choose a core academic teacher who taught you recently | Some U-M schools, like SMTD, have their own rules
 related: ../uw-madison-letters-of-recommendation/=UW-Madison's one-letter requirement | ../ohio-state-letters-of-recommendation/=Ohio State's optional letters | ../../teacher-recommendation-letter-template/=Teacher recommendation template | ../../how-to-write-a-letter-of-recommendation/=How to write a letter of recommendation
 group: required
@@ -48,6 +48,38 @@ A teacher from junior year is usually ideal, because they have seen you at an ad
 
 Match the teacher to your intended school where possible. An LSA applicant interested in political science might choose a history teacher, while a Ross applicant might choose a math or economics teacher who saw their quantitative and teamwork skills.
 
+## Sample University of Michigan teacher recommendation letter {#sample-letter}
+
+Michigan asks for a single teacher evaluation, so one letter has to carry both the academic picture and the personal one. The model below shows a teacher doing that for an applicant she taught for two years. We wrote it for this guide. The student, teacher and school are fictional, and it is not a real applicant's letter.
+
+:::letter Model letter: a chemistry teacher writing for a University of Michigan applicant
+Dear Admissions Committee:
+
+I taught Hannah Lindqvist in Honors Chemistry as a sophomore and in AP Chemistry as a junior, so I have watched her work for two full years. I have taught chemistry for twenty years.
+
+>> Michigan wants a core academic teacher who can speak to classroom performance. Two years in the same teacher's lab is a strong basis for the only teacher letter in the file.
+
+Hannah is the most reliable experimentalist I have taught. In our AP titration unit her results were regularly within 1 percent of the accepted value. What set her apart was what she did when they were not. In November her group's answer came out 6 percent high. She did not average it away. She reran the trial alone after school, traced the problem to a burette that had not been rinsed with titrant, and wrote a three-line addition to our lab handout that I still use.
+
+>> Specific and numerical, and about how she works when something goes wrong.
+
+She explains as well as she measures. I pair struggling students with her on purpose. Last spring she worked for six weeks with a classmate who was failing stoichiometry, and he passed the unit test with a B. When I thanked her, she said she had finally understood limiting reagents herself by teaching them.
+
+>> Classroom contribution, shown through her effect on another student.
+
+Her path has not been smooth. She missed three weeks of junior year after surgery and came back to a pile of missed labs. She asked for no extensions on written work, made up every lab during lunch, and finished the semester with an A-minus that I consider the most impressive grade I gave that year.
+
+>> Context a transcript cannot give, and the personal side that a second teacher letter would normally cover.
+
+I teach about 150 students a year. Hannah is among the best five I have taught in two decades, for her care, her honesty with data and the way she lifts a lab group. She has my strongest recommendation.
+
+>> The comparison comes with a denominator and reasons.
+
+Sincerely,
+Patricia Nowak
+Science Department, Lakeview High School
+:::
+
 ## Getting the most from the School Report
 
 The counselor's part of your file explains your academic context: what courses your school offers, how your schedule compares, and anything that affected your record. Michigan reviews applications in the context of each school, so the School Report helps readers understand whether you took the most demanding path available. If your counselor has a large caseload, help them by filling out any questionnaire your school uses and meeting with them in early fall.
@@ -58,7 +90,7 @@ Michigan's general application centers on the single teacher evaluation. Applica
 
 ## Timeline for University of Michigan letters of recommendation
 
-Michigan offers non-binding Early Action with a November 1 deadline and Regular Decision with a February 1 deadline. Teacher and counselor materials should arrive by those dates. Early Action is popular because it brings decisions sooner, so many students treat November 1 as their real deadline. If you plan to apply early, ask your teacher before the end of junior year or in the first days of senior year.
+Michigan now offers binding Early Decision and non-binding Early Action, both with a November 1 deadline, and Regular Decision with a February 1 deadline. If you choose an early plan and miss a requirement, Michigan moves your application to the Regular Decision pool. Teacher and counselor materials should arrive by those dates. Early Action is popular because it brings decisions sooner, so many students treat November 1 as their real deadline. If you plan to apply early, ask your teacher before the end of junior year or in the first days of senior year.
 
 ### A practical schedule
 
@@ -119,3 +151,6 @@ By your application deadline: November 1 for Early Action or February 1 for Regu
 
 ### Can I send extra letters to Michigan?
 Only send additional letters if they provide important new information. For most applicants, the teacher evaluation and School Report are enough.
+
+### Is there a sample University of Michigan letter of recommendation?
+Yes. This page includes a model teacher letter with notes on why each paragraph works. It is an illustration written for this guide, not a real applicant's letter.

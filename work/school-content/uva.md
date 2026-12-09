@@ -2,13 +2,13 @@
 name: University of Virginia
 short: UVA
 state: Virginia
-updated: 2026-12-08
+updated: 2026-12-09
 published: 2026-08-15
-title: UVA Letters of Recommendation (2026–27): Counselor + One Teacher
-description: UVA letters of recommendation: one counselor and one core-subject teacher. What to do if your counselor can't write, why extra letters rarely help, and timing.
+title: UVA Letters of Recommendation (2026–27): Rules + Sample Letter
+description: UVA letters of recommendation: the school report and one teacher evaluation, what happens if your counselor can't write, and a model teacher letter.
 h1: UVA Letters of Recommendation: Two Letters That Do the Work
 eyebrow: Charlottesville, Virginia · Common App
-summary: Counselor=Recommendation or school form | Teacher=One, from a core academic subject | Core subjects=English, math, science, history, foreign language | Extra letters=Discouraged if repetitive | Platform=Common App
+summary: Teacher=One evaluation from an academic subject teacher | Counselor=Secondary School Report, with a recommendation if possible | If the counselor cannot write=Another administrator or teacher may; it is not required | Extra letter=Allowed; UVA prefers classroom insight | Platform=Common App
 card: One counselor recommendation | One teacher recommendation from a core subject | A school form can stand in if your counselor cannot write | Repetitive extra letters do not help
 related: ../virginia-tech-letters-of-recommendation/=Virginia Tech's no-letter policy | ../unc-chapel-hill-letters-of-recommendation/=UNC Chapel Hill's requirement | ../../teacher-recommendation-letter-template/=Teacher recommendation template | ../../structure-of-a-recommendation-letter/=Structure of a recommendation letter
 group: required
@@ -39,6 +39,38 @@ With one teacher letter, the choice matters. UVA historically did not specify a 
 - The subject connects to the school you are applying to at UVA.
 
 UVA admits students to several undergraduate schools, including the College and Graduate School of Arts and Sciences, the School of Engineering and Applied Science, the School of Architecture, the School of Nursing, and the School of Education and Human Development. Engineering applicants usually benefit from a math or science teacher. Arts and Sciences applicants have more flexibility.
+
+## Sample UVA teacher recommendation letter {#sample-letter}
+
+UVA reads one teacher evaluation, and it says it prefers letters that give insight into how you work in a classroom. The model below is written with that in mind. We wrote it for this guide. The student, teacher and school are fictional, and it is not a real applicant's letter.
+
+:::letter Model letter: a biology teacher writing for a UVA applicant
+Dear Admission Committee:
+
+I taught Samuel Whitaker in AP Biology last year, and he has been a member of the stream-monitoring club I advise since ninth grade. I have taught biology for fifteen years.
+
+>> UVA asks for one evaluation from an academic subject teacher. With a single letter, a writer who knows the student in class and outside it is the strongest choice.
+
+Sam is a patient observer in a subject that rewards patience. For his independent project he sampled macroinvertebrates at three sites on Mill Creek every two weeks from September to April. Most students would have stopped at a chart. Sam noticed that mayfly counts fell at one site only after heavy rain. He walked the bank until he found a failed silt fence at a construction site upstream, photographed it and sent his data to the county. An inspector came out, and the fence was repaired within the month.
+
+>> One sustained piece of work, from an observation to a result outside school. The details are specific enough to check.
+
+In class he is the student who slows a discussion down in a good way. When we covered genetic drift, he asked whether our own stream samples were large enough to tell drift from chance. They were not, and the class spent the next period redesigning the sampling plan. Three students told me later that it was the first time statistics had made sense to them.
+
+>> Classroom style, which is what UVA says it wants a letter to show: how he thinks and what that does for the people around him.
+
+He is honest about data to a fault. In February he found an error in his own identification key that affected six weeks of counts. He told me before I would ever have noticed, redid the counts from preserved samples and added a correction note to his paper.
+
+>> Integrity shown through an action that cost him work.
+
+Sam is one of the two or three best field scientists I have taught, and the one whose results I would trust without checking. I recommend him without reservation.
+
+>> A short close that ranks him and says why.
+
+Sincerely,
+Laura Jennings
+Science Department, Blue Ridge High School
+:::
 
 ## The counselor letter and your school context
 
@@ -129,3 +161,6 @@ English, math, science, history or social science, and foreign language.
 
 ### When are UVA letters of recommendation due?
 By your application deadline: November 1 for Early Decision and Early Action, or January 5 for Regular Decision.
+
+### Is there a sample UVA letter of recommendation?
+Yes. This page includes a model teacher letter with notes on why each paragraph works. It is an illustration written for this guide, not a real applicant's letter.

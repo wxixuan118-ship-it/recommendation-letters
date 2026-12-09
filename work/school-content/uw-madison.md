@@ -2,13 +2,15 @@
 name: University of Wisconsin-Madison
 short: UW-Madison
 state: Wisconsin
-updated: 2026-12-08
+updated: 2026-12-09
 published: 2026-08-15
-title: UW-Madison Letters of Recommendation (2026–27): The One-Letter Rule
-description: UW-Madison letters of recommendation: one required letter from a teacher, professor or counselor. Who to ask and how to submit it.
+verified: 2026-12-09
+source: https://admissions.wisc.edu/required-materials/
+title: UW-Madison Letters of Recommendation (2026–27): Rules + Sample
+description: UW-Madison letters of recommendation: one required letter on your academic ability, an optional second letter, the one-year rule and a model letter.
 h1: UW-Madison Letters of Recommendation: What the One Required Letter Should Do
 eyebrow: Madison, Wisconsin · Common App or UW System Application
-summary: Required letters=One | Writer=Academic source: teacher, professor or counselor | Engineering applicants=Math or science teacher encouraged | Submission=Common App, Naviance, email or form | Letter validity=One year
+summary: Required letters=One | Writer=Someone who can speak to your academic ability: a teacher, counselor or faculty member | Optional second letter=From an employer, coach, research mentor or community leader | Engineering interest=Math or science teacher encouraged | Letter validity=One year from the date written
 card: One letter of recommendation is required | It should come from an academic source | Engineering applicants: a math or science teacher is encouraged | Submit through Common App, Naviance or the UW form
 related: ../university-of-michigan-letters-of-recommendation/=University of Michigan's requirements | ../university-of-minnesota-letters-of-recommendation/=University of Minnesota's policy | ../../letter-of-recommendation-template-for-student/=Student recommendation template | ../../how-long-should-a-recommendation-letter-be/=How long should a recommendation letter be
 group: required
@@ -36,6 +38,38 @@ With only one slot, think carefully about who can describe you best. Questions t
 - Have I taken a college course through dual enrollment, early college or a youth options program? A professor who taught me there can be an excellent academic source.
 
 A counselor letter is allowed, but at large high schools where counselors know students mainly through records, a teacher who taught you directly usually writes a more specific letter.
+
+## Sample UW-Madison teacher recommendation letter {#sample-letter}
+
+UW-Madison asks for one letter from someone who can attest to your academic ability. The model below shows a science teacher doing that, and tying the coursework to the student's life outside school. We wrote it for this guide. The student, teacher and school are fictional, and it is not a real applicant's letter.
+
+:::letter Model letter: an environmental science teacher writing for a UW-Madison applicant
+Dear Admissions Committee:
+
+I taught Emma Larson in AP Environmental Science last year and in Biology when she was a freshman. I also advise our FFA chapter, where she serves as vice president. I have taught science for nineteen years.
+
+>> UW-Madison asks for a writer who can speak to academic ability. A science teacher who has taught her twice does that directly.
+
+Emma connects what she learns to the place she lives. Her family runs a 120-cow dairy farm, and when we studied nutrient runoff she asked to test the creek that crosses their pasture. She sampled nitrate levels at four points every week for a semester and found them highest just below the barnyard. Then she did something I have not seen a student do: she presented the results to her own parents, with a cost estimate for a buffer strip. They planted it in April.
+
+>> Academic ability applied to a real problem, with a result. It also tells the reader who she is.
+
+In the classroom she is exact. Her lab reports state uncertainty honestly. When her nitrate kit gave readings that jumped around, she borrowed a second kit from the county extension office to check it, and she reported both sets.
+
+>> Care with data, shown in one small decision.
+
+She carries more than most students. Emma milks at five each morning before school and has not missed an assignment in two years with me. When a classmate fell behind after a family emergency, she shared her notes for a month and quizzed him at lunch.
+
+>> Context and character, stated as facts.
+
+Emma is among the top ten students I have taught, and one of the most grounded. She will take full advantage of a research university. She has my strongest recommendation.
+
+>> A clear ranking and a forward-looking sentence to close.
+
+Sincerely,
+Robert Hanson
+Science Department, Prairie View High School
+:::
 
 ## How to submit UW-Madison letters of recommendation
 
@@ -117,3 +151,6 @@ Your school can send it through Naviance or a similar platform, and homeschooled
 
 ### How long is a UW-Madison letter valid?
 Madison considers a letter valid for one year after it is written.
+
+### Is there a sample UW-Madison letter of recommendation?
+Yes. This page includes a model teacher letter with notes on why each paragraph works. It is an illustration written for this guide, not a real applicant's letter.

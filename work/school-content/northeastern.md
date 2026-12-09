@@ -2,13 +2,15 @@
 name: Northeastern University
 short: Northeastern
 state: Massachusetts
-updated: 2026-12-08
+updated: 2026-12-09
 published: 2026-08-15
-title: Northeastern Letters of Recommendation (2026–27): Requirements
-description: Northeastern letters of recommendation: one teacher and one counselor. How co-op culture shapes who to ask, plus EA and ED deadlines.
+verified: 2026-12-09
+source: https://admissions.northeastern.edu/apply/first-year/
+title: Northeastern Letters of Recommendation (2026–27) + Sample
+description: Northeastern letters of recommendation: one teacher and one counselor, what Northeastern says about extra letters, and a model teacher letter with notes.
 h1: Northeastern Letters of Recommendation: One Teacher, One Counselor
 eyebrow: Boston, Massachusetts · Common App
-summary: Teacher letter=One required | Counselor letter=One required | Extra letters=Optional, only if they add new information | Rounds=Early Action, Early Decision I and II, Regular | Platform=Common App
+summary: Teacher letter=One required | Counselor letter=One required | Extra letters=One or two allowed; they may not all be read | Platform=Common App
 card: One teacher recommendation is required | One school counselor recommendation is required | Experiential learning stories make strong letters | Extra letters only when they add something new
 related: ../boston-university-letters-of-recommendation/=Boston University's requirements | ../cornell-letters-of-recommendation/=Cornell's teacher evaluation rules | ../../internship-recommendation-letter-template/=Internship recommendation template | ../../reference-letter-template/=Reference letter template
 group: required
@@ -41,13 +43,45 @@ With only one teacher letter, choose deliberately:
 
 A business applicant might choose an economics or math teacher who watched them lead a project. A health sciences applicant might choose a biology teacher who supervised a lab investigation. A computer science applicant might choose a programming teacher who saw them build something original.
 
+## Sample Northeastern teacher recommendation letter {#sample-letter}
+
+Northeastern is built around learning through work, so a teacher who can describe what you did with an idea outside the classroom has a lot to offer. The model below shows one way. We wrote it for this guide. The student, teacher and school are fictional, and it is not a real applicant's letter.
+
+:::letter Model letter: a research teacher writing for a Northeastern applicant
+Dear Admissions Committee:
+
+I taught Marcus Bell in AP Seminar and AP Research, a two-year sequence in which students design and carry out their own study. I have taught the sequence for six years and English for fourteen.
+
+>> Northeastern asks for one teacher recommendation. Two consecutive years with the same teacher is a strong basis for it.
+
+Marcus learns by doing, and then by doing it again. His research question came from his part-time job at a grocery store: why was so much produce thrown away on Mondays? He was not allowed to use store records, so with his manager's permission he designed his own count, weighing discarded produce at closing for ten weeks. He found that 40 percent of the week's waste came from weekend over-ordering. His first proposal to the manager was ignored. He rewrote it as a one-page chart showing the cost in dollars, and the store cut its Friday order by a fifth.
+
+>> A project that began at work, met an obstacle and ended in a change. This is the kind of learning Northeastern's co-op model is built on.
+
+He handles setbacks without drama. Midway through, three weeks of his data were lost when a notebook was left out in the rain. He told me the same day, extended his collection period and noted the gap in his paper.
+
+>> His reaction to a setback, reported plainly.
+
+Marcus is also the classmate people want on their team. In AP Seminar his group's presentation fell apart in rehearsal because two members had prepared the same section. He took the uncovered section himself that night and did not mention it in his reflection. I learned of it from the other students.
+
+>> Teamwork shown by what others said about him.
+
+Of the roughly ninety students I have taught in this program, Marcus is the one best prepared to learn outside a classroom and bring it back in. I recommend him with full confidence.
+
+>> A comparison within a defined group, tied to the letter's main theme.
+
+Sincerely,
+Angela Ruiz
+English Department, Central High School
+:::
+
 ## The counselor recommendation
 
 Your counselor provides context about your school and your path through it. They can explain your course choices, describe your role in the school community and address circumstances such as a family responsibility, a job or a move. If your counselor has many students, help them by completing any questionnaire your school uses and meeting early in senior year.
 
 ## Optional extra Northeastern letters of recommendation
 
-Northeastern's requirement is one teacher and one counselor. Additional letters are not required. An optional extra letter may help in limited situations, such as when an employer, internship supervisor or research mentor can describe your work in a professional setting. Given Northeastern's co-op emphasis, a supervisor who has watched you handle real responsibility can add a useful perspective. If the extra writer would simply repeat what your teacher says, skip it.
+Northeastern's requirement is one teacher and one counselor. Additional letters are not required. Northeastern says you may submit one or two more if someone else offers a different viewpoint, and it warns that, with the number of applications it receives, it may not be able to consider all of them. An optional extra letter may help in limited situations, such as when an employer, internship supervisor or research mentor can describe your work in a professional setting. Given Northeastern's co-op emphasis, a supervisor who has watched you handle real responsibility can add a useful perspective. If the extra writer would simply repeat what your teacher says, skip it.
 
 ## Timeline
 
@@ -124,3 +158,6 @@ A core academic teacher from junior or senior year who has seen you apply what y
 
 ### When are Northeastern letters due?
 By your application deadline: November 1 for Early Action and Early Decision I, or January 1 for Early Decision II and Regular Decision.
+
+### Is there a sample Northeastern letter of recommendation?
+Yes. This page includes a model teacher letter with notes on why each paragraph works. It is an illustration written for this guide, not a real applicant's letter.
