@@ -3,7 +3,7 @@ name: Carnegie Mellon University
 short: Carnegie Mellon
 state: Pennsylvania
 updated: 2026-12-08
-title: Carnegie Mellon Letters of Recommendation Requirements
+title: Carnegie Mellon Letters of Recommendation (2026–27): Requirements
 description: Carnegie Mellon letters of recommendation: one counselor and one teacher. A third letter is allowed, but only two count. Music and CMU-Qatar rules too.
 h1: Carnegie Mellon Letters of Recommendation: Two Letters That Count
 eyebrow: Pittsburgh, Pennsylvania · Common App

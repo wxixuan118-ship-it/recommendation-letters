@@ -3,7 +3,7 @@ name: Penn State University
 short: Penn State
 state: Pennsylvania
 updated: 2026-12-08
-title: Penn State Letters of Recommendation: Policy & Schreyer
+title: Penn State Letters of Recommendation (2026–27): Policy & Schreyer
 description: Penn State letters of recommendation aren't required or used in admission review. Schreyer Honors College requires them. How to handle both.
 h1: Penn State Letters of Recommendation: Not Used for Admission, Required for Schreyer
 eyebrow: University Park, Pennsylvania · Common App or MyPennState

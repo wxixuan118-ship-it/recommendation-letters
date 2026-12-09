@@ -3,7 +3,7 @@ name: University of Florida
 short: UF
 state: Florida
 updated: 2026-12-08
-title: UF Letters of Recommendation: Why UF Doesn't Accept Them
+title: UF Letters of Recommendation (2026–27): Why UF Doesn't Accept Them
 description: UF letters of recommendation are not accepted from first-year applicants. What the Common App counselor step means and where letters still matter.
 h1: UF Letters of Recommendation: Not Accepted, and What That Means for You
 eyebrow: Gainesville, Florida · Common App

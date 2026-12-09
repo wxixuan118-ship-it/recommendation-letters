@@ -3,7 +3,7 @@ name: Georgetown University
 short: Georgetown
 state: Washington, D.C.
 updated: 2026-12-08
-title: Georgetown Letters of Recommendation: Requirements
+title: Georgetown Letters of Recommendation (2026–27): Requirements
 description: Georgetown letters of recommendation: one counselor letter, one teacher letter and an optional second teacher. Subject rules by school and deadlines.
 h1: Georgetown Letters of Recommendation: Counselor, Teacher and School Fit
 eyebrow: Washington, D.C. · Georgetown application

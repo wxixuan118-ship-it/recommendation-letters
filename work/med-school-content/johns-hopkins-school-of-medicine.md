@@ -3,7 +3,7 @@ name: Johns Hopkins University School of Medicine
 short: Johns Hopkins medical school
 city: Baltimore, Maryland
 updated: 2026-12-08
-title: Johns Hopkins Medical School Letters of Recommendation
+title: Johns Hopkins Med School Letters of Recommendation (2026–27)
 description: Johns Hopkins medical school letters of recommendation: a committee letter, or two science and one non-science faculty letter, with no preference.
 h1: Johns Hopkins Medical School Letters of Recommendation: Committee Letter or Three Faculty Letters
 eyebrow: Baltimore, Maryland · AMCAS

@@ -3,7 +3,7 @@ name: University of California, Los Angeles
 short: UCLA
 state: California
 updated: 2026-12-08
-title: UCLA Letters of Recommendation: Policy & Exceptions
+title: UCLA Letters of Recommendation (2026–27): Policy & Exceptions
 description: UCLA letters of recommendation are not accepted for most first-year applicants. See which supplemental majors ask for them and what replaces them.
 h1: UCLA Letters of Recommendation: Accepted, Required, or Neither?
 eyebrow: Los Angeles, California · UC Application

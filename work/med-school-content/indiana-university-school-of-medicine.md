@@ -3,7 +3,7 @@ name: Indiana University School of Medicine
 short: IU School of Medicine
 city: Indianapolis, Indiana
 updated: 2026-12-08
-title: IU School of Medicine Letters of Recommendation
+title: IU School of Medicine Letters of Recommendation (2026–27)
 description: IU School of Medicine letters of recommendation: three letters, one science, one non-science and one personal. Who fits each slot and how to ask.
 h1: IU School of Medicine Letters of Recommendation: Science, Non-Science and Personal
 eyebrow: Indianapolis, Indiana · AMCAS

@@ -3,7 +3,7 @@ name: New York University
 short: NYU
 state: New York
 updated: 2026-12-08
-title: NYU Letters of Recommendation: How Many You Need
+title: NYU Letters of Recommendation (2026–27): How Many You Need
 description: NYU letters of recommendation: one required letter from a teacher, counselor or other adult, plus optional extras. Who makes the best writer.
 h1: NYU Letters of Recommendation: One Required, Extras Optional
 eyebrow: New York City · Common App

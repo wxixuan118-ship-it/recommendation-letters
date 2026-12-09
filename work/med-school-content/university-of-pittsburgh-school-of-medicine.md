@@ -3,7 +3,7 @@ name: University of Pittsburgh School of Medicine
 short: Pitt School of Medicine
 city: Pittsburgh, Pennsylvania
 updated: 2026-12-08
-title: Pitt School of Medicine Letters of Recommendation
+title: Pitt School of Medicine Letters of Recommendation (2026–27)
 description: Pitt School of Medicine letters of recommendation: three letters or a committee letter, five maximum, only the first five read, plus Early Decision dates.
 h1: Pitt School of Medicine Letters of Recommendation: Three Minimum, First Five Read
 eyebrow: Pittsburgh, Pennsylvania · AMCAS

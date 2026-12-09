@@ -3,7 +3,7 @@ name: Stanford University
 short: Stanford
 state: California
 updated: 2026-12-08
-title: Stanford Letters of Recommendation: Requirements & Tips
+title: Stanford Letters of Recommendation (2026–27): Requirements & Tips
 description: Stanford letters of recommendation: two academic teachers from grade 11 or 12, a counselor letter and school report. Which teachers to ask.
 h1: Stanford Letters of Recommendation: Teachers, Counselor and Timing
 eyebrow: Stanford, California · Common App

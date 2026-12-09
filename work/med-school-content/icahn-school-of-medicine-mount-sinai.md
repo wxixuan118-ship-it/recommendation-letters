@@ -3,7 +3,7 @@ name: Icahn School of Medicine at Mount Sinai
 short: Icahn School of Medicine
 city: New York, New York
 updated: 2026-12-08
-title: Icahn School of Medicine Letters of Recommendation
+title: Icahn School of Medicine Letters of Recommendation (2026–27)
 description: Icahn School of Medicine letters of recommendation: committee letter preferred, or three to six letters through AMCAS. Who to ask and how updates work.
 h1: Icahn School of Medicine Letters of Recommendation: Committee Letter or Three to Six
 eyebrow: New York City · AMCAS

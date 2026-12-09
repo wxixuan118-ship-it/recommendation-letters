@@ -3,7 +3,7 @@ name: University of California, Berkeley
 short: UC Berkeley
 state: California
 updated: 2026-12-08
-title: UC Berkeley Letters of Recommendation: Invite-Only Rules
+title: UC Berkeley Letters of Recommendation (2026–27): Invite-Only Rules
 description: UC Berkeley letters of recommendation are invitation-only. Learn who gets asked, the two-letter limit, the January deadline and how to brief your recommenders.
 h1: UC Berkeley Letters of Recommendation: How the Invitation Works
 eyebrow: Berkeley, California · UC Application

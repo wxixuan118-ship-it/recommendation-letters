@@ -3,7 +3,7 @@ name: Georgetown University School of Medicine
 short: Georgetown School of Medicine
 city: Washington, DC
 updated: 2026-12-08
-title: Georgetown School of Medicine Letters of Recommendation
+title: Georgetown Medical School Letters of Recommendation (2026–27)
 description: Georgetown School of Medicine letters of recommendation: committee packet preferred, or two to five letters through AMCAS, with a rule for career changers.
 h1: Georgetown School of Medicine Letters of Recommendation: Two Minimum, Five Maximum
 eyebrow: Washington, DC · AMCAS
