@@ -2,10 +2,10 @@
 name: New York University
 short: NYU
 state: New York
-updated: 2026-12-08
+updated: 2026-12-09
 published: 2026-08-15
-title: NYU Letters of Recommendation (2026–27): How Many You Need
-description: NYU letters of recommendation: one required letter from a teacher, counselor or other adult, plus optional extras. Who makes the best writer.
+title: NYU Letters of Recommendation (2026–27): Rules + Sample Letter
+description: NYU letters of recommendation: one required letter from a teacher, counselor or other adult, who makes the best writer, and a model letter with notes.
 h1: NYU Letters of Recommendation: One Required, Extras Optional
 eyebrow: New York City · Common App
 summary: Required letters=One | Who can write it=Teacher, counselor, coach or supervisor | Best choice=Recent academic teacher | Optional letters=Accepted when they add context | Platform=Common App
@@ -39,6 +39,38 @@ NYU's blog has reassured applicants that a non-teacher recommender is not a disa
 NYU admits students into specific schools and colleges, including the College of Arts and Science, Stern School of Business, Tandon School of Engineering, Tisch School of the Arts, Steinhardt, Gallatin, the Rory Meyers College of Nursing, Silver School of Social Work and others. Some programs, especially Tisch and Steinhardt's music and performing arts programs, use artistic review with portfolios, auditions or creative supplements that have their own instructions. Read your program's page in addition to the general first-year requirements.
 
 The match between your recommender and your school matters too. A math teacher supports a Tandon or Stern application well. An English teacher who saw your creative writing supports a Gallatin or CAS application. Choose the person whose observations reinforce the reasons you give for choosing that NYU school.
+
+## Sample NYU teacher recommendation letter {#sample-letter}
+
+NYU requires one letter, so that letter has to show how you think and how you act. The model below does both through a class and a job the teacher supervises. We wrote it for this guide. The student, teacher and school are fictional, and it is not a real applicant's letter.
+
+:::letter Model letter: an economics teacher writing for an NYU applicant
+Dear Admissions Committee:
+
+I taught Jasmine Chen in AP Microeconomics last year, and I supervise the student-run school store, which she manages. I have taught economics and business for thirteen years.
+
+>> With one required letter, it helps when the writer has seen the applicant in more than one role.
+
+Jasmine does not accept a model until she has tried to break it. When we studied price elasticity she doubted that it applied to anything as small as our school store. So she ran a three-week test: she raised the price of bottled tea by 25 cents, held it, then lowered it, and tracked units sold each day. Demand fell 30 percent at the higher price, far more than she had predicted. She concluded that students would simply walk to the vending machine, and she was right. Her write-up listed the days she excluded for a fire drill and an early dismissal, and why.
+
+>> A real experiment with numbers, and care about what the data can support.
+
+As store manager she inherited a shoebox of receipts and a small deficit. She moved the records to a spreadsheet, set reorder points for the twelve best-selling items and ended the year with a surplus of 640 dollars, which the student council used for a textbook-loan fund she had proposed.
+
+>> Responsibility with a measurable result, and a decision about what the money was for.
+
+She is direct in a way that helps a classroom. When a classmate presented a business plan with no costs in it, Jasmine asked, "Who pays the rent?" Then she stayed after class to help him build a budget.
+
+>> How she treats peers: honest first, then helpful.
+
+Jasmine's family runs a dry-cleaning shop, and she has worked its counter on weekends since she was fourteen. She brings that practical sense to every abstract idea we study. She is one of the three best economics students I have taught. I recommend her without reservation.
+
+>> Context that explains her perspective, followed by a clear ranking.
+
+Sincerely,
+David Rosen
+Business and Economics Department, Midtown High School
+:::
 
 ## When to send a second or third letter
 
@@ -121,3 +153,6 @@ They have artistic review components with their own instructions. Check your spe
 
 ### When are NYU recommendations due?
 By your application deadline: November 1 for Early Decision I, January 1 for Early Decision II and January 5 for Regular Decision.
+
+### Is there a sample NYU letter of recommendation?
+Yes. This page includes a model teacher letter with notes on why each paragraph works. It is an illustration written for this guide, not a real applicant's letter.

@@ -2,13 +2,15 @@
 name: Vanderbilt University
 short: Vanderbilt
 state: Tennessee
-updated: 2026-12-08
+updated: 2026-12-09
 published: 2026-08-15
-title: Vanderbilt Letters of Recommendation (2026–27): What to Submit
-description: Vanderbilt letters of recommendation: a counselor plus two core-subject teachers, usually from junior or senior year. Why extras won't help.
+verified: 2026-12-09
+source: https://admissions.vanderbilt.edu/apply/first-year-process
+title: Vanderbilt Letters of Recommendation (2026–27): Rules + Sample
+description: Vanderbilt letters of recommendation: a counselor letter and two academic teachers, usually from junior or senior year, plus a model letter with notes.
 h1: Vanderbilt Letters of Recommendation: Counselor and Two Core Teachers
 eyebrow: Nashville, Tennessee · Common App, Coalition or QuestBridge
-summary: Counselor letter=Required | Teacher letters=Two, from core subjects | Typical grade level=Junior or senior year | Extra letters=Allowed but won't improve chances | Platform=Common App, Coalition or QuestBridge
+summary: Counselor letter=Required | Teacher letters=Two, from academic teachers | Preferred grades=Junior or senior year | Platform=Common App or Coalition Application
 card: One recommendation from your counselor or principal | Two letters from core-subject teachers | Junior or senior year teachers are typical | More letters do not mean better chances
 related: ../duke-letters-of-recommendation/=Duke's recommendation requirements | ../georgia-tech-letters-of-recommendation/=Georgia Tech's optional letters | ../../letter-of-recommendation-template-for-scholarship/=Scholarship recommendation template | ../../recommendation-letter-faq/=Recommendation letter FAQ
 group: required
@@ -58,6 +60,38 @@ Vanderbilt's bloggers have shared practical tips for students. Paraphrased, they
 - Share your deadline and send a thank-you note afterward.
 
 Add one Vanderbilt-specific idea: tell your teacher which undergraduate school you are applying to and why. That context helps them choose relevant examples without changing the honest character of the letter.
+
+## Sample Vanderbilt teacher recommendation letter {#sample-letter}
+
+Vanderbilt says its review looks mainly at academic achievement, community engagement and leadership, the essays and the letters. A teacher letter can speak to the first three at once. The model below shows how. We wrote it for this guide: the student, teacher and school are fictional, and it is not a real applicant's letter.
+
+:::letter Model letter: a statistics teacher writing for a Vanderbilt applicant
+Dear Admissions Committee:
+
+I taught Grace Okonkwo in AP Statistics when she was a junior, and she is my teaching assistant for the same course this year. I have taught mathematics for twelve years.
+
+>> Vanderbilt asks for two academic teachers, preferably from junior or senior year. The first sentence confirms the subject and the year.
+
+Most students treat statistics as a set of procedures. Grace treats it as a way to settle arguments. For her spring project she chose a question people at our school were actually fighting about: whether the new seven-period schedule had hurt first-period attendance. She obtained two years of anonymized records from the front office and found that tardies had risen 18 percent. Then she showed that nearly all of the increase came from students on two bus routes whose pickup times had not moved with the schedule. She gave the assistant principal a one-page summary. The bus times were changed in the fall.
+
+>> Academic achievement shown as one project carried from a question to a result, with figures.
+
+What impressed me more was a slide she titled "What this does not show." She listed three limits of her own analysis before anyone asked. I have since borrowed that slide title for my own classes.
+
+>> Intellectual honesty, in a detail small enough to be believable.
+
+As a teaching assistant Grace runs review sessions on Thursday mornings. She noticed that the same six students came every week and the ones who most needed help did not. So she began sitting at a cafeteria table during lunch with a sign reading "Stats questions, no judgment." About twenty students have stopped by this semester.
+
+>> Community engagement and leadership, which Vanderbilt names among the things it reviews. She saw who was missing and changed her approach.
+
+Grace is in the top 2 percent of students I have taught, and she is the one I would most like to have as a colleague. I recommend her without hesitation.
+
+>> A ranked comparison and one human sentence. It does not name Vanderbilt, because the same letter goes to every college on her list.
+
+Sincerely,
+Michael Tran
+Mathematics Department, Eastside High School
+:::
 
 ## Timeline
 
@@ -130,3 +164,6 @@ Some scholarship programs have their own requirements. Read each program's instr
 
 ### When are Vanderbilt recommendations due?
 By your application deadline: November 1 for Early Decision I or January 1 for Early Decision II and Regular Decision.
+
+### Is there a sample Vanderbilt letter of recommendation?
+Yes. This page includes a model teacher letter with notes on why each paragraph works. It is an illustration written for this guide, not a real applicant's letter.

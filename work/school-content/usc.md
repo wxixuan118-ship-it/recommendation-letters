@@ -2,13 +2,15 @@
 name: University of Southern California
 short: USC
 state: California
-updated: 2026-12-08
+updated: 2026-12-09
 published: 2026-08-15
-title: USC Letters of Recommendation (2026–27): One Required Letter
-description: USC letters of recommendation: one required letter from your counselor or a teacher, plus extra letters for some majors like Cinematic Arts.
+verified: 2026-12-09
+source: https://admission.usc.edu/apply/first-year-students/
+title: USC Letters of Recommendation (2026–27): Rules + Sample Letter
+description: USC letters of recommendation: one letter from your counselor or a teacher, which programs ask for more, the November 1 early plans and a model letter.
 h1: USC Letters of Recommendation: One Letter, Chosen Well
 eyebrow: Los Angeles, California · Common App
-summary: Required letters=One | Writer=School counselor or a teacher | Some majors=Require additional letters | Number of letters=Does not affect decisions | Platform=Common App
+summary: Required letters=One | Writer=Your school counselor or a teacher from your school | Some programs=Require additional letters | Early deadlines=Nov 1 (Early Decision and Early Action, most majors) | Platform=Common App
 card: USC requires one letter of recommendation | It can come from your counselor or a teacher | Some programs, such as Cinematic Arts, ask for more | Sending extra letters does not improve your odds
 related: ../ucla-letters-of-recommendation/=UCLA's no-letter policy | ../stanford-letters-of-recommendation/=Stanford's recommendation requirements | ../../letter-of-recommendation-template-for-college-application/=College application recommendation template | ../../what-to-include-in-a-recommendation-letter/=What to include in a recommendation letter
 group: required
@@ -40,6 +42,38 @@ Because USC lets you choose, think about who knows you best.
 
 Many schools send a counselor letter automatically with the School Report. If that happens and you also invite a teacher, USC will receive both, which is fine. Just do not chase additional letters beyond that.
 
+## Sample USC teacher recommendation letter {#sample-letter}
+
+USC asks most applicants for a single letter, from a counselor or a teacher at your school. If you choose a teacher, pick one who can describe both your work and how you treat other people. The model below does that. We wrote it for this guide. The student, teacher and school are fictional, and it is not a real applicant's letter.
+
+:::letter Model letter: an English teacher writing for a USC applicant
+Dear Admission Committee:
+
+I taught Elena Vasquez in AP English Literature last year, and I advise the literary magazine she edits. I have taught English for sixteen years.
+
+>> USC asks for one letter from a counselor or a teacher at the applicant's school. A teacher who also knows her outside class can cover the most ground.
+
+Elena reads like a writer: she wants to know how a thing was built. When we studied Beloved, she was the only student who mapped where the novel withholds information, and for how long. She turned that map into her term project, a fifteen-minute radio adaptation of one chapter. She wrote the script, cast four classmates, recorded it in a closet lined with coats, and cut it three times after test listeners said they were lost at minute six.
+
+>> One project that shows analysis, initiative and the willingness to revise for an audience.
+
+Her feedback to other writers is the best I have seen from a student. As editor she returns every submission, accepted or not, with two things that work and one question. Submissions rose from 34 to 81 this year, and nine of the new contributors were ninth graders.
+
+>> Leadership with a count behind it, and a practice any reader can picture.
+
+She also takes criticism well. Her first personal essay for my class was polished and impersonal, and I told her so. She came back with a piece about translating at parent-teacher conferences for her mother. It was plainer and far better.
+
+>> How she responds when told that something is not good enough.
+
+Elena is among the top five students I have taught for original thinking, and first for the care she takes with other people's work. I recommend her wholeheartedly.
+
+>> Two rankings, each tied to a quality shown earlier in the letter.
+
+Sincerely,
+Margaret O'Neill
+English Department, Sierra Vista High School
+:::
+
 ## Programs that ask for more
 
 USC's schools and programs have their own supplemental requirements, some of which include extra recommendations. Examples you should check carefully:
@@ -63,7 +97,7 @@ USC's admission staff have also written about letters for international applican
 
 ## Timeline for USC letters of recommendation
 
-USC offers Early Action with a November 1 deadline for most majors and Regular Decision with a January deadline. Some programs, especially those with portfolios, auditions or prescreens, require you to apply by December 1 or another earlier date. Your letter should be submitted by the deadline that applies to your program. If you apply Early Action, ask your recommender before the end of junior year or early in senior year.
+USC offers Early Decision and Early Action, both with a November 1 deadline for most majors, and Regular Decision with a January deadline. Performing arts programs in dance, dramatic arts and music do not take part in the early plans. Some programs, especially those with portfolios, auditions or prescreens, require you to apply by December 1 or another earlier date. Your letter should be submitted by the deadline that applies to your program. If you apply Early Action, ask your recommender before the end of junior year or early in senior year.
 
 ### A sample schedule
 
@@ -131,4 +165,7 @@ No. USC states that the number of recommendations received does not factor into 
 Cinematic Arts has historically asked for additional letters as part of its creative review. Confirm the current requirement on the school's admission page.
 
 ### When should USC letters be submitted?
-By your application deadline, which is November 1 for Early Action, January for Regular Decision, or an earlier date for some portfolio and audition programs.
+By your application deadline, which is November 1 for Early Decision and Early Action, January for Regular Decision, or an earlier date for some portfolio and audition programs.
+
+### Is there a sample USC letter of recommendation?
+Yes. This page includes a model teacher letter with notes on why each paragraph works. It is an illustration written for this guide, not a real applicant's letter.

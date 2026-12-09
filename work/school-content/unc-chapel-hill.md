@@ -2,33 +2,65 @@
 name: University of North Carolina at Chapel Hill
 short: UNC Chapel Hill
 state: North Carolina
-updated: 2026-12-08
+updated: 2026-12-09
 published: 2026-08-15
-title: UNC Chapel Hill Letters of Recommendation Guide (2026–27)
-description: UNC Chapel Hill letters of recommendation: one required letter from a teacher or counselor, plus an optional supplemental letter. Who to choose.
+verified: 2026-12-09
+source: https://admissions.unc.edu/apply/types-of-applications/first-year/
+title: UNC Chapel Hill Letters of Recommendation (2026–27) + Sample
+description: UNC Chapel Hill letters of recommendation: one required letter from a core-subject teacher, an optional extra letter, deadlines and a model letter.
 h1: UNC Chapel Hill Letters of Recommendation: The Required Letter and the Optional One
 eyebrow: Chapel Hill, North Carolina · Common App
-summary: Required letters=One | Typical writer=Teacher or counselor | Supplemental letter=Optional | Applies to=First-year and transfer applicants | Platform=Common App
-card: UNC requires one letter of recommendation | A teacher or counselor usually writes it | An optional supplemental letter is available | Admitted students may later be able to view letters
+summary: Required letters=One | Writer=A teacher from a core academic area | Additional letter=Welcome, optional | Deadlines=Oct 15 (Early Action), Jan 15 (Regular Decision) | Platform=Common App
+card: One letter of recommendation is required | It should come from a core academic teacher | An additional letter is welcome but optional | Early Action closes October 15
 related: ../duke-letters-of-recommendation/=Duke's recommendation requirements | ../uva-letters-of-recommendation/=UVA's counselor and teacher letters | ../../letter-of-recommendation-template-for-scholarship/=Scholarship recommendation template | ../../how-to-ask-for-a-recommendation-letter/=How to ask for a recommendation letter
 group: required
-verdict: One letter; a supplemental letter is optional
+verdict: One letter from a core-subject teacher; one more is optional
 ---
 UNC Chapel Hill letters of recommendation are straightforward: the university requires one letter from every first-year applicant and offers a way to submit an optional supplemental recommendation. UNC's admissions FAQ confirms the single-letter requirement for first-year and transfer students. Because North Carolina's flagship receives a record number of applications each year, that one letter needs to be specific and well chosen.
 
 ## UNC's requirement
 
-UNC states that it requires one letter of recommendation from first-year and transfer applicants. Most first-year applicants submit a letter from a teacher or school counselor through the Common App. UNC's admissions site also has a supplemental recommendation page, which allows an additional letter from another person who knows you. Read that page for the current process, including UNC's note that recommendations may be accessible to students who are admitted and enroll, in line with federal education records law.
+UNC requires one letter of recommendation from first-year and transfer applicants. For first-year applicants, UNC asks that it come from a teacher who taught you in a core academic area, such as English, math, science, social science or world language. Your school also sends your official transcript and School Report.
 
-## Teacher or counselor?
+UNC says it is happy to receive an additional letter if you want to share another perspective. If that recommender cannot submit through the Common App, they can email the letter to uncsubmit@admissions.unc.edu with your full name and date of birth.
 
-UNC does not insist on a specific writer for the required letter, so think about who can describe you best.
+## Choosing the teacher
 
-**A teacher is often the best choice** because they can describe your academic engagement directly. Choose a teacher from a core subject who taught you recently and saw you work hard, ask questions and contribute to discussion.
+UNC points you to a teacher from a core academic area, so the real choice is which one. Pick a teacher who taught you recently and saw you work hard, ask questions and contribute to discussion. A teacher who watched you improve can often write a stronger letter than one who only saw easy A's.
 
-**A counselor may be better** if they know you well and your record needs context. Counselors can explain your school's course offerings, your schedule choices and personal circumstances such as a family responsibility or a move.
+Your counselor still matters. The School Report gives UNC the context for your record: your school's course offerings, your schedule choices and circumstances such as a family responsibility or a move. If your counselor knows you well, tell them what you would like that context to include. If you also want a counselor's or another adult's letter read, it can go in as the additional letter.
 
-Many schools send a counselor recommendation automatically with the Common App School Report. If yours does, and you also invite a teacher, UNC will receive both. That is perfectly fine.
+## Sample UNC Chapel Hill teacher recommendation letter {#sample-letter}
+
+UNC reads one required letter, from a core academic teacher. The model below shows what that letter can do when the teacher has known the student for years. We wrote it for this guide. The student, teacher and school are fictional, and it is not a real applicant's letter.
+
+:::letter Model letter: a Latin teacher writing for a UNC Chapel Hill applicant
+Dear Admissions Committee:
+
+I have taught Caleb Dawson Latin for three years, most recently in AP Latin, and I sponsor the Junior Classical League chapter he leads. I have taught Latin and English for twenty-four years.
+
+>> UNC asks for a teacher from a core academic area. World language counts, and three years with one teacher gives the single required letter real depth.
+
+Caleb is a translator who refuses the easy answer. In our Aeneid unit most students settle for the first dictionary meaning that fits. Caleb keeps a notebook of lines where he has changed his mind. For Book IV he brought me three versions of the same six lines, written a month apart, with a note on why the second was "too pretty to be true." His final translation was the plainest of the three and the best in the class.
+
+>> One habit, shown with a specific text and the student's own words.
+
+He has built something that will outlast him here. Our school is small and rural, and when he was a sophomore, Latin enrollment had fallen to nine students. Caleb started a lunchtime word-roots session for eighth graders at the middle school next door and taught it himself every Wednesday for two years. This fall we have twenty-three students in Latin I.
+
+>> Leadership with before-and-after numbers. It also describes the school without making excuses for it.
+
+Caleb will be the first in his family to attend a four-year university. He works twenty hours a week at a feed store and has never asked for an extension. When a shift kept him from our state convention, he wrote the team's study guide instead, and they placed second.
+
+>> Context a transcript cannot supply, stated as fact and followed by what he did about it.
+
+In twenty-four years I have taught perhaps ten students with Caleb's mind, and fewer with his steadiness. He will make full use of a university. I recommend him as strongly as I know how.
+
+>> A ranked comparison from a long career. The letter does not name UNC, because the Common App sends it to every college on his list.
+
+Sincerely,
+Eleanor Pritchard
+World Languages Department, Hartwell County High School
+:::
 
 ## The optional supplemental recommendation
 
@@ -54,7 +86,7 @@ UNC offers non-binding Early Action with an October deadline and Regular Decisio
 
 ### Sample timeline for Early Action
 
-- **May of junior year:** Ask your teacher or counselor in person.
+- **May of junior year:** Ask your teacher in person.
 - **August:** Send your recommender a summary and invite them in the Common App.
 - **Late September:** Confirm the letter is on track.
 - **October deadline:** Check the UNC applicant portal a week later for receipt.
@@ -121,10 +153,13 @@ One. UNC requires one letter of recommendation from first-year and transfer appl
 Yes. UNC offers a supplemental recommendation option. Use it only if the writer adds a perspective not covered elsewhere.
 
 ### Should a teacher or counselor write my UNC letter?
-Either can work. Choose the person who knows you best and can write with specific examples.
+UNC asks for a teacher who taught you in a core academic area. Your counselor's view reaches UNC through the School Report, and you may add one more letter if another person can offer a different perspective.
 
 ### Do UNC scholarships require separate letters?
 Major merit programs like Morehead-Cain and Robertson have their own processes and deadlines. Check each program's instructions.
 
 ### When is the UNC Early Action deadline?
-UNC's Early Action deadline is in October, earlier than many universities. Your letter should arrive by that date.
+UNC's Early Action deadline is October 15, earlier than many universities, and its Regular Decision deadline is January 15. UNC gives schools and recommenders a few weeks after each deadline to send supporting documents.
+
+### Is there a sample UNC Chapel Hill letter of recommendation?
+Yes. This page includes a model teacher letter with notes on why each paragraph works. It is an illustration written for this guide, not a real applicant's letter.
