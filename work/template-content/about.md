@@ -3,8 +3,8 @@ title: About Recommendation Templates | Free Letter Templates
 description: About Recommendation Templates: what the site offers, how the editor and downloads work, how school guides are researched, and how content is kept current.
 h1: About Recommendation Templates
 eyebrow: About us
-updated: 2026-12-08
-summary: What we publish=Editable templates, samples and writing guides | Editor=Change text, fonts and colors, then download | School guides=More than 30 colleges and 21 medical schools | Cost=Free to use
+updated: 2026-12-09
+summary: What we publish=Free editable templates, samples and writing guides | Editor=Change text, fonts and colors, then download | School guides=More than 30 colleges and 21 medical schools | Content review=Viki Wu, master's degree, City University of Hong Kong
 card: Editable recommendation letter templates | Samples for school, work and personal references | School-by-school letter requirements | Guides for writers and the people who ask them
 ---
 Recommendation Templates is a free resource for anyone who has to write, request or organize a letter of recommendation. It brings together editable templates, complete sample letters, practical writing guides and school-by-school summaries of letter requirements, so a busy teacher, manager or applicant can find what they need in one place.
@@ -32,7 +32,7 @@ In the online editor you can:
 - Adjust the font, colors and visual style of the letter.
 - Download the finished letter as a PDF, a Word-compatible document or plain text.
 
-Before a download starts, the site asks for a name, an email address and how you plan to use the template. That information, and how it is handled, is described on our [privacy page](./privacy.html). Your details are also saved in your own browser, so you do not have to type them again for the next download.
+Downloads start straight away: the site does not ask for your name or email address first. How the site handles data is described on our [privacy page](./privacy.html).
 
 ## Samples and templates by purpose
 
@@ -73,6 +73,16 @@ A few principles guide everything we publish:
 - **Date our updates.** School and requirement pages show when they were last reviewed, and we revise them as policies change.
 
 We are not affiliated with any college, medical school, application service or government agency. Our guides explain common practice; they are not legal, immigration or admissions advice. For decisions with legal consequences, such as immigration filings or court submissions, follow the official instructions and consult a qualified professional.
+
+## Who reviews our content
+
+Content on Recommendation Templates is reviewed by **Viki Wu**:
+
+- **Education:** a master's degree from City University of Hong Kong.
+- **English writing:** an IELTS Writing band score of 7.5.
+- **Application experience:** completed an application to study in Hong Kong independently, without an agency.
+
+Viki reviews the templates, sample letters and writing guides from the applicant's side: whether the advice is clear, whether the tone suits the reader of the letter, and whether the steps match what applicants actually go through. School requirement guides are also checked against each school's official pages, which every guide links to.
 
 ## Who uses the site
 
@@ -116,7 +126,7 @@ To set expectations clearly:
 ## FAQ: About Recommendation Templates
 
 ### Is Recommendation Templates free?
-Yes. The templates, samples and guides are free to use. Downloads ask for a name and email address first, as described on the privacy page.
+Yes. The templates, samples and guides are free to use, and downloads do not ask for a name or email address.
 
 ### Are you affiliated with the schools in your guides?
 No. The school guides are independent summaries based on each school's public admissions pages, with links to the official sources.
