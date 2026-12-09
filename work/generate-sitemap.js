@@ -14,8 +14,17 @@ const SKIP_DIRS = new Set(["pages"]);
 
 const urls = [];
 
+// <lastmod> comes from the page's own JSON-LD dateModified (set from each source file's
+// `updated:` date), so it only moves when the content does. Pages without one get no lastmod.
+function lastmodOf(file) {
+  if (!fs.existsSync(file)) return null;
+  const m = fs.readFileSync(file, "utf8").match(/"dateModified":\s*"(\d{4}-\d{2}-\d{2})/);
+  return m ? m[1] : null;
+}
+
 // 1. Root index.html → /
-urls.push({ loc: `${BASE_URL}/`, priority: "1.0", changefreq: "weekly" });
+urls.push({ loc: `${BASE_URL}/`, priority: "1.0", changefreq: "weekly",
+  lastmod: lastmodOf(path.join(publicDir, "index.html")) });
 
 // 2. Top-level .html files (skip index.html, skip files in SKIP_FILES)
 const topLevel = fs.readdirSync(publicDir).filter(
@@ -23,7 +32,8 @@ const topLevel = fs.readdirSync(publicDir).filter(
 );
 for (const f of topLevel) {
   const slug = f; // e.g. blog.html
-  urls.push({ loc: `${BASE_URL}/${slug}`, priority: "0.7", changefreq: "monthly" });
+  urls.push({ loc: `${BASE_URL}/${slug}`, priority: "0.7", changefreq: "monthly",
+    lastmod: lastmodOf(path.join(publicDir, f)) });
 }
 
 // 3. /pages/ directory — .html files
@@ -55,7 +65,7 @@ function walkDir(dir, relBase) {
       } else if (relPath === "recommendation-letter-faq") {
         priority = "0.7";
       }
-      urls.push({ loc: `${BASE_URL}/${relPath}/`, priority, changefreq });
+      urls.push({ loc: `${BASE_URL}/${relPath}/`, priority, changefreq, lastmod: lastmodOf(indexPath) });
     }
     // Recurse
     walkDir(fullPath, relPath);
@@ -81,8 +91,10 @@ for (let i = urls.length - 1; i >= 0; i--) {
 
 // Build XML
 const urlEntries = urls.map(
-  ({ loc, priority, changefreq }) =>
-    `  <url>\n    <loc>${loc}</loc>\n    <changefreq>${changefreq}</changefreq>\n    <priority>${priority}</priority>\n  </url>`
+  ({ loc, priority, changefreq, lastmod }) =>
+    `  <url>\n    <loc>${loc}</loc>\n` +
+    (lastmod ? `    <lastmod>${lastmod}</lastmod>\n` : "") +
+    `    <changefreq>${changefreq}</changefreq>\n    <priority>${priority}</priority>\n  </url>`
 ).join("\n");
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>

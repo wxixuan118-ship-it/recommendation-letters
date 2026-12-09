@@ -37,12 +37,29 @@ def page_url(slug):
     return f"{BASE}/medical-schools/{slug}/letters-of-recommendation/"
 
 
+_ENTRIES = None
+
+
+def med_entries():
+    global _ENTRIES
+    if _ENTRIES is None:
+        _ENTRIES = []
+        for p in sorted(SRC.glob("*.md")):
+            m, _ = parse(p)
+            _ENTRIES.append((p.stem, m["city"].rsplit(",", 1)[-1], m["short"]))
+    return _ENTRIES
+
+
 def build(slug):
     meta, body = parse(SRC / f"{slug}.md")
     url = page_url(slug)
     intro, article, faq, faq_heading = render_article(blocks(body))
     summary = [x.split("=", 1) for x in meta["summary"].split("|")]
     related = [x.split("=", 1) for x in meta["related"].split("|")]
+    related = bsp.add_siblings(related, [
+        (f"../../{s}/letters-of-recommendation/", f"{name} letters of recommendation")
+        for s, _, name in bsp.neighbours(med_entries(), slug)
+    ])
     svg_h = 110 + 44 * len(meta["card"].split("|"))
     R = "../../../"
     schemas = [
